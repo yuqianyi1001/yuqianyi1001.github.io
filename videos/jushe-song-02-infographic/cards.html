@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>俱舍论颂 · 第二讲 · 分别界品 · 图卡</title>
+<style>
+  @font-face { font-family: "PreviewSerif"; font-weight: 400; src: local("Songti SC"), url("file:///root/.fonts/nss-400.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 700; src: local("Songti SC Bold"), url("file:///root/.fonts/nss-700.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 900; src: local("Songti SC Black"), url("file:///root/.fonts/nss-900.woff2"); }
+  :root {
+    --paper: #f2e8d2; --paper-deep: #e6d7b8; --ink: #2a241e; --ink-soft: #5e5448; --ink-faint: #9a8d7a;
+    --cinnabar: #a8352a; --cinnabar-soft: #c9685a; --line: rgba(42, 36, 30, 0.22);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #8a8072; font-family: "Songti SC", "STSong", "PreviewSerif", serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  body.review { padding: 40px 0; }
+  body.review .card { margin: 0 auto 40px; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  body.single { background: var(--paper); }
+  body.single .card:not(.on) { display: none !important; }
+  body.single .card.on { display: block; }
+  .card {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden; padding: 112px 120px 110px;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(ellipse at 50% 40%, rgba(255,250,238,.55) 0%, rgba(255,250,238,0) 60%),
+      radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(120,90,50,.16) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .27  0 0 0 0 .17  0 0 0 .10 0'/></filter><rect width='400' height='400' filter='url(%23n)'/></svg>"),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.012 .04' numOctaves='2' seed='7'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .22  0 0 0 .07 0'/></filter><rect width='900' height='900' filter='url(%23f)'/></svg>");
+  }
+  .head { position: absolute; top: 48px; left: 120px; right: 120px; display: flex; justify-content: space-between; align-items: center; font-size: 24px; letter-spacing: 4px; color: var(--ink-faint); }
+  .head .series::before { content: ""; display: inline-block; width: 12px; height: 12px; background: var(--cinnabar); margin-right: 14px; vertical-align: 2px; }
+  .foot { position: absolute; bottom: 44px; left: 120px; right: 120px; display: flex; justify-content: space-between; align-items: flex-end; font-size: 22px; letter-spacing: 3px; color: var(--ink-faint); }
+  .seal { display: inline-flex; align-items: center; justify-content: center; width: 66px; height: 66px; border-radius: 6px; background: var(--cinnabar); color: #f6e9d6; font-size: 20px; line-height: 1.05; font-weight: 700; writing-mode: vertical-rl; letter-spacing: 1px; box-shadow: inset 0 0 0 3px var(--cinnabar), inset 0 0 0 5px rgba(246,233,214,.8); transform: rotate(-2deg); }
+  .foot .sign { display: flex; align-items: center; gap: 18px; }
+  .foot .url { text-align: right; line-height: 1.45; }
+  .foot .src { letter-spacing: 1px; max-width: 1300px; }
+  .bg-char { position: absolute; right: 40px; top: 60px; font-size: 760px; color: rgba(42,36,30,.045); font-weight: 900; line-height: 1; }
+  b { font-weight: 700; }
+
+  /* 解释页顶部：科判 + 四句定位条 */
+  .toprow { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .kicker { font-size: 28px; letter-spacing: 6px; color: var(--cinnabar); }
+  .vstrip { font-size: 24px; letter-spacing: 2px; color: var(--ink-faint); }
+  .vstrip span { margin-left: 18px; }
+  .vstrip span.on { color: var(--cinnabar); font-weight: 700; border-bottom: 3px solid var(--cinnabar); }
+  h1.title { font-size: 68px; font-weight: 900; letter-spacing: 6px; line-height: 1.2; }
+  .rule { width: 120px; height: 4px; background: var(--cinnabar); margin: 16px 0 20px; }
+  .plain { font-size: 34px; line-height: 1.55; font-weight: 700; padding: 10px 0 10px 26px; border-left: 8px solid var(--cinnabar); background: rgba(168,53,42,.07); margin-bottom: 22px; }
+  .plain small { font-size: 24px; color: var(--cinnabar); letter-spacing: 4px; margin-right: 16px; font-weight: 700; }
+
+  /* 解释行 */
+  .pts { display: grid; grid-template-columns: 260px 1fr; gap: 10px 0; }
+  .pts .pl { display: flex; align-items: center; padding: 12px 20px; font-size: 33px; font-weight: 900; letter-spacing: 2px; border-left: 8px solid var(--ink); background: rgba(255,250,238,.55); }
+  .pts .pl.r { border-left-color: var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .pts .pb { display: block; padding: 12px 24px; font-size: 31px; line-height: 1.5; background: rgba(255,250,238,.45); }
+
+  .q { margin-top: 20px; font-size: 32px; line-height: 1.6; letter-spacing: .5px; border-left: 6px solid var(--cinnabar); padding: 4px 0 4px 24px; }
+  .q small { display: block; font-size: 25px; color: var(--ink-soft); line-height: 1.5; }
+  .concl { margin-top: 18px; font-size: 30px; line-height: 1.55; font-weight: 700; border-left: 8px solid var(--ink); background: rgba(42,36,30,.05); padding: 12px 26px; }
+  .concl.sm { font-size: 28px; font-weight: 400; color: var(--ink-soft); }
+  .concl.sm b { color: var(--ink); }
+
+  /* 两栏 */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 6px; }
+  .two .col { padding: 18px 28px 18px; background: rgba(255,250,238,.45); border-top: 6px solid var(--ink); }
+  .two .col.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.05); }
+  .two .col h3 { font-size: 44px; font-weight: 900; letter-spacing: 5px; }
+  .two .col.r h3 { color: var(--cinnabar); }
+  .two .col p { font-size: 30px; line-height: 1.55; margin-top: 8px; }
+  .two .col .tag { font-size: 25px; color: var(--cinnabar); letter-spacing: 3px; margin-top: 6px; font-weight: 700; }
+  .two .col .it { font-size: 30px; margin-top: 10px; padding: 6px 14px; border-left: 5px solid var(--ink); background: rgba(255,250,238,.55); }
+  .two .col.r .it { border-left-color: var(--cinnabar); }
+  .two .col .it b { margin-right: 16px; font-weight: 900; }
+  .two.sm { margin-top: 18px; }
+  .two.sm .col { padding: 12px 24px; }
+  .two.sm .col h3 { font-size: 30px; letter-spacing: 3px; }
+  .two.sm .col p { font-size: 27px; }
+
+  /* 表格 */
+  .tb3, .tb4, .tb2 { display: grid; gap: 6px; }
+  .tb3 { grid-template-columns: 260px 1fr 330px; }
+  .tb4 { grid-template-columns: 260px repeat(4, 1fr); }
+  .tb2 { grid-template-columns: 200px 1fr 1fr; margin-bottom: 16px; }
+  .tb3 div, .tb4 div, .tb2 div { font-size: 30px; line-height: 1.5; padding: 12px 18px; background: rgba(255,250,238,.5); }
+  .tb4 div, .tb2 div { text-align: center; }
+  .tb3 .h, .tb4 .h, .tb2 .h { background: transparent; font-weight: 900; font-size: 27px; letter-spacing: 4px; border-bottom: 4px solid var(--ink); text-align: left; }
+  .tb4 .h, .tb2 .h { text-align: center; font-size: 34px; }
+  .tb3 .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .tb3 .l, .tb4 .l, .tb2 .l { font-weight: 900; font-size: 29px; letter-spacing: 2px; border-left: 8px solid var(--ink); text-align: left; display: flex; flex-direction: column; justify-content: center; }
+  .tb2 .l.r { border-left-color: var(--cinnabar); color: var(--cinnabar); }
+  .tb3 .l small { font-size: 22px; font-weight: 400; color: var(--ink-soft); letter-spacing: 1px; }
+  .tb3 .k, .tb4 .k, .tb2 .k { background: rgba(168,53,42,.09); color: var(--cinnabar); font-weight: 700; }
+  .tb3 .k { display: block; text-align: center; padding-top: 18px; }
+  .tb2 .e { color: var(--ink-faint); background: transparent; border: 1px dashed var(--line); }
+
+  /* 五蕴配表 */
+  .sk { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 16px; }
+  .sk div { text-align: center; font-size: 29px; line-height: 1.4; padding: 10px 6px; background: rgba(255,250,238,.5); }
+  .sk .h { background: transparent; font-size: 30px; font-weight: 900; letter-spacing: 4px; border-bottom: 4px solid var(--cinnabar); color: var(--cinnabar); }
+
+  /* 生死泥 */
+  .mud { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+  .mud .m { flex: 1; text-align: center; padding: 12px 0; border: 3px solid var(--ink); background: rgba(255,250,238,.55); }
+  .mud .m b { font-size: 38px; font-weight: 900; letter-spacing: 4px; }
+  .mud .m small { display: block; font-size: 23px; color: var(--ink-soft); letter-spacing: 2px; }
+  .mud .m.w { border-color: #3d6f8a; } .mud .m.w b { color: #2e5a72; }
+  .mud .m.r { border-color: var(--cinnabar); background: var(--cinnabar); }
+  .mud .m.r b, .mud .m.r small { color: #f6e9d6; }
+  .mud i { font-style: normal; font-size: 44px; color: var(--ink-soft); }
+
+  /* 链条 */
+  .chain2 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; margin-bottom: 18px; }
+  .chain2 b { font-size: 30px; font-weight: 900; padding: 8px 18px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); letter-spacing: 2px; }
+  .chain2 b.r { border-color: var(--cinnabar); background: var(--cinnabar); color: #f6e9d6; }
+  .chain2 i { font-style: normal; font-size: 26px; color: var(--ink-soft); padding: 0 12px; }
+
+  /* 问题 / 名目 标签条 */
+  .next { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+  .next span { font-size: 26px; color: var(--ink-soft); letter-spacing: 2px; }
+  .next i { font-style: normal; font-size: 28px; font-weight: 700; padding: 6px 18px; border: 2px solid var(--cinnabar); color: var(--cinnabar); background: rgba(255,250,238,.55); }
+  .next.big { margin: 0 0 6px; }
+  .next.big i { font-size: 40px; font-weight: 900; padding: 8px 30px; letter-spacing: 4px; color: var(--ink); border-color: var(--ink); }
+  .next.big i.r { background: var(--cinnabar); color: #f6e9d6; border-color: var(--cinnabar); }
+  .next.big span { margin-left: 10px; }
+
+  /* 颂文页 */
+  .vname { font-size: 34px; font-weight: 900; letter-spacing: 10px; color: var(--ink-soft); margin-top: 6px; }
+  .verse { margin: 0 0 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 80px; justify-content: center; width: fit-content; }
+  .verse span { font-size: 86px; font-weight: 900; letter-spacing: 12px; line-height: 1.15; white-space: nowrap; }
+  .verse span:nth-child(2n)::after { content: "。"; color: var(--ink-faint); }
+  .verse span:nth-child(2n+1)::after { content: "，"; color: var(--ink-faint); }
+  .verse.five span { font-size: 100px; letter-spacing: 22px; }
+  .struct { display: flex; gap: 28px; }
+  .struct .s { flex: 1; padding: 16px 28px; border-top: 6px solid var(--ink); background: rgba(255,250,238,.45); }
+  .struct .s:last-child { border-top-color: var(--cinnabar); }
+  .struct .s .a { font-size: 25px; color: var(--ink-soft); letter-spacing: 3px; }
+  .struct .s b { display: block; font-size: 40px; font-weight: 900; letter-spacing: 6px; margin: 4px 0 2px; }
+  .struct .s:last-child b { color: var(--cinnabar); }
+  .struct .s span { font-size: 26px; color: var(--ink-soft); }
+  .vbody { position: absolute; left: 120px; right: 120px; top: 150px; bottom: 140px; display: flex; flex-direction: column; justify-content: center; }
+  .vnote { margin-top: 22px; font-size: 25px; color: var(--ink-soft); line-height: 1.55; }
+
+  /* 封面 */
+  .cover { height: 100%; display: grid; grid-template-columns: 1fr 820px; column-gap: 80px; align-content: center; align-items: center; }
+  .cover .pre { font-size: 34px; font-weight: 700; letter-spacing: 10px; color: var(--cinnabar); margin-bottom: 14px; }
+  .cover .big { font-size: 150px; font-weight: 900; letter-spacing: 14px; line-height: 1.1; }
+  .cover .sub { margin-top: 30px; font-size: 40px; letter-spacing: 6px; color: var(--ink-soft); line-height: 1.6; }
+  .mat { display: flex; flex-direction: column; gap: 16px; }
+  .mat .m { padding: 16px 26px; background: rgba(255,250,238,.45); border-left: 8px solid var(--ink); }
+  .mat .m.r { border-left-color: var(--cinnabar); }
+  .mat .m b { font-size: 34px; font-weight: 900; letter-spacing: 3px; }
+  .mat .m small { font-size: 24px; color: var(--cinnabar); letter-spacing: 3px; margin-left: 14px; }
+  .mat .m p { font-size: 24px; color: var(--ink-soft); margin-top: 4px; line-height: 1.5; }
+
+  /* 结尾 */
+  .sum { display: grid; grid-template-columns: 300px 1fr; gap: 10px 0; }
+  .sum .k { display: flex; align-items: center; padding: 16px 22px; font-size: 36px; font-weight: 900; letter-spacing: 4px; border-left: 8px solid var(--ink); background: rgba(255,250,238,.55); }
+  .sum .k.r { border-left-color: var(--cinnabar); color: var(--cinnabar); }
+  .sum .v { display: flex; align-items: center; padding: 16px 26px; font-size: 32px; line-height: 1.5; background: rgba(255,250,238,.45); }
+</style>
+</head>
+<body class="review">
+
+<!-- ===== 1 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="bg-char">漏</div>
+  <div class="cover">
+    <div>
+      <div class="pre">第二讲 · 分别界品</div>
+      <div class="big">俱舍论颂</div>
+      <div class="sub">正宗分 · 第一、二颂<br>一颂一颂读，一句一句讲</div>
+    </div>
+    <div class="mat">
+      <div class="m"><b>《阿毗达磨俱舍论》</b><small>论</small><p>世亲菩萨造，唐玄奘译，三十卷</p></div>
+      <div class="m"><b>《俱舍论颂疏》</b><small>疏</small><p>唐 圆晖法师述，逐颂解释颂文</p></div>
+      <div class="m r"><b>《俱舍论颂疏讲记》</b><small>讲记</small><p>智敏上师讲述</p></div>
+    </div>
+  </div>
+  <div class="foot"><span class="src">经论引文均可在 CBETA 检索</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 2 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="bg-char">漏</div>
+  <div class="toprow"><div class="kicker">正宗分 · 总标纲要</div></div>
+  <div class="vname">第一颂</div>
+  <div class="vbody">
+    <div class="verse five"><span>有漏无漏法</span><span>除道余有为</span><span>于彼漏随增</span><span>故说名有漏</span></div>
+    <div class="struct"><div class="s"><div class="a">第一句</div><b>总标</b><span>一切法分有漏、无漏</span></div><div class="s"><div class="a">后三句</div><b>释有漏</b><span>有漏是哪些法，为什么叫有漏</span></div></div>
+    <div class="vnote">论问：「何法名为彼所简择？」第一、二、三颂共十二句：第一句总标，三句释有漏，八句释无漏。</div>
+  </div>
+  <div class="foot"><span>俱舍论颂 · 分别界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 3 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">第一颂 · 总标</div><div class="vstrip"><span class="on">有漏无漏法</span><span class="">除道余有为</span><span class="">于彼漏随增</span><span class="">故说名有漏</span></div></div>
+  <h1 class="title">有漏无漏法</h1>
+  <div class="rule"></div>
+  <div class="plain"><small>白话</small>一切法，不外乎有漏和无漏两种。</div>
+  <div class="two">
+  <div class="col"><h3>有漏</h3><p>流转生死的法。善的、恶的、无记的，只要有漏，都还在三界里。</p><div class="tag">要舍</div></div>
+  <div class="col r"><h3>无漏</h3><p>出离生死的法。</p><div class="tag">要取</div></div>
+</div>
+<div class="q">「谓一切法，不过二种：一者有漏，二者无漏。」<small>《俱舍论颂疏》卷一。讲记：分别诸法的门很多，正文先用有漏无漏来分，因为它直接关系到修行的取舍。</small></div>
+  <div class="foot"><span class="src">依：《俱舍论颂疏》卷一 · 智敏上师《俱舍论颂疏讲记》界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 4 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">第一颂 · 释有漏</div><div class="vstrip"><span class="">有漏无漏法</span><span class="on">除道余有为</span><span class="">于彼漏随增</span><span class="">故说名有漏</span></div></div>
+  <h1 class="title">除道余有为</h1>
+  <div class="rule"></div>
+  <div class="plain"><small>白话</small>有为法当中，除去道谛，剩下的就是有漏法。</div>
+  <div class="tb4">
+  <div class="h"></div><div class="h">苦谛</div><div class="h">集谛</div><div class="h">灭谛</div><div class="h">道谛</div>
+  <div class="l">有为 / 无为</div><div>有为</div><div>有为</div><div>无为</div><div>有为</div>
+  <div class="l">有漏 / 无漏</div><div class="k">有漏</div><div class="k">有漏</div><div>无漏</div><div>无漏</div>
+</div>
+<div class="q">「道虽有为，是无漏法，今明有漏，故除道也。……故余有为，即苦集谛。」<small>《俱舍论颂疏》卷一。有为不等于有漏：道谛是有为法，却是无漏。</small></div>
+  <div class="foot"><span class="src">依：《俱舍论》卷一 ·《俱舍论颂疏》卷一</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 5 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">第一颂 · 释有漏</div><div class="vstrip"><span class="">有漏无漏法</span><span class="">除道余有为</span><span class="on">于彼漏随增</span><span class="on">故说名有漏</span></div></div>
+  <h1 class="title">于彼漏随增，故说名有漏</h1>
+  <div class="rule"></div>
+  <div class="plain"><small>白话</small>烦恼在苦、集二谛的法里随顺增长，所以叫有漏。</div>
+  <div class="pts"><div class="pl">漏</div><div class="pb">就是烦恼。疏：「泄过无穷，烦恼名漏。」</div><div class="pl r">随增</div><div class="pb">论：「诸漏于中等随增故。」</div><div class="pl r">缘灭道</div><div class="pb">论：「缘灭道谛，诸漏虽生而不随增，故非有漏。」判有漏看的是增不增长，不是生不生。</div></div><div class="two sm">
+  <div class="col"><h3>相应随增</h3><p>烦恼和同时生起的心、心所互相推动。起了贪，相应的心王心所跟着顺，贪越推越大。</p></div>
+  <div class="col"><h3>所缘随增</h3><p>烦恼和所缘境互相推动。同一个人，有人爱有人厌，看心里有没有贪；贪起了，又把这境抓得更紧。</p></div>
+</div>
+  <div class="foot"><span class="src">依：《俱舍论》卷一 ·《俱舍论颂疏》卷一 · 智敏上师《俱舍论颂疏讲记》界品（随增详见随眠品）</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 6 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="bg-char">漏</div>
+  <div class="toprow"><div class="kicker">正宗分 · 别释无漏</div></div>
+  <div class="vname">第二颂</div>
+  <div class="vbody">
+    <div class="verse five"><span>无漏谓道谛</span><span>及三种无为</span><span>谓虚空二灭</span><span>此中空无碍</span></div>
+    <div class="struct"><div class="s"><div class="a">前两句</div><b>无漏的体</b><span>道谛和三种无为</span></div><div class="s"><div class="a">后两句</div><b>列三无为</b><span>虚空、二灭；先释虚空</span></div></div>
+    <div class="vnote">择灭、非择灭在第三颂解释。</div>
+  </div>
+  <div class="foot"><span>俱舍论颂 · 分别界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 7 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">第二颂 · 释无漏</div><div class="vstrip"><span class="on">无漏谓道谛</span><span class="on">及三种无为</span><span class="">谓虚空二灭</span><span class="">此中空无碍</span></div></div>
+  <h1 class="title">无漏谓道谛，及三种无为</h1>
+  <div class="rule"></div>
+  <div class="plain"><small>白话</small>无漏法，就是道谛，加上三种无为法。</div>
+  <div class="tb2">
+  <div class="h"></div><div class="h">有为</div><div class="h">无为</div>
+  <div class="l">有漏</div><div>苦谛、集谛</div><div class="e">没有</div>
+  <div class="l r">无漏</div><div class="k">道谛</div><div class="k">虚空、择灭、非择灭</div>
+</div><div class="pts"><div class="pl">为何无漏</div><div class="pb">论：「诸漏于中不随增故。」</div><div class="pl r">答问</div><div class="pb">讲记：问「无为法是无漏吗」，答是；问「无漏法是无为吗」，不能直接答是，因为道谛无漏而有为。无漏的范围比无为大。</div></div>
+  <div class="foot"><span class="src">依：《俱舍论》卷一 ·《俱舍论颂疏》卷一 · 智敏上师《俱舍论颂疏讲记》界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 8 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">第二颂 · 释虚空</div><div class="vstrip"><span class="">无漏谓道谛</span><span class="">及三种无为</span><span class="on">谓虚空二灭</span><span class="on">此中空无碍</span></div></div>
+  <h1 class="title">谓虚空二灭，此中空无碍</h1>
+  <div class="rule"></div>
+  <div class="plain"><small>白话</small>三种无为是虚空、择灭、非择灭；其中虚空以无碍为性。</div>
+  <div class="next big"><i class="r">虚空</i><i>择灭</i><i>非择灭</i><span>二灭见第三颂</span></div>
+<div class="q">「虚空但以无碍为性，由无障故色于中行。」<small>《俱舍论》卷一</small></div>
+<div class="two">
+  <div class="col"><h3>眼见的空间</h3><p>房间可以堆满，地上可以挖出一个洞，填上又没了。能造出来，也能消掉，有生有灭，属于色法。</p></div>
+  <div class="col r"><h3>虚空无为</h3><p>不障碍别的法，也不被别的法障碍，没有生灭，是无为法。</p></div>
+</div>
+  <div class="foot"><span class="src">依：《俱舍论》卷一 ·《俱舍论颂疏》卷一 · 智敏上师《俱舍论颂疏讲记》界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 9 ===== -->
+<section class="card">
+  <div class="head"><span class="series">俱舍论颂 · 第二讲 · 分别界品</span><span class="pg"></span></div>
+  <div class="toprow"><div class="kicker">本讲回顾</div></div>
+  <h1 class="title">分别界品 · 第一、二颂</h1>
+  <div class="rule"></div>
+  <div class="sum"><div class="k">第一颂</div><div class="v">一切法分有漏、无漏；有漏就是苦、集二谛，烦恼在其中随增</div><div class="k">第二颂</div><div class="v">无漏是道谛和三种无为：虚空、择灭、非择灭；虚空以无碍为性</div><div class="k r">下一讲</div><div class="v">第三颂起：择灭、非择灭</div></div>
+  <div class="concl" style="margin-top:34px">愿以此功德，普及于一切；我等与众生，皆共成佛道。</div>
+  <div class="foot"><span>俱舍论颂 · 分别界品</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<script>
+  var cards = document.querySelectorAll('.card');
+  cards.forEach(function (el, i) {
+    el.id = 'c' + (i + 1);
+    var pg = el.querySelector('.pg');
+    if (pg) pg.textContent = (i + 1) + ' / ' + cards.length;
+  });
+  var m = location.search.match(/[?&]c=(\d+)/);
+  if (m) {
+    document.body.className = 'single';
+    var el = document.getElementById('c' + m[1]);
+    if (el) el.classList.add('on');
+  }
+</script>
+</body>
+</html>
