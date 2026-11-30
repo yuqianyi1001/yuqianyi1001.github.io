@@ -38,7 +38,6 @@ CARDS = [
 
     dict(kind="expl", kicker="序分 · 归敬序", lines=V_XU1, hl=[0],
          title="诸一切种诸冥灭 · 两种灭、两种德",
-         plain="颂里一个「灭」字管两处：一切种冥灭，诸冥灭。",
          body='''<div class="tb3">
   <div class="h">所灭</div><div class="h">怎么灭</div><div class="h r">成就</div>
   <div class="l">一切种冥<small>不染无知</small></div><div><b>非择灭</b>：使它生起的殊胜之缘缺了，永不再生。疏：「不染无知胜缘阙位，得非择灭」</div><div class="k"><b>智德</b>圆满<br>获一切智</div>
@@ -115,7 +114,6 @@ CARDS = [
 
     dict(kind="expl", kicker="序分 · 释对法", lines=V_XU2, hl=[0, 1],
          title="「对法」两个字",
-         plain="法，是能持自相的；对，是对向涅槃、对观四谛。",
          body='''<div class="two">
   <div class="col"><h3>法</h3><p>能持自相，故名为法。如色法以变碍为性，始终持此性。</p>
     <div class="it"><b>胜义法</b>涅槃，是善是常</div>

@@ -2,7 +2,7 @@
 
 范式只有两种卡：
 - verse：颂文页。全文四句 + 这一颂在科判里的位置。
-- expl ：解释页。标题是颂句，一句白话，若干条解释（行 / 表 / 引文），底部注出处。
+- expl ：解释页。标题是颂句，一句白话（同一句拆成多页时只放第一页），若干条解释（行 / 表 / 引文），底部注出处。
 另有 cover（封面，字段 pre、sub）、end（结尾，字段 title、rows）。
 """
 
@@ -240,12 +240,14 @@ def render(c):
 </section>"""
     # expl
     strip = "".join(f'<span class="{"on" if i in c["hl"] else ""}">{l}</span>' for i, l in enumerate(c["lines"]))
+    # 白话只给颂句：同一句拆成多页时只在第一页放，续页和解释论文名词的页不放
+    plain = f'<div class="plain"><small>白话</small>{c["plain"]}</div>' if c.get("plain") else ""
     return f"""<section class="card">
   {head()}
   <div class="toprow"><div class="kicker">{c["kicker"]}</div><div class="vstrip">{strip}</div></div>
   <h1 class="title">{c["title"]}</h1>
   <div class="rule"></div>
-  <div class="plain"><small>白话</small>{c["plain"]}</div>
+  {plain}
   {c["body"]}
   {foot(c.get("src"))}
 </section>"""
