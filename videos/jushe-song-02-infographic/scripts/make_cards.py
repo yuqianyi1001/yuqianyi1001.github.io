@@ -25,7 +25,7 @@ CARDS = [
 
     dict(kind="expl", kicker="第一颂 · 总标", lines=V_01, hl=[0],
          title="有漏无漏法",
-         plain="一切法，不外乎有漏和无漏两种。",
+         plain="法分为有漏、无漏两种。",
          body='''<div class="two">
   <div class="col"><h3>有漏</h3><p>流转生死的法。善的、恶的、无记的，只要有漏，都还在三界里。</p><div class="tag">要舍</div></div>
   <div class="col r"><h3>无漏</h3><p>出离生死的法。</p><div class="tag">要取</div></div>
@@ -35,7 +35,7 @@ CARDS = [
 
     dict(kind="expl", kicker="第一颂 · 释有漏", lines=V_01, hl=[1],
          title="除道余有为",
-         plain="有为法当中，除去道谛，剩下的就是有漏法。",
+         plain="有漏法是除了道谛以外的其余有为法。",
          body='''<div class="tb4">
   <div class="h"></div><div class="h">苦谛</div><div class="h">集谛</div><div class="h">灭谛</div><div class="h">道谛</div>
   <div class="l">有为 / 无为</div><div>有为</div><div>有为</div><div>无为</div><div>有为</div>
@@ -46,7 +46,7 @@ CARDS = [
 
     dict(kind="expl", kicker="第一颂 · 释有漏", lines=V_01, hl=[2, 3],
          title="于彼漏随增，故说名有漏",
-         plain="烦恼在苦、集二谛的法里随顺增长，所以叫有漏。",
+         plain="因为诸漏在这些法中随顺增长，所以叫作有漏。",
          body=rows([
              ("漏", "就是烦恼。疏：「泄过无穷，烦恼名漏。」"),
              ("随增", "论：「诸漏于中等随增故。」", True),
@@ -65,7 +65,7 @@ CARDS = [
 
     dict(kind="expl", kicker="第二颂 · 释无漏", lines=V_02, hl=[0, 1],
          title="无漏谓道谛，及三种无为",
-         plain="无漏法，就是道谛，加上三种无为法。",
+         plain="无漏法是道谛，以及三种无为法。",
          body='''<div class="tb2">
   <div class="h"></div><div class="h">有为</div><div class="h">无为</div>
   <div class="l">有漏</div><div>苦谛、集谛</div><div class="e">没有</div>
@@ -78,7 +78,7 @@ CARDS = [
 
     dict(kind="expl", kicker="第二颂 · 释虚空", lines=V_02, hl=[2, 3],
          title="谓虚空二灭，此中空无碍",
-         plain="三种无为是虚空、择灭、非择灭；其中虚空以无碍为性。",
+         plain="就是虚空和两种灭。这其中，虚空以无碍为性。",
          body='''<div class="next big"><i class="r">虚空</i><i>择灭</i><i>非择灭</i><span>二灭见第三颂</span></div>
 <div class="q">「虚空但以无碍为性，由无障故色于中行。」<small>《俱舍论》卷一</small></div>
 <div class="two">
