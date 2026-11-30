@@ -63,6 +63,8 @@ CSS = r"""
   .vstrip span { margin-left: 18px; }
   .vstrip span.on { color: var(--cinnabar); font-weight: 700; border-bottom: 3px solid var(--cinnabar); }
   h1.title { font-size: 68px; font-weight: 900; letter-spacing: 6px; line-height: 1.2; }
+  h1.title .sub { font-size: 44px; font-weight: 700; letter-spacing: 4px; color: var(--cinnabar); margin-left: 6px; }
+  h1.title .sub i { font-style: normal; color: var(--ink-faint); margin-right: 18px; }
   .rule { width: 120px; height: 4px; background: var(--cinnabar); margin: 16px 0 20px; }
   .plain { font-size: 34px; line-height: 1.55; font-weight: 700; padding: 10px 0 10px 26px; border-left: 8px solid var(--cinnabar); background: rgba(168,53,42,.07); margin-bottom: 22px; }
   .plain small { font-size: 24px; color: var(--cinnabar); letter-spacing: 4px; margin-right: 16px; font-weight: 700; }
@@ -179,6 +181,14 @@ CSS = r"""
 """
 
 
+def title_html(t):
+    """「颂句 · 子标题」：子标题小一号、朱红，和颂句区分开。"""
+    if " · " not in t:
+        return t
+    main, sub = t.split(" · ", 1)
+    return f'{main}<span class="sub"><i>·</i>{sub}</span>'
+
+
 def foot(src=None):
     left = f'<span class="src">{src}</span>' if src else f"<span>{CFG['foot']}</span>"
     return (f'<div class="foot">{left}<span class="sign"><span class="url">sutratoday.com<br>'
@@ -214,7 +224,7 @@ def render(c):
         return f"""<section class="card">
   {head()}
   <div class="toprow"><div class="kicker">本讲回顾</div></div>
-  <h1 class="title">{c["title"]}</h1>
+  <h1 class="title">{title_html(c["title"])}</h1>
   <div class="rule"></div>
   <div class="sum">{sm}</div>
   <div class="concl" style="margin-top:34px">愿以此功德，普及于一切；我等与众生，皆共成佛道。</div>
@@ -245,7 +255,7 @@ def render(c):
     return f"""<section class="card">
   {head()}
   <div class="toprow"><div class="kicker">{c["kicker"]}</div><div class="vstrip">{strip}</div></div>
-  <h1 class="title">{c["title"]}</h1>
+  <h1 class="title">{title_html(c["title"])}</h1>
   <div class="rule"></div>
   {plain}
   {c["body"]}

@@ -113,7 +113,7 @@ CARDS = [
          src=SRC_ALL),
 
     dict(kind="expl", kicker="序分 · 释对法", lines=V_XU2, hl=[0, 1],
-         title="「对法」两个字",
+         title="净慧随行名对法，及能得此诸慧论 · 「对法」两个字",
          body='''<div class="two">
   <div class="col"><h3>法</h3><p>能持自相，故名为法。如色法以变碍为性，始终持此性。</p>
     <div class="it"><b>胜义法</b>涅槃，是善是常</div>
