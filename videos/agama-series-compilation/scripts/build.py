@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""阿含系列五期合集：无损拼接五期视频（无字幕版、硬字幕版），合并字幕，算章节时间戳。
+"""阿含系列合集：无损拼接各期视频（无字幕版、硬字幕版），合并字幕，算章节时间戳。
 
 用法：python3 scripts/build.py   （在 agama-series-compilation 目录下运行）
 输出：video/agama-series.mp4、video/agama-series-hard.mp4（体积大，不入仓）、
@@ -16,6 +16,7 @@ EPS = [
     ("eightfold-path", "第 3 集　阿含经中的八正道"),
     ("37-aids", "第 4 集　阿含经中的三十七道品"),
     ("vs-kosa", "第 5 集　阿含经与俱舍论"),
+    ("satipatthana", "第 6 集　阿含经中的四念处"),
 ]
 OUT = ROOT / "video"
 
@@ -95,7 +96,7 @@ def main():
     n = merge_srt(".srt", offsets)
     merge_srt(".zh-TW.srt", offsets)
     total = duration(OUT / "agama-series.mp4")
-    print(f"字幕 {n} 条；五集时长和 {sum(durs):.2f}s，合集 {total:.2f}s，"
+    print(f"字幕 {n} 条；各集时长和 {sum(durs):.2f}s，合集 {total:.2f}s，"
           f"硬字幕版 {duration(OUT / 'agama-series-hard.mp4'):.2f}s")
     chapters(offsets, total)
 
