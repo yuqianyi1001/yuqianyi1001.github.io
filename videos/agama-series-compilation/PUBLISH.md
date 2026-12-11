@@ -3,6 +3,7 @@
 视频文件（体积大，不入仓，用 `python3 scripts/build.py` 从五集原视频无损拼接生成）：
 - `video/agama-series.mp4`：无字幕版，配 `video/agama-series.srt` / `agama-series.zh-TW.srt`
 - `video/agama-series-hard.mp4`：硬字幕版
+- 封面：`out/cover-16x9.jpg`（1920×1080）、`out/cover-4x3.jpg`（1440×1080，居中裁切）；源文件 `cover.html`，`./render_cover.sh` 重新导出
 
 ## 一、简体（公众号 / B 站 / 视频号 / 小红书）
 
