@@ -9,6 +9,7 @@
 | 3 | 阿含经中的八正道 | [videos/agama-eightfold-path-infographic/](agama-eightfold-path-infographic/sources.md) |
 | 4 | 阿含经中的三十七道品 | [videos/agama-37-aids-infographic/](agama-37-aids-infographic/sources.md) |
 | 5 | 佛教核心思想在阿含经和《俱舍论》中的对比 | [videos/agama-vs-kosa-infographic/](agama-vs-kosa-infographic/sources.md) |
+| 6 | 阿含经中的四念处（对照南传） | [videos/agama-satipatthana-infographic/](agama-satipatthana-infographic/sources.md) |
 
 已发布的「佛学图文 03 · 四圣谛」（`_posts/2026-10-14-four-noble-truths.md`，`videos/four-noble-truths-infographic/`）已经用过下列经文：SA 71、179、297、298、305、344、379、393、490、647、658、784、785、810、1028，MA 210，《俱舍论》卷 9、卷 25。各期材料里凡是用到这些经文的地方都标了「03 期已用」，写的时候换角度或换经证，避免重复。
 
@@ -49,7 +50,7 @@
 | 因缘（缘起） | SA 283–303 | 卷 12 | 21 | 第 2 期 |
 | 因缘（续）、食 | SA 343–378 | 卷 14–15 | 36 | 第 2 期 |
 | 谛（四圣谛） | SA 379–443 | 卷 15–16 | 65 | 第 1 期 |
-| 念处（第五诵「道品」开头） | SA 605–639 | 卷 24 | 35 | 第 4 期 |
+| 念处（第五诵「道品」开头） | SA 605–639 | 卷 24 | 35 | 第 4、6 期 |
 | 根 | SA 643–660 | 卷 26 | 18 | 第 4 期 |
 | 力 | SA 664–703 | 卷 26 | 40 | 第 4 期 |
 | 觉支 | SA 704–747 | 卷 26–27 | 44 | 第 4 期 |

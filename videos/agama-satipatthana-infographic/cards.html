@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>阿含经中的四念处 · 图卡</title>
+<style>
+  /* 本机没有宋体时（Linux 预览）用 Noto Serif SC；Mac 上用 Songti SC */
+  @font-face { font-family: "PreviewSerif"; font-weight: 400; src: local("Songti SC"), url("file:///root/.fonts/nss-400.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 700; src: local("Songti SC Bold"), url("file:///root/.fonts/nss-700.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 900; src: local("Songti SC Black"), url("file:///root/.fonts/nss-900.woff2"); }
+  :root {
+    --paper: #f2e8d2;
+    --paper-deep: #e6d7b8;
+    --ink: #2a241e;
+    --ink-soft: #5e5448;
+    --ink-faint: #9a8d7a;
+    --cinnabar: #a8352a;
+    --cinnabar-soft: #c9685a;
+    --line: rgba(42, 36, 30, 0.22);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #8a8072;
+    font-family: "Songti SC", "STSong", "PreviewSerif", serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  body.review { padding: 40px 0; }
+  body.review .card { margin: 0 auto 40px; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  body.single { background: var(--paper); }
+  body.single .card:not(.on) { display: none !important; }
+  body.single .card.on { display: block; }
+
+  .card {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    overflow: hidden;
+    padding: 110px 96px 120px;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(ellipse at 50% 40%, rgba(255,250,238,.55) 0%, rgba(255,250,238,0) 60%),
+      radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(120,90,50,.16) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .27  0 0 0 0 .17  0 0 0 .10 0'/></filter><rect width='400' height='400' filter='url(%23n)'/></svg>"),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.012 .04' numOctaves='2' seed='7'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .22  0 0 0 .07 0'/></filter><rect width='900' height='900' filter='url(%23f)'/></svg>");
+  }
+  /* 页眉页脚 */
+  .head {
+    position: absolute; top: 52px; left: 96px; right: 96px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 24px; letter-spacing: 4px; color: var(--ink-faint);
+  }
+  .head .series::before {
+    content: ""; display: inline-block; width: 12px; height: 12px;
+    background: var(--cinnabar); margin-right: 14px; vertical-align: 2px;
+  }
+  .foot {
+    position: absolute; bottom: 50px; left: 96px; right: 96px;
+    display: flex; justify-content: space-between; align-items: flex-end;
+    font-size: 22px; letter-spacing: 3px; color: var(--ink-faint);
+  }
+  .seal {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 66px; height: 66px; border-radius: 6px;
+    background: var(--cinnabar); color: #f6e9d6;
+    font-size: 20px; line-height: 1.05; font-weight: 700;
+    writing-mode: vertical-rl; letter-spacing: 1px;
+    box-shadow: inset 0 0 0 3px var(--cinnabar), inset 0 0 0 5px rgba(246,233,214,.8);
+    transform: rotate(-2deg);
+  }
+  .foot .sign { display: flex; align-items: center; gap: 18px; }
+  .foot .url { text-align: right; line-height: 1.45; }
+
+  h1.title {
+    font-size: 72px; font-weight: 900; letter-spacing: 6px; line-height: 1.25;
+  }
+  .kicker {
+    font-size: 28px; letter-spacing: 6px; color: var(--cinnabar); margin-bottom: 20px;
+  }
+  .rule {
+    width: 120px; height: 4px; background: var(--cinnabar); margin: 34px 0 44px;
+  }
+  p, li { font-size: 32px; line-height: 1.75; letter-spacing: 1px; }
+  .muted { color: var(--ink-soft); }
+  .red { color: var(--cinnabar); }
+  b { font-weight: 700; }
+
+  /* ===== 16:9 版面 ===== */
+  .card { width: 1920px; height: 1080px; padding: 112px 120px 110px; }
+  .head { top: 48px; left: 120px; right: 120px; }
+  .foot { bottom: 44px; left: 120px; right: 120px; }
+  h1.title { font-size: 60px; letter-spacing: 5px; line-height: 1.2; }
+  .kicker { font-size: 28px; margin-bottom: 12px; }
+  .rule { margin: 12px 0 20px; }
+
+  /* 标题行右侧：四谛四字 */
+  .top { display: flex; justify-content: space-between; align-items: flex-end; }
+  .di4 { display: flex; gap: 40px; }
+  .di4 .half { text-align: center; }
+  .di4 .half .cap { font-size: 23px; letter-spacing: 3px; color: var(--ink-soft); margin-bottom: 8px; }
+  .di4 .half .cap.r { color: var(--cinnabar); }
+  .di4 .ch { display: flex; gap: 10px; }
+  .di4 .ch b { width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: 900; border: 3px solid var(--ink); background: rgba(255,250,238,.5); }
+  .di4 .ch b.r { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .di4 .ch i { font-style: normal; font-size: 26px; align-self: center; color: var(--ink-faint); }
+
+  /* 三行：集苦 / 灭 / 道 */
+  .row { display: grid; grid-template-columns: 250px 1fr; column-gap: 30px; align-items: stretch; }
+  .lab { display: flex; flex-direction: column; justify-content: center; padding: 6px 22px; border-left: 10px solid var(--ink); background: rgba(255,250,238,.45); }
+  .lab.r { border-left-color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .lab b { font-size: 50px; font-weight: 900; letter-spacing: 4px; line-height: 1.15; }
+  .lab b em { font-style: normal; font-size: 30px; color: var(--ink-faint); margin: 0 6px; vertical-align: 8px; }
+  .lab.r b { color: var(--cinnabar); }
+  .lab span { font-size: 23px; letter-spacing: 2px; line-height: 1.45; color: var(--ink-soft); margin-top: 6px; }
+
+  .nid { display: flex; align-items: center; }
+  .nid .c { flex: 1; text-align: center; font-size: 29px; font-weight: 700; padding: 13px 0; border: 2px solid var(--ink); background: rgba(255,250,238,.55); letter-spacing: 1px; white-space: nowrap; }
+  .nid .c.huo { background: var(--cinnabar); border-color: var(--cinnabar); color: #f6e9d6; }
+  .nid .c.ye  { background: var(--ink); color: #f6e9d6; }
+  .nid .a { flex: none; width: 24px; text-align: center; color: var(--ink-soft); font-size: 22px; }
+  .nid .end { flex: none; margin-left: 14px; font-size: 27px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+  .nid.back .c { border: 2px dashed var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.05); font-size: 23px; letter-spacing: 0; padding: 16px 0; }
+  .nid.back .a { color: var(--cinnabar); }
+  .nid.back .c + .a { margin: 0 2px; }
+  .nid.back .end { color: var(--cinnabar); }
+
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; margin-top: 8px; font-size: 24px; color: var(--ink-soft); }
+  .legend .sw { display: inline-block; width: 22px; height: 22px; vertical-align: -3px; margin-right: 8px; border: 2px solid var(--ink); }
+  .legend .sw.huo { background: var(--cinnabar); border-color: var(--cinnabar); }
+  .legend .sw.ye { background: var(--ink); }
+  .legend .sw.shi { background: rgba(255,250,238,.7); }
+  .legend b { color: var(--ink); }
+  .legend .src { margin-left: auto; font-size: 22px; color: var(--ink-faint); }
+
+  .up { display: grid; grid-template-columns: 250px 1fr; column-gap: 30px; margin: 6px 0 8px; }
+  .up div:last-child { font-size: 26px; color: var(--cinnabar); letter-spacing: 1px; padding-left: 6px; }
+  .up div:last-child b { font-size: 30px; margin-right: 10px; }
+
+  /* 道：八正道为主干，更全面的是三十七道品 */
+  .dao { display: grid; grid-template-columns: 640px 120px 1fr; align-items: stretch; }
+  .bz { padding: 10px 26px 14px; border: 4px solid var(--cinnabar); background: rgba(168,53,42,.09); }
+  .bz .hd { display: flex; align-items: baseline; gap: 16px; }
+  .bz .hd b { font-size: 46px; font-weight: 900; letter-spacing: 5px; color: var(--cinnabar); }
+  .bz .hd span { font-size: 23px; color: var(--ink-soft); letter-spacing: 1px; }
+  .bz .items { margin-top: 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .bz .items i { font-style: normal; text-align: center; font-size: 28px; font-weight: 700; padding: 3px 0; border: 2px solid var(--cinnabar); background: rgba(255,250,238,.6); letter-spacing: 1px; }
+  .ex { display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--cinnabar); }
+  .ex b { font-size: 26px; letter-spacing: 4px; }
+  .ex i { font-style: normal; font-size: 52px; line-height: 1; }
+  .sq { padding: 14px 22px 14px; border-top: 6px solid var(--ink); background: rgba(255,250,238,.45); display: flex; flex-direction: column; justify-content: center; }
+  .sq .hd { font-size: 30px; font-weight: 900; letter-spacing: 3px; margin-bottom: 12px; }
+  .sq .hd span { font-size: 22px; font-weight: 400; color: var(--ink-soft); letter-spacing: 1px; margin-left: 12px; }
+  .sq .gs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .sq .gs div { text-align: center; font-size: 24px; padding: 4px 0; border: 1.5px solid var(--line); background: rgba(255,250,238,.5); }
+  .sq .gs div small { font-size: 19px; color: var(--ink-faint); margin-left: 4px; }
+  .sq .gs div.r { border: 2px solid var(--cinnabar); color: var(--cinnabar); font-weight: 700; background: rgba(168,53,42,.08); }
+
+  /* ===== 苦集卡 ===== */
+  .ks { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .ks .blk { padding: 14px 26px 14px; background: rgba(255,250,238,.45); border-top: 6px solid var(--ink); }
+  .ks .blk .h { display: flex; align-items: baseline; gap: 16px; }
+  .ks .blk .h b { font-size: 40px; font-weight: 900; letter-spacing: 4px; }
+  .ks .blk .h span { font-size: 23px; color: var(--ink-soft); }
+  .ks .pl { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .ks .pl i { font-style: normal; font-size: 25px; padding: 2px 12px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); }
+  .ks .pl i.last { border-color: var(--cinnabar); color: var(--cinnabar); font-weight: 700; }
+  .ks .blk p { font-size: 25px; line-height: 1.55; margin-top: 8px; }
+  .ks .blk .s { font-size: 21px; color: var(--ink-faint); margin-top: 6px; }
+
+  .sj { display: grid; grid-template-columns: 2fr 5fr 3fr 2fr; gap: 10px; margin-top: 24px; }
+  .sj div { text-align: center; font-size: 24px; letter-spacing: 2px; padding: 6px 0 8px; border-bottom: 4px solid var(--ink); }
+  .sj div b { font-weight: 900; margin-left: 10px; }
+  .sj div.ji b { color: var(--cinnabar); }
+  .sj div.ji { border-bottom-color: var(--cinnabar); }
+  .sj div small { display: block; font-size: 19px; color: var(--ink-faint); letter-spacing: 1px; }
+
+  .zh { display: grid; grid-template-columns: repeat(12, 1fr); gap: 10px; margin-top: 12px; }
+  .zh .z { background: rgba(255,250,238,.5); border: 2px solid var(--ink); display: flex; flex-direction: column; }
+  .zh .z .n { text-align: center; font-size: 32px; font-weight: 900; padding: 8px 0; letter-spacing: 1px; border-bottom: 2px solid var(--ink); }
+  .zh .z.huo { border-color: var(--cinnabar); }
+  .zh .z.huo .n { background: var(--cinnabar); color: #f6e9d6; border-bottom-color: var(--cinnabar); }
+  .zh .z.ye .n { background: var(--ink); color: #f6e9d6; }
+  .zh .z .d { font-size: 22px; line-height: 1.5; padding: 10px 6px 10px; color: var(--ink); text-align: center; }
+  .zh .z .t { font-size: 22px; font-weight: 700; color: var(--ink-soft); text-align: center; padding: 4px 0; margin-top: auto; letter-spacing: 2px; border-top: 1px solid var(--line); }
+  .zh .z.huo .t { color: var(--cinnabar); }
+
+  /* ===== 灭道卡 ===== */
+  .ks .blk .qt { font-size: 25px; line-height: 1.55; margin-top: 8px; border-left: 4px solid var(--cinnabar); padding-left: 16px; }
+  .ks .bz8 { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; margin-top: 10px; }
+  .ks .bz8 i { font-style: normal; text-align: center; font-size: 22px; font-weight: 700; padding: 3px 0; border: 2px solid var(--cinnabar); background: rgba(255,250,238,.6); }
+  .mk { display: grid; grid-template-columns: repeat(12, 1fr); gap: 10px; margin-top: 40px; }
+  .mk div { text-align: center; font-size: 22px; letter-spacing: 1px; padding-bottom: 6px; color: var(--ink-soft); }
+  .mk div.cut { color: #f6e9d6; background: var(--cinnabar); font-weight: 700; padding: 6px 0; }
+  .zh.back .z { border: 2px dashed var(--cinnabar); background: rgba(168,53,42,.04); }
+  .zh.back .z .n { color: var(--cinnabar); background: transparent; border-bottom: 2px dashed var(--cinnabar); font-size: 28px; padding: 10px 0; }
+  .zh.back .z.huo { border-style: solid; background: rgba(168,53,42,.10); }
+  .zh.back .z.huo .n { background: var(--cinnabar); color: #f6e9d6; border-bottom-style: solid; }
+  .zh.back .z.ye .n { background: transparent; color: var(--ink); }
+  .zh.back .z .d { padding: 16px 6px; }
+  .zh.back .z .t { border-top-color: rgba(168,53,42,.3); }
+
+  /* ===== 三十七道品矩阵 ===== */
+  .mx { display: grid; grid-template-columns: 210px 1fr 0.72fr 0.85fr 1fr 1fr 1.05fr 0.72fr 1.15fr; gap: 6px; }
+  .mx .hd { white-space: nowrap; text-align: center; padding: 0 0 4px; font-size: 21px; color: var(--ink-soft); letter-spacing: 1px; line-height: 1.3; }
+  .mx .hd b { font-size: 28px; margin-right: 6px; color: var(--ink); font-weight: 900; letter-spacing: 3px; }
+  .mx .hd.hx b { color: var(--ink-faint); }
+  .mx .rl { display: flex; align-items: baseline; justify-content: space-between; padding: 0 14px; align-self: stretch; align-items: center; font-size: 28px; font-weight: 900; letter-spacing: 2px; border-left: 6px solid var(--ink); background: rgba(255,250,238,.45); }
+  .mx .rl small { font-size: 20px; font-weight: 400; color: var(--ink-faint); letter-spacing: 0; }
+  .mx .c { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 58px; padding: 4px 4px; font-size: 26px; line-height: 1.3; border: 2px solid var(--ink); background: rgba(255,250,238,.6); font-weight: 700; }
+  .mx .c small { display: block; font-size: 18px; font-weight: 400; color: var(--ink-soft); }
+  .mx .c.e { border: 1px dashed var(--line); background: transparent; }
+  .mx .c .it { display: inline-block; margin: 2px 7px; }
+  .mx .c.multi { flex-wrap: wrap; }
+  .mx .c.out { border: 2px dashed var(--ink-faint); color: var(--ink-soft); background: transparent; font-weight: 700; }
+  .mx .c.oh { border: 1px dashed var(--ink-faint); background: transparent; color: var(--ink-faint); font-size: 20px; font-weight: 400; line-height: 1.35; }
+  .mx .c.ext { border-color: var(--ink-faint); color: var(--ink-soft); }
+  .mx .rl.bz { border-left-color: var(--cinnabar); background: var(--cinnabar); color: #f6e9d6; font-size: 34px; }
+  .mx .rl.bz small { color: #f3d9cf; }
+  .mx .c.bz { background: var(--cinnabar); border-color: var(--cinnabar); color: #f6e9d6; font-size: 28px; min-height: 70px; }
+  .mx .c.bz.e { background: transparent; border: 1px dashed var(--line); }
+  .mx .exr { grid-column: 2 / span 8; text-align: left; font-size: 22px; color: var(--cinnabar); letter-spacing: 2px; padding: 4px 0 2px 6px; }
+
+  /* ===== 三十七道品思维导图（还原原图） ===== */
+  .card.xm { background: #eef0f5; }
+  .card.xm .mmwrap { position: absolute; left: 307px; top: 24px; width: 1306px; height: 1040px; }
+  .card.xm svg.mm { width: 100%; height: 100%; font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "WenQuanYi Zen Hei", sans-serif; }
+  .card.xm svg.mm text { fill: #1a1a1a; }
+  .card.xm svg.mm text.lb { fill: #555; paint-order: stroke; stroke: #eef0f5; stroke-width: 3px; }
+  .card.xm .side { position: absolute; left: 120px; top: 120px; width: 170px; font-size: 22px; line-height: 1.7; color: var(--ink-soft); }
+  .card.xm .side b { display: block; font-size: 34px; color: var(--ink); letter-spacing: 3px; margin-bottom: 14px; }
+  .card.xm.ov .mmwrap { left: 120px; top: 96px; width: 1680px; height: 920px; }
+  .card.xm svg.mm text.lg { fill: #444; }
+  .card.xm svg.mm text.ni { fill: #3f7d3a; }
+  .card.xm svg.mm text.ar { fill: #333; }
+  .card.xm.ov svg.mm { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "WenQuanYi Zen Hei", sans-serif; }
+  /* 导图卡底部被图占满：署名移到右上角，页码随之隐藏 */
+  .card.xm .foot { top: 30px; bottom: auto; justify-content: flex-end; }
+  .card.xm .foot > span:first-child { display: none; }
+  .card.xm .head .pg { display: none; }
+
+  /* ===== 封面、经证卡 ===== */
+  .bg-char { right: 40px; top: 60px; font-size: 760px; color: rgba(42,36,30,.045); position: absolute; font-weight: 900; line-height: 1; }
+  .cover { height: 100%; display: grid; grid-template-columns: 1fr 1010px; column-gap: 60px; align-content: center; align-items: center; }
+  .cover .big { font-size: 150px; font-weight: 900; letter-spacing: 16px; line-height: 1.15; }
+  .cover .sub { margin-top: 30px; font-size: 36px; letter-spacing: 5px; color: var(--ink-soft); line-height: 1.7; }
+  .chain { display: flex; flex-direction: column; }
+  .chain .n { display: grid; grid-template-columns: 250px 120px 1fr; align-items: baseline; padding: 20px 28px; background: rgba(255,250,238,.4); border-top: 6px solid var(--ink); }
+  .chain .n.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .chain .n b { font-size: 46px; font-weight: 900; letter-spacing: 4px; }
+  .chain .n em { font-style: normal; font-size: 34px; font-weight: 700; color: var(--cinnabar); letter-spacing: 4px; }
+  .chain .n span { font-size: 28px; color: var(--ink-soft); line-height: 1.5; }
+  .chain .gap { height: 14px; }
+  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .ev { padding: 22px 28px 20px; background: rgba(255,250,238,.45); border-top: 6px solid var(--ink); display: flex; flex-direction: column; }
+  .ev.r { border-top-color: var(--cinnabar); }
+  .ev h3 { font-size: 40px; font-weight: 900; letter-spacing: 4px; }
+  .ev .tag { font-size: 24px; color: var(--cinnabar); letter-spacing: 2px; margin: 2px 0 12px; }
+  .ev .qt { font-size: 29px; line-height: 1.6; border-left: 5px solid var(--cinnabar); padding-left: 18px; margin-bottom: 12px; }
+  .ev p { font-size: 26px; line-height: 1.6; }
+  .ev .s { margin-top: auto; padding-top: 10px; font-size: 21px; color: var(--ink-faint); line-height: 1.45; }
+  .concl { margin-top: 26px; font-size: 32px; line-height: 1.55; font-weight: 700; border-left: 8px solid var(--cinnabar); background: rgba(168,53,42,.08); padding: 16px 28px; }
+  /* 四谛表 + 三转十二行 */
+  .dt { display: grid; grid-template-columns: 170px repeat(4, 1fr); gap: 8px; }
+  .dt .h { text-align: center; padding: 10px 0; font-size: 44px; font-weight: 900; letter-spacing: 6px; border-top: 6px solid var(--ink); background: rgba(255,250,238,.45); }
+  .dt .h.r { border-top-color: var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .dt .h small { display: block; font-size: 21px; font-weight: 400; letter-spacing: 1px; color: var(--ink-soft); }
+  .dt .rl { display: flex; align-items: center; font-size: 26px; font-weight: 700; letter-spacing: 2px; padding-left: 4px; }
+  .dt .rl small { display: block; font-size: 19px; font-weight: 400; color: var(--ink-faint); letter-spacing: 0; }
+  .dt .c { font-size: 23px; line-height: 1.5; padding: 10px 14px; background: rgba(255,250,238,.5); border: 1px solid var(--line); }
+  .dt .c.k { text-align: center; font-size: 27px; font-weight: 700; }
+  .dt .c.k.r { color: var(--cinnabar); }
+
+  /* ===== 八正道 ===== */
+  .bz8t { display: grid; grid-template-columns: 250px 1fr 150px; column-gap: 0; row-gap: 6px; }
+  .bz8t .hd { font-size: 22px; letter-spacing: 3px; color: var(--ink-soft); padding: 0 18px 8px; border-bottom: 3px solid var(--ink); }
+  .bz8t .nm { display: flex; align-items: baseline; gap: 12px; padding: 5px 18px; background: rgba(255,250,238,.5); border-left: 8px solid var(--ink); }
+  .bz8t .nm b { font-size: 31px; font-weight: 900; letter-spacing: 3px; }
+  .bz8t .nm small { font-size: 20px; color: var(--ink-faint); }
+  .bz8t .df { display: flex; align-items: center; padding: 5px 18px; font-size: 25px; line-height: 1.45; background: rgba(255,250,238,.5); }
+  .bz8t .jy { display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 900; letter-spacing: 6px; }
+  .bz8t .nm.hui { border-left-color: #2b7f86; } .bz8t .jy.hui { background: rgba(79,201,207,.22); color: #1f646a; }
+  .bz8t .nm.jie { border-left-color: var(--cinnabar); } .bz8t .jy.jie { background: rgba(168,53,42,.12); color: var(--cinnabar); }
+  .bz8t .nm.ding { border-left-color: #24772a; } .bz8t .jy.ding { background: rgba(60,196,58,.18); color: #1d5f22; }
+  .q { margin-top: 18px; font-size: 27px; line-height: 1.6; letter-spacing: .5px; border-left: 6px solid var(--cinnabar); padding: 4px 0 4px 24px; }
+  .q small { display: block; font-size: 22px; color: var(--ink-soft); }
+
+  /* ===== 第 04 期新增 ===== */
+  .cover .big { font-size: 128px; letter-spacing: 12px; }
+  .cover .pre { font-size: 44px; font-weight: 700; letter-spacing: 10px; color: var(--ink-soft); margin-bottom: 6px; }
+  .d4 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .d4 .n { padding: 20px 26px 18px; background: rgba(255,250,238,.45); border-top: 6px solid var(--ink); }
+  .d4 .n.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .d4 .n b { display: block; font-size: 44px; font-weight: 900; letter-spacing: 4px; }
+  .d4 .n.r b { color: var(--cinnabar); }
+  .d4 .n span { display: block; font-size: 26px; line-height: 1.5; color: var(--ink-soft); margin-top: 8px; }
+  .d4note { margin-top: 26px; font-size: 26px; line-height: 1.6; color: var(--ink-soft); border-left: 4px solid var(--cinnabar); padding-left: 20px; }
+
+  .bars { display: flex; flex-direction: column; gap: 16px; }
+  .bar { display: grid; grid-template-columns: 170px 1fr; align-items: center; column-gap: 18px; }
+  .bar .k { font-size: 30px; font-weight: 700; letter-spacing: 2px; }
+  .bar .v { height: 58px; background: var(--ink); color: #f6e9d6; font-size: 30px; font-weight: 900; display: flex; align-items: center; padding-left: 16px; white-space: nowrap; }
+  .bar .v.r { background: var(--cinnabar); }
+  .bar .v.lt { background: transparent; color: var(--ink); border-left: 6px solid var(--ink); padding-left: 12px; }
+  .bnote { margin-top: 18px; font-size: 22px; color: var(--ink-faint); line-height: 1.5; }
+  .stat { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .big3 { font-size: 92px; font-weight: 900; color: var(--cinnabar); line-height: 1; letter-spacing: 2px; }
+  .big3 small { font-size: 32px; color: var(--ink); margin-left: 8px; letter-spacing: 3px; }
+
+  .nt { display: grid; grid-template-columns: 150px repeat(4, 1fr); gap: 6px; margin-top: 8px; }
+  .nt div { font-size: 24px; text-align: center; padding: 7px 4px; background: rgba(255,250,238,.5); border: 1px solid var(--line); }
+  .nt .h { font-weight: 900; background: transparent; border: 0; border-bottom: 3px solid var(--ink); font-size: 24px; color: var(--ink-soft); letter-spacing: 2px; }
+  .nt .rl { font-weight: 700; text-align: left; padding-left: 10px; border-left: 6px solid var(--ink); }
+  .nt .rl.r { border-left-color: var(--cinnabar); color: var(--cinnabar); }
+
+  .sz { display: grid; grid-template-columns: 200px repeat(4, 1fr); gap: 8px; }
+  .sz .h { text-align: center; padding: 8px 0; font-size: 42px; font-weight: 900; letter-spacing: 6px; border-top: 6px solid var(--ink); background: rgba(255,250,238,.45); }
+  .sz .h.r { border-top-color: var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .sz .rl { display: flex; flex-direction: column; justify-content: center; padding-left: 14px; border-left: 8px solid var(--ink); background: rgba(255,250,238,.45); }
+  .sz .rl b { font-size: 32px; font-weight: 900; letter-spacing: 4px; }
+  .sz .rl small { font-size: 21px; color: var(--ink-soft); }
+  .sz .c { display: flex; align-items: center; justify-content: center; text-align: center; font-size: 27px; font-weight: 700; padding: 14px 8px; background: rgba(255,250,238,.55); border: 1px solid var(--line); }
+  .sz .c small { display: block; font-size: 19px; font-weight: 400; color: var(--cinnabar); margin-top: 2px; }
+  .sz .cc { flex-direction: column; }
+
+  .k7 { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 12px; }
+  .k7 i { font-style: normal; font-size: 25px; padding: 2px 12px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); }
+  .k7 i.r { border-color: var(--cinnabar); color: var(--cinnabar); font-weight: 700; }
+
+  .yi { display: grid; grid-template-columns: 1fr 120px 1fr; align-items: stretch; }
+  .yi .col { display: flex; flex-direction: column; gap: 12px; }
+  .yi .col .t { font-size: 30px; font-weight: 900; letter-spacing: 4px; padding-bottom: 6px; border-bottom: 4px solid var(--ink); }
+  .yi .col.r .t { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .yi .col div.i { font-size: 29px; line-height: 1.45; padding: 12px 20px; background: rgba(255,250,238,.5); border-left: 6px solid var(--ink); }
+  .yi .col.r div.i { border-left-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .yi .col div.i small { font-size: 21px; color: var(--ink-faint); margin-right: 10px; }
+  .yi .mid { display: flex; align-items: center; justify-content: center; font-size: 26px; color: var(--cinnabar); letter-spacing: 4px; writing-mode: vertical-rl; }
+
+  /* ===== 第 05 期新增 ===== */
+  .ch12 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .ch12 div { text-align: center; padding: 14px 0; font-size: 36px; font-weight: 900; letter-spacing: 3px; border: 3px solid var(--ink); background: rgba(255,250,238,.55); position: relative; }
+  .ch12 div small { display: block; font-size: 20px; font-weight: 400; color: var(--ink-faint); letter-spacing: 1px; }
+  .ch12 div.r { border-color: var(--cinnabar); color: var(--cinnabar); }
+
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
+  .flow b { font-size: 28px; font-weight: 900; padding: 8px 14px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); letter-spacing: 1px; }
+  .flow i { font-style: normal; font-size: 22px; color: var(--ink-soft); padding: 0 6px; }
+  .flow.mie b { border-style: dashed; border-color: var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.05); }
+  .flow.mie i { color: var(--cinnabar); }
+  .flow .end { font-size: 26px; font-weight: 700; margin-left: 10px; }
+  .flow.mie .end { color: var(--cinnabar); }
+  .fl { margin-bottom: 14px; }
+  .fl .lab2 { font-size: 30px; font-weight: 900; letter-spacing: 3px; margin-bottom: 10px; }
+  .fl .lab2 small { font-size: 22px; font-weight: 400; color: var(--ink-soft); margin-left: 12px; letter-spacing: 1px; }
+  .fl.r .lab2 { color: var(--cinnabar); }
+
+  .yt { display: grid; grid-template-columns: 120px 1fr 440px; gap: 4px 0; }
+  .yt div { font-size: 23px; line-height: 1.35; padding: 6px 14px; background: rgba(255,250,238,.5); border-bottom: 1px solid var(--line); }
+  .yt .h { background: transparent; font-weight: 900; font-size: 22px; color: var(--ink-soft); letter-spacing: 2px; border-bottom: 3px solid var(--ink); }
+  .yt .n { font-weight: 900; font-size: 26px; letter-spacing: 2px; border-left: 6px solid var(--ink); }
+  .yt .e { color: var(--ink-faint); }
+  .yt .d { color: var(--cinnabar); font-weight: 700; background: rgba(168,53,42,.07); }
+
+  .reed { display: grid; grid-template-columns: 520px 1fr; gap: 50px; align-items: center; }
+  .reed svg { width: 520px; height: 520px; }
+
+  /* ===== 第 06 期新增 ===== */
+  .b8 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .b8 div { text-align: center; padding: 16px 0; font-size: 38px; font-weight: 900; letter-spacing: 4px; border: 3px solid var(--cinnabar); color: var(--cinnabar); background: rgba(255,250,238,.55); }
+  .b8 div small { display: block; font-size: 20px; font-weight: 400; color: var(--ink-faint); letter-spacing: 1px; }
+
+  .df8 { display: grid; grid-template-columns: 190px 1fr; gap: 6px 0; }
+  .df8 .n { display: flex; align-items: center; padding: 6px 18px; font-size: 30px; font-weight: 900; letter-spacing: 3px; border-left: 8px solid var(--cinnabar); background: rgba(168,53,42,.07); color: var(--cinnabar); }
+  .df8 .d { display: flex; align-items: center; padding: 6px 20px; font-size: 26px; line-height: 1.45; background: rgba(255,250,238,.5); }
+  .df8 .d small { color: var(--ink-faint); margin-left: 14px; font-size: 21px; }
+
+  .chain2 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 0; }
+  .chain2 b { font-size: 27px; font-weight: 900; padding: 8px 14px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); }
+  .chain2 i { font-style: normal; font-size: 22px; color: var(--ink-soft); padding: 0 6px; }
+  .chain2.r b { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .chain2.r i { color: var(--cinnabar); }
+  .chain2.g b { border-style: dashed; color: var(--ink-soft); }
+  .chain2 .end { font-size: 25px; font-weight: 700; margin-left: 10px; }
+
+  .ju3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; }
+  .ju3 .j { padding: 22px 26px; border-top: 8px solid var(--ink); background: rgba(255,250,238,.45); }
+  .ju3 .j h3 { font-size: 46px; font-weight: 900; letter-spacing: 6px; }
+  .ju3 .j .items { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+  .ju3 .j .items i { font-style: normal; font-size: 34px; font-weight: 700; padding: 10px 18px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); letter-spacing: 3px; }
+  .ju3 .j.jie { border-top-color: var(--cinnabar); } .ju3 .j.jie h3 { color: var(--cinnabar); } .ju3 .j.jie i { border-color: var(--cinnabar); }
+  .ju3 .j.ding { border-top-color: #24772a; } .ju3 .j.ding h3 { color: #1d5f22; } .ju3 .j.ding i { border-color: #24772a; }
+  .ju3 .j.hui { border-top-color: #2b7f86; } .ju3 .j.hui h3 { color: #1f646a; } .ju3 .j.hui i { border-color: #2b7f86; }
+
+  .ten { display: grid; grid-template-columns: repeat(10, 1fr); gap: 8px; }
+  .ten div { text-align: center; padding: 12px 0; font-size: 26px; font-weight: 900; border: 2px solid var(--ink); background: rgba(255,250,238,.6); writing-mode: vertical-rl; letter-spacing: 6px; height: 170px; display: flex; align-items: center; justify-content: center; margin: 0 auto; width: 100%; }
+  .ten div.x { border: 3px solid var(--cinnabar); color: var(--cinnabar); background: rgba(168,53,42,.08); }
+  .ten div.e { border: 2px dashed var(--line); color: transparent; background: transparent; }
+  .tenrow { display: grid; grid-template-columns: 220px 1fr; gap: 18px; align-items: center; margin-bottom: 16px; }
+  .tenrow .lb { font-size: 30px; font-weight: 900; letter-spacing: 3px; }
+  .tenrow .lb small { display: block; font-size: 22px; font-weight: 400; color: var(--ink-soft); letter-spacing: 1px; }
+
+  /* ===== 第 07 期新增 ===== */
+  .g7 { display: grid; grid-template-columns: 1fr 90px; gap: 10px 0; }
+  .g7 .nm { display: flex; align-items: center; justify-content: space-between; padding: 11px 24px; font-size: 34px; font-weight: 900; letter-spacing: 4px; border-left: 8px solid var(--ink); background: rgba(255,250,238,.5); }
+  .g7 .nm small { font-size: 23px; font-weight: 400; color: var(--ink-soft); letter-spacing: 1px; }
+  .g7 .ct { display: flex; align-items: center; justify-content: center; font-size: 36px; font-weight: 900; color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .g7 .tt { grid-column: 1 / span 2; text-align: right; font-size: 28px; color: var(--ink-soft); padding-top: 4px; }
+  .g7 .tt b { font-size: 40px; color: var(--cinnabar); margin-left: 8px; }
+
+  .tbl { display: grid; gap: 6px; }
+  .tbl div { font-size: 26px; padding: 8px 12px; text-align: center; background: rgba(255,250,238,.5); border: 1px solid var(--line); }
+  .tbl .h { background: transparent; border: 0; border-bottom: 3px solid var(--ink); font-weight: 900; font-size: 25px; color: var(--ink-soft); letter-spacing: 2px; }
+  .tbl .l { text-align: left; font-weight: 900; border-left: 6px solid var(--ink); }
+  .tbl .r { color: var(--cinnabar); font-weight: 900; background: rgba(168,53,42,.07); }
+  .tbl .tx { text-align: left; font-size: 25px; line-height: 1.4; }
+
+  .ji { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 8px; }
+  .ji div { padding: 12px 10px; text-align: center; font-size: 27px; font-weight: 700; line-height: 1.4; background: rgba(255,250,238,.55); border-top: 5px solid var(--ink); }
+  .ji div small { display: block; font-size: 23px; font-weight: 400; color: var(--cinnabar); }
+
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .steps .s4 { padding: 16px 18px; background: rgba(255,250,238,.5); border-top: 6px solid var(--ink); font-size: 26px; line-height: 1.5; }
+  .steps .s4 b { display: block; font-size: 25px; color: var(--cinnabar); letter-spacing: 3px; margin-bottom: 6px; }
+  .steps .s4.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.07); }
+
+  .gen { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .gen .c5 { border: 2px solid var(--ink); background: rgba(255,250,238,.55); text-align: center; }
+  .gen .c5 .a { font-size: 32px; font-weight: 900; padding: 10px 0; letter-spacing: 3px; border-bottom: 2px solid var(--ink); }
+  .gen .c5 .b { font-size: 28px; padding: 12px 0; color: var(--cinnabar); font-weight: 700; }
+  .gen .c5.r { border-color: var(--cinnabar); }
+  .gen .c5.r .a { background: var(--cinnabar); color: #f6e9d6; border-bottom-color: var(--cinnabar); }
+
+  .jb7 { display: flex; align-items: stretch; gap: 0; }
+  .jb7 b { flex: 1; text-align: center; padding: 13px 0; font-size: 27px; font-weight: 900; border: 2px solid var(--ink); background: rgba(255,250,238,.6); }
+  .jb7 i { flex: none; width: 34px; display: flex; align-items: center; justify-content: center; font-style: normal; color: var(--ink-soft); }
+  .jb7 b.up { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .jb7 b.dn { border-color: #2b7f86; color: #1f646a; }
+
+  .lk { display: grid; grid-template-columns: 1fr 66px 1fr 190px; gap: 9px 0; align-items: stretch; }
+  .lk .x { display: flex; align-items: center; padding: 8px 18px; font-size: 27px; font-weight: 700; background: rgba(255,250,238,.55); border-left: 6px solid var(--ink); }
+  .lk .y { display: flex; align-items: center; padding: 8px 18px; font-size: 27px; font-weight: 700; color: var(--cinnabar); background: rgba(168,53,42,.07); }
+  .lk .ar { display: flex; align-items: center; justify-content: center; font-size: 28px; color: var(--ink-soft); }
+  .lk .so { display: flex; align-items: center; justify-content: flex-end; font-size: 22px; color: var(--ink-faint); }
+
+  /* ===== 第 08 期新增 ===== */
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .vs .side { padding: 22px 28px; border-top: 8px solid var(--ink); background: rgba(255,250,238,.5); }
+  .vs .side.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .vs .side h3 { font-size: 44px; font-weight: 900; letter-spacing: 5px; }
+  .vs .side.r h3 { color: var(--cinnabar); }
+  .vs .side p { font-size: 26px; line-height: 1.6; color: var(--ink-soft); margin-top: 8px; }
+
+  .cmp { display: grid; grid-template-columns: 200px 1fr 1fr; gap: 6px; }
+  .cmp div { font-size: 25px; line-height: 1.45; padding: 9px 16px; background: rgba(255,250,238,.5); }
+  .cmp .h { background: transparent; font-weight: 900; font-size: 26px; letter-spacing: 3px; border-bottom: 4px solid var(--ink); }
+  .cmp .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .cmp .l { font-weight: 900; font-size: 27px; letter-spacing: 2px; border-left: 6px solid var(--ink); display: flex; align-items: center; }
+  .cmp .k { background: rgba(168,53,42,.06); }
+
+  .x16 { display: grid; grid-template-columns: 150px repeat(4, 1fr); gap: 6px; }
+  .x16 div { font-size: 23px; text-align: center; padding: 8px 4px; background: rgba(255,250,238,.55); border: 1px solid var(--line); }
+  .x16 .h { background: transparent; border: 0; border-bottom: 3px solid var(--ink); font-weight: 900; font-size: 26px; }
+  .x16 .l { font-weight: 900; text-align: left; border-left: 6px solid var(--ink); }
+  .x16 .last { background: rgba(43,127,134,.15); color: #1f646a; font-weight: 700; }
+
+  .sanji { display: grid; grid-template-columns: 1fr 2.6fr 1fr; gap: 14px; }
+  .sanji .jj { border-top: 8px solid var(--ink); background: rgba(255,250,238,.45); padding: 14px 16px; }
+  .sanji .jj.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.05); }
+  .sanji .jj h4 { font-size: 30px; font-weight: 900; letter-spacing: 3px; margin-bottom: 12px; }
+  .sanji .jj.r h4 { color: var(--cinnabar); }
+  .sanji .zs { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sanji .zs b { font-size: 28px; font-weight: 900; padding: 8px 14px; border: 2px solid var(--ink); background: rgba(255,250,238,.7); }
+  .sanji .jj.r .zs b { border-color: var(--cinnabar); }
+  .sanji .jj small { display: block; font-size: 21px; color: var(--ink-soft); margin-top: 10px; line-height: 1.45; }
+
+  .tri { display: grid; grid-template-columns: 110px 1fr 1fr 1fr; gap: 5px; }
+  .tri div { font-size: 22px; line-height: 1.35; padding: 6px 12px; background: rgba(255,250,238,.5); }
+  .tri .h { background: transparent; font-weight: 900; border-bottom: 3px solid var(--ink); font-size: 23px; color: var(--ink-soft); }
+  .tri .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .tri .n { font-weight: 900; font-size: 25px; border-left: 6px solid var(--ink); }
+  .tri .k { color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .tri .hl { font-weight: 700; }
+
+  .ten10 { display: grid; grid-template-columns: 140px 1fr; gap: 6px 0; }
+  .ten10 .t { display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 900; color: #f6e9d6; background: var(--cinnabar); }
+  .ten10 .t.s { background: var(--ink); }
+  .ten10 .m { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 6px 14px; background: rgba(255,250,238,.5); }
+  .ten10 .m i { font-style: normal; font-size: 23px; padding: 3px 10px; border: 1.5px solid var(--ink); background: rgba(255,250,238,.7); }
+
+  .stage { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .stage .st { border: 2px solid var(--ink); background: rgba(255,250,238,.55); text-align: center; }
+  .stage .st .a { font-size: 24px; color: var(--ink-soft); padding: 10px 0 6px; border-bottom: 1px solid var(--line); }
+  .stage .st .b { font-size: 30px; font-weight: 900; padding: 14px 0; color: var(--cinnabar); }
+  .stage .st.y { border-color: #2b7f86; } .stage .st.y .b { color: #1f646a; }
+  .stage .grp { grid-column: span 5; text-align: center; font-size: 22px; color: var(--ink-soft); border-top: 3px solid var(--ink); padding-top: 6px; }
+  .stage .grp2 { grid-column: span 2; text-align: center; font-size: 22px; color: #1f646a; border-top: 3px solid #2b7f86; padding-top: 6px; }
+
+  .cite { display: grid; grid-template-columns: 1.4fr 140px 1fr; gap: 7px; }
+  .cite div { font-size: 25px; padding: 9px 16px; background: rgba(255,250,238,.5); line-height: 1.4; }
+  .cite .h { background: transparent; border-bottom: 3px solid var(--ink); font-weight: 900; color: var(--ink-soft); font-size: 24px; }
+  .cite .c { text-align: center; }
+  .cite .a { color: var(--cinnabar); font-weight: 700; background: rgba(168,53,42,.06); }
+  /* ===== 第 6 期：四念处对照南传 ===== */
+  .p4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .p4 b { display: flex; align-items: center; justify-content: center; height: 118px; font-size: 64px; font-weight: 900; border: 3px solid var(--ink); background: rgba(255,250,238,.55); }
+  .p4 b.r { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .p4 span { display: block; text-align: center; font-size: 23px; color: var(--ink-soft); margin-top: 6px; letter-spacing: 2px; }
+  .pair { display: grid; grid-template-columns: 1fr 60px 1fr; gap: 8px; margin-top: 22px; align-items: stretch; }
+  .pair div { font-size: 25px; line-height: 1.4; padding: 8px 14px; background: rgba(255,250,238,.5); }
+  .pair .ar { background: transparent; text-align: center; color: var(--cinnabar); font-size: 28px; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .pair .r { background: rgba(168,53,42,.07); color: var(--cinnabar); font-weight: 700; }
+  .pair .h { background: transparent; font-weight: 900; font-size: 23px; color: var(--ink-soft); border-bottom: 3px solid var(--ink); }
+  .pair .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .src4 { display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 8px; }
+  .src4 div { font-size: 26px; line-height: 1.45; padding: 12px 18px; background: rgba(255,250,238,.5); }
+  .src4 .h { background: transparent; border-bottom: 4px solid var(--ink); font-weight: 900; font-size: 27px; letter-spacing: 3px; }
+  .src4 .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .src4 .nm { font-weight: 900; font-size: 30px; }
+  .src4 .nm small { display: block; font-weight: 400; font-size: 21px; color: var(--ink-faint); }
+  .src4 .k { background: rgba(168,53,42,.06); }
+  .src4 .k .nm { color: var(--cinnabar); }
+  .src4 .e { background: transparent; border: 1.5px dashed var(--line); color: var(--ink-faint); display: flex; align-items: center; justify-content: center; }
+  .q6 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+  .q6 .q { padding: 12px 22px; background: rgba(255,250,238,.5); border-left: 6px solid var(--ink); }
+  .q6 .q.r { border-left-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .q6 .q .w { font-size: 24px; letter-spacing: 2px; color: var(--ink-soft); }
+  .q6 .q .w b { color: var(--ink); font-size: 27px; margin-right: 10px; }
+  .q6 .q.r .w b { color: var(--cinnabar); }
+  .q6 .q p { font-size: 26px; line-height: 1.5; margin-top: 4px; }
+  .q6 .q p em { font-style: normal; color: var(--cinnabar); font-weight: 900; }
+  .l3 { display: grid; grid-template-columns: 1.05fr 1fr 0.9fr; gap: 22px; }
+  .l3 .c { background: rgba(255,250,238,.45); border-top: 6px solid var(--ink); padding: 10px 18px 12px; }
+  .l3 .c.r { border-top-color: var(--cinnabar); }
+  .l3 .c h3 { font-size: 29px; font-weight: 900; letter-spacing: 2px; display: flex; justify-content: space-between; align-items: baseline; }
+  .l3 .c h3 span { font-size: 22px; font-weight: 400; color: var(--ink-faint); letter-spacing: 1px; }
+  .l3 .c.r h3 { color: var(--cinnabar); }
+  .l3 ol { list-style: none; margin-top: 6px; }
+  .l3 li { font-size: 22px; line-height: 1.36; letter-spacing: 0; padding: 2px 0 2px 40px; position: relative; border-bottom: 1px solid rgba(42,36,30,.08); }
+  .l3 li i { position: absolute; left: 0; font-style: normal; color: var(--ink-faint); font-size: 19px; width: 32px; text-align: right; top: 4px; }
+  .l3 li.m { color: var(--cinnabar); font-weight: 700; }
+  .l3 li.x { color: var(--ink-faint); }
+  .mtx { display: grid; grid-template-columns: 250px repeat(6, 1fr); gap: 8px; }
+  .mtx div { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 92px; font-size: 26px; background: rgba(255,250,238,.5); line-height: 1.3; }
+  .mtx .h { min-height: 64px; background: transparent; border-bottom: 4px solid var(--ink); font-weight: 900; font-size: 30px; letter-spacing: 3px; }
+  .mtx .n { justify-content: flex-start; padding-left: 20px; border-left: 8px solid var(--ink); font-weight: 900; font-size: 30px; letter-spacing: 2px; flex-direction: column; align-items: flex-start; }
+  .mtx .n small { font-size: 20px; font-weight: 400; color: var(--ink-faint); letter-spacing: 1px; }
+  .mtx .n.r { border-left-color: var(--cinnabar); color: var(--cinnabar); }
+  .mtx .y b { display: inline-flex; width: 58px; height: 58px; border-radius: 50%; align-items: center; justify-content: center; background: var(--ink); color: #f6e9d6; font-size: 30px; font-weight: 900; }
+  .mtx .y.r b { background: var(--cinnabar); }
+  .mtx .y small { display: block; font-size: 19px; color: var(--cinnabar); margin-top: 4px; }
+  .mtx .y { flex-direction: column; }
+  .mtx .o { background: transparent; border: 1.5px dashed var(--line); color: var(--ink-faint); font-size: 22px; }
+  .dn4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .dn4 .c { padding: 14px 20px; background: rgba(255,250,238,.5); border-top: 6px solid var(--ink); }
+  .dn4 .c.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .dn4 .c h3 { font-size: 34px; font-weight: 900; letter-spacing: 3px; }
+  .dn4 .c.r h3 { color: var(--cinnabar); }
+  .dn4 .c p { font-size: 23px; line-height: 1.5; margin-top: 8px; color: var(--ink-soft); }
+  .dn4 .c p b { color: var(--ink); }
+  .dn4 .c.r p b { color: var(--cinnabar); }
+  .st { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+  .st .c { padding: 16px 24px 18px; background: rgba(255,250,238,.5); border-top: 6px solid var(--ink); }
+  .st .c.r { border-top-color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .st .c h3 { font-size: 34px; font-weight: 900; letter-spacing: 3px; }
+  .st .c.r h3 { color: var(--cinnabar); }
+  .st .c .tag { font-size: 22px; color: var(--ink-faint); letter-spacing: 1px; margin-bottom: 10px; }
+  .st .c .ln { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 10px; }
+  .st .c .ln i { font-style: normal; font-size: 25px; padding: 2px 12px; border: 2px solid var(--ink); background: rgba(255,250,238,.6); }
+  .st .c .ln i.r { border-color: var(--cinnabar); color: var(--cinnabar); font-weight: 700; }
+  .st .c .qt { font-size: 29px; line-height: 1.55; border-left: 5px solid var(--cinnabar); padding-left: 16px; }
+  .sa { display: grid; grid-template-columns: 130px 0.75fr 1fr 1.75fr; gap: 6px; }
+  .sa div { font-size: 27px; line-height: 1.4; padding: 12px 16px; background: rgba(255,250,238,.5); }
+  .sa .h { background: transparent; border-bottom: 3px solid var(--ink); font-weight: 900; color: var(--ink-soft); font-size: 24px; }
+  .sa .h.r { color: var(--cinnabar); border-bottom-color: var(--cinnabar); }
+  .sa .n { font-weight: 900; font-size: 29px; border-left: 6px solid var(--ink); }
+  .sa .k { color: var(--cinnabar); background: rgba(168,53,42,.06); }
+  .sa .d { color: var(--ink-soft); }
+  .tri.t6 div { font-size: 27px; line-height: 1.5; padding: 14px 16px; }
+  .tri.t6 .h { font-size: 27px; }
+  .tri.t6 .n { font-size: 30px; }
+</style>
+</head>
+<body class="review">
+
+<!-- ===== 1 封面 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含系列 6</span><span class="pg"></span></div>
+  <div class="bg-char">念</div>
+  <div class="cover" style="grid-template-columns:1fr 900px">
+    <div>
+      <div class="kicker">阿含系列 · 六</div>
+      <div class="pre" style="font-size:34px;letter-spacing:6px;color:var(--ink-soft)">阿含经中的</div>
+      <div class="big">四念处</div>
+      <div class="sub">对照南传<br>中部、长部、相应部</div>
+    </div>
+    <div>
+      <div class="p4">
+        <div><b>身</b><span>身念处</span></div>
+        <div><b>受</b><span>受念处</span></div>
+        <div><b>心</b><span>心念处</span></div>
+        <div><b class="r">法</b><span>法念处</span></div>
+      </div>
+      <div class="pair">
+        <div class="h">汉译阿含</div><div class="h"></div><div class="h r">南传尼柯耶</div>
+        <div>中阿含第 98 经《念处经》</div><div class="ar">⟷</div><div class="r">中部第 10 经、长部第 22 经</div>
+        <div>增一阿含 壹入道品第 1 经</div><div class="ar">⟷</div><div class="r">（同上）</div>
+        <div>杂阿含 念处相应 605–639 经</div><div class="ar">⟷</div><div class="r">相应部 第 47 念处相应</div>
+      </div>
+      <div class="d4note">「有一乘道，净诸众生，令越忧悲，灭恼苦，得如实法，所谓四念处。」<br>——《杂阿含经》卷 24 第 607 经</div>
+    </div>
+  </div>
+  <div class="foot"><span>经文出处均可在 CBETA 检索</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 2 对照的经 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">底本</div>
+  <h1 class="title">对照的三组经：一部讲全的长经，一组短经</h1>
+  <div class="rule"></div>
+  <div class="src4">
+    <div class="h">汉译阿含</div><div class="h r">南传尼柯耶（汉译南传大藏经）</div><div class="h">说法地点</div>
+    <div><span class="nm">中阿含第 98 经《念处经》<small>卷 24 因品 · 四念处讲得最全的一经</small></span></div>
+    <div class="k"><span class="nm">中部第 10 经《念处经》<small>MN 10 · 汉译南传 N09</small></span><span class="nm" style="margin-top:8px">长部第 22 经《大念处经》<small>DN 22 · 汉译南传 N07</small></span></div>
+    <div>中阿含：拘楼瘦剑磨瑟昙拘楼都邑<br>中部：库卢国康摩萨单摩聚落<br>长部：拘楼国剑磨瑟昙</div>
+    <div><span class="nm">增一阿含 壹入道品第 1 经<small>卷 12 · 称四念处为「四意止」</small></span></div>
+    <div class="e">南传没有单独对应的一经</div>
+    <div>舍卫国祇树给孤独园</div>
+    <div><span class="nm">杂阿含 念处相应<small>卷 24 · 第 605–639 经，共 35 经</small></span></div>
+    <div class="k"><span class="nm">相应部 第 47 念处相应<small>SN 47 · 汉译南传 N17</small></span></div>
+    <div>各经不一：舍卫国、王舍城、波罗奈、私伽陀聚落……</div>
+  </div>
+  <div class="concl" style="font-size:27px">南传引文依 CBETA 收录的《汉译南传大藏经》（元亨寺版）。名称：中阿含「念处」、增一「意止」；受念处，中阿含作「觉」，增一作「痛」。</div>
+  <div class="foot"><span>佛学图文 · 阿含经中的四念处</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 3 一乘道 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">开头一句</div>
+  <h1 class="title">六部经的开头：都说四念处是「一乘道」</h1>
+  <div class="rule" style="margin:10px 0 16px"></div>
+  <div class="q6">
+    <div class="q"><div class="w"><b>杂阿含 607</b>舍卫国</div><p>「有<em>一乘道</em>，净诸众生，令越忧悲，灭恼苦，得如实法，所谓四念处」</p></div>
+    <div class="q r"><div class="w"><b>相应部 47.1</b>毗舍离菴罗园</div><p>「有此<em>一乘道</em>，能使众生清净、超愁悲、灭苦忧、证得正理、现证涅槃，谓四念处」</p></div>
+    <div class="q"><div class="w"><b>中阿含 98</b>拘楼瘦</div><p>「有<em>一道</em>净众生，度忧畏，灭苦恼，断啼哭，得正法，谓四念处」</p></div>
+    <div class="q r"><div class="w"><b>中部 10</b>库卢国</div><p>「此有<em>一法</em>，即四念处也」</p></div>
+    <div class="q"><div class="w"><b>增一阿含 壹入道品</b>舍卫国</div><p>「有<em>一入道</em>，净众生行，除去愁忧，无有诸恼，得大智慧，成泥洹证」</p></div>
+    <div class="q r"><div class="w"><b>长部 22</b>拘楼国</div><p>「<em>唯一趣向道</em>，即四念处」</p></div>
+  </div>
+  <div class="concl" style="font-size:27px">增一阿含自己解释：「云何名为一入？所谓专一心，是谓一入。云何为道？所谓贤圣八品道」</div>
+  <div class="foot"><span>一乘道、一道、一入道、一法、唯一趣向道：同一个词的不同译法</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 4 身念处三列 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">身念处</div>
+  <h1 class="title" style="font-size:52px">观身的修法：中阿含 18 种，中部 14 种，增一 11 种</h1>
+  <div class="rule" style="margin:8px 0 12px"></div>
+  <div class="l3">
+    <div class="c"><h3>中阿含第 98 经<span>18 种</span></h3><ol>
+      <li><i>1</i>四威仪：行住坐卧、眠寤</li>
+      <li><i>2</i>正知：出入、屈伸、着衣持钵</li>
+      <li class="m"><i>3</i>以善法念治恶念（木工喻）</li>
+      <li class="m"><i>4</i>以心治心（二力士喻）</li>
+      <li><i>5</i>出入息</li>
+      <li class="m"><i>6</i>离生喜乐遍身（澡豆喻）</li>
+      <li class="m"><i>7</i>定生喜乐遍身（山泉喻）</li>
+      <li class="m"><i>8</i>无喜生乐遍身（青莲喻）</li>
+      <li class="m"><i>9</i>清净心遍身（七肘衣喻）</li>
+      <li class="m"><i>10</i>光明想</li>
+      <li class="m"><i>11</i>观相（坐观卧人）</li>
+      <li><i>12</i>不净：发髦爪齿……脑及脑根</li>
+      <li><i>13</i>六界：地水火风<b class="red">空识</b></li>
+      <li><i>14</i>死尸：乌鵄啄、犲狼食</li>
+      <li><i>15</i>骸骨青色，骨璅在地</li>
+      <li><i>16</i>离皮肉血，唯筋相连</li>
+      <li><i>17</i>骨节解散，散在诸方</li>
+      <li><i>18</i>骨白如螺，腐坏碎粖</li>
+    </ol></div>
+    <div class="c r"><h3>中部第 10 经<span>14 种</span></h3><ol>
+      <li><i>1</i>出入息（辘轳工喻）</li>
+      <li><i>2</i>四威仪：行立坐卧</li>
+      <li><i>3</i>正知：往归屈伸、饮食便利</li>
+      <li><i>4</i>不净：发髦爪齿……小便</li>
+      <li><i>5</i>四界：地水火风（屠牛喻）</li>
+      <li><i>6</i>死尸膨胀，青黑腐烂</li>
+      <li><i>7</i>鸟、鹰、野狗啄噉</li>
+      <li><i>8</i>骸骨带血肉，筋连</li>
+      <li><i>9</i>肉隤血污，筋连</li>
+      <li><i>10</i>无血肉，唯筋连</li>
+      <li><i>11</i>骨节解散，散乱诸方</li>
+      <li><i>12</i>骨白似螺色</li>
+      <li><i>13</i>经年堆积</li>
+      <li><i>14</i>腐烂为碎</li>
+    </ol><p style="font-size:21px;color:var(--ink-faint);margin-top:8px">长部第 22 经同</p></div>
+    <div class="c"><h3>增一 壹入道品<span>11 种</span></h3><ol>
+      <li><i>1</i>不净：毛发爪齿……髓脑</li>
+      <li><i>2</i>四界（屠牛喻）</li>
+      <li class="m"><i>3</i>诸孔漏出不净</li>
+      <li><i>4</i>死尸一宿至七宿</li>
+      <li><i>5</i>乌鹊、虎狼噉食</li>
+      <li><i>6</i>噉半散落</li>
+      <li><i>7</i>肉尽唯骨，血所涂染</li>
+      <li><i>8</i>筋缠束薪</li>
+      <li><i>9</i>骨节分散</li>
+      <li><i>10</i>白色、白珂色</li>
+      <li><i>11</i>骨青瘀</li>
+      <li class="x" style="padding-left:0;border:0;margin-top:10px">没有出入息、四威仪、正知</li>
+    </ol></div>
+  </div>
+  <div class="foot"><span>红字：中部第 10 经没有的项目</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 5 身念处差异 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">身念处 · 四处不同</div>
+  <h1 class="title">出入息排第几，四禅放在哪，身有几界</h1>
+  <div class="rule"></div>
+  <div class="cols2" style="gap:22px">
+    <div class="ev"><h3>出入息</h3><div class="tag">位置不同</div><p>中部第 10 经排第一：「或长出息，知『予长出息』」。中阿含排第五，在四威仪、正知、两种治心之后。增一阿含这一经没有出入息。</p></div>
+    <div class="ev r"><h3>四禅</h3><div class="tag">归在哪一念处</div><p>中阿含放在身念处，第 6 到 9 种，各有比喻：澡豆、山泉、青莲、七肘衣。中部第 10 经的身念处没有四禅；长部第 22 经在法念处四谛的「正定」下讲四禅。增一阿含放在法念处。</p></div>
+    <div class="ev"><h3>界</h3><div class="tag">四界与六界</div><p>中阿含：「地界、水界、火界、风界、空界、识界」，屠儿杀牛「分作六段」。中部、增一阿含：地、水、火、风四界。</p></div>
+    <div class="ev"><h3>中阿含独有</h3><div class="tag">中部、增一都没有</div><p>「生恶不善念，以善法念治断灭止」（木工喻）；「齿齿相著，舌逼上腭，以心治心」（二力士喻）；「念光明想」；「善受观相」。</p></div>
+  </div>
+  <div class="foot"><span>中阿含第 81 经《念身经》也列了这一组身念处修法</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 6 受与心 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">受念处 · 心念处</div>
+  <h1 class="title">受都从乐、苦、不苦不乐分起；心的对数不一样</h1>
+  <div class="rule" style="margin:10px 0 14px"></div>
+  <div class="tri t6" style="grid-template-columns:170px 1fr 1fr 1fr;gap:8px">
+    <div class="h">项</div><div class="h r">中部第 10 经</div><div class="h">中阿含第 98 经</div><div class="h">增一 壹入道品</div>
+    <div class="n">名称</div><div class="k">受</div><div>觉</div><div>痛</div>
+    <div class="n">受</div><div class="k">乐、苦、不苦不乐；各分「物质之」「非物质之」——共 9 种</div><div>乐、苦、不苦不乐；再分身、心、食、无食、欲、无欲</div><div>乐、苦、不苦不乐；各分「食」「不食」——共 9 种</div>
+    <div class="n">心</div><div class="k">8 对：贪、瞋、痴、摄与散、高广、有上、定、解脱</div><div>10 对：欲、恚、痴、秽污、合与散、下与高、小与大、修、定、解脱</div><div>12 对：爱欲、瞋恚、愚痴、爱念、受入、乱、散落、普遍、大、无量、三昧、解脱</div>
+    <div class="n">每项结句</div><div class="k">内、外、内外；观集法、灭法；「无有依止而住，即不执著世间」</div><div>「观内身如身，观外身如身，立念在身，有知有见，有明有达」</div><div>「彼习法而自娱乐，亦观尽法，复观习尽之法」</div>
+  </div>
+  <div class="foot"><span>中部分物质、非物质，增一分食、不食，中阿含分食、无食：三处都把受再分两类</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 7 法念处矩阵 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">法念处</div>
+  <h1 class="title">观法观什么：南传五项，中阿含三项，增一两项</h1>
+  <div class="rule"></div>
+  <div class="mtx">
+    <div class="h"></div><div class="h">五盖</div><div class="h">五取蕴</div><div class="h">六处</div><div class="h">七觉支</div><div class="h">四圣谛</div><div class="h">四禅</div>
+    <div class="n r">中部第 10 经<small>MN 10</small></div><div class="y r"><b>1</b></div><div class="y r"><b>2</b></div><div class="y r"><b>3</b></div><div class="y r"><b>4</b></div><div class="y r"><b>5</b></div><div class="o">—</div>
+    <div class="n r">长部第 22 经<small>DN 22 大念处经</small></div><div class="y r"><b>1</b></div><div class="y r"><b>2</b></div><div class="y r"><b>3</b></div><div class="y r"><b>4</b></div><div class="y r"><b>5</b><small>逐谛展开</small></div><div class="o">在正定下</div>
+    <div class="n">中阿含第 98 经</div><div class="y"><b>2</b></div><div class="o">—</div><div class="y"><b>1</b></div><div class="y"><b>3</b></div><div class="o">—</div><div class="o">在身念处</div>
+    <div class="n">增一 壹入道品</div><div class="o">—</div><div class="o">—</div><div class="o">—</div><div class="y"><b>1</b></div><div class="o">—</div><div class="y"><b>2</b></div>
+  </div>
+  <div class="concl" style="font-size:27px">中阿含三项依次结作「谓内六处」「谓五盖也」「谓七觉支」；增一阿含开头说「所谓当灭五盖，思惟四意止」，五盖放在总纲里。</div>
+  <div class="foot"><span>数字是该经讲述的先后次序</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 8 大念处经四谛 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">长部《大念处经》多出来的部分</div>
+  <h1 class="title">法念处的最后一项，长部把四圣谛逐谛讲开</h1>
+  <div class="rule" style="margin:10px 0 16px"></div>
+  <p style="font-size:27px;margin-bottom:18px">中部第 10 经这一项只有四句：「如实知『此是苦』，如实知『此是苦之集』，如实知『此是苦之灭』，如实知『此是致苦灭之道』」。长部第 22 经接着逐谛解释：</p>
+  <div class="dn4">
+    <div class="c"><h3>苦谛</h3><p>生、老、死、忧、悲、苦、恼、闷、求不得，逐一下定义；「约略言之，五取蕴是苦」</p></div>
+    <div class="c"><h3>集谛</h3><p>爱「能引导再生」，分欲爱、有爱、无有爱。爱在哪里生起：<b>六根、六境、六识、六触、六受、六想、六思、六爱、六寻、六伺</b>，凡可爱可喜处</p></div>
+    <div class="c"><h3>灭谛</h3><p>「对彼爱之无余离欲、灭尽、舍离、弃舍、解脱、无染」；爱在同样的六十处舍弃、止灭</p></div>
+    <div class="c r"><h3>道谛</h3><p>八支圣道逐支定义。<b>正念</b>：于身观身、于受、于心、于法——就是四念处。<b>正定</b>：初禅到第四禅</p></div>
+  </div>
+  <div class="concl" style="font-size:28px">四念处的法念处里有四圣谛；四圣谛的道谛里，正念又是四念处。</div>
+  <div class="foot"><span>长部第 22 经，汉译南传 N07</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 9 修多久 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">修习的结果</div>
+  <h1 class="title">七年到七日；中阿含一直说到须臾</h1>
+  <div class="rule"></div>
+  <div class="st">
+    <div class="c"><h3>中部 · 长部</h3><div class="tag">第 10 经、第 22 经</div>
+      <div class="ln"><i>七年…一年</i><i>七月…半月</i><i class="r">七日</i></div>
+      <div class="qt">「于二果中可豫期一果，即：于现法得究竟智，又，若有依者，则不还位也」</div></div>
+    <div class="c r"><h3>中阿含</h3><div class="tag">第 98 经</div>
+      <div class="ln"><i>七年…一年</i><i>七月…一月</i><i>七日七夜…一日一夜</i><i class="r">须臾</i></div>
+      <div class="qt">「少少须臾顷立心正住四念处者，彼朝行如是，暮必得升进，暮行如是，朝必得升进」</div></div>
+    <div class="c"><h3>增一阿含</h3><div class="tag">壹入道品第 1 经</div>
+      <div class="ln"><i>不说年月</i></div>
+      <div class="qt">「依一入道众生得清净，远愁忧，无复喜想，便逮智慧，得涅槃证。所谓灭五盖，修四意止也」</div></div>
+  </div>
+  <div class="d4note" style="font-size:26px;margin-top:30px">中阿含第 98 经开头还有一段中部没有的话：过去、未来、现在的如来，都「悉断五盖——心秽、慧羸，立心正住于四念处，修七觉支，得觉无上正尽之觉」。长部第 16 经，舍利弗赞佛时也这样说。</div>
+  <div class="foot"><span>二果：现法得究竟智（阿罗汉），或有余得阿那含（不还）</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 10 杂阿含 × 相应部 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">杂阿含 × 相应部</div>
+  <h1 class="title">两部念处相应：比喻经一一对得上</h1>
+  <div class="rule" style="margin:10px 0 12px"></div>
+  <div class="sa">
+    <div class="h">杂阿含</div><div class="h r">相应部 47</div><div class="h">内容</div><div class="h">不同处</div>
+    <div class="n">607</div><div class="k">47.1 菴罗</div><div>一乘道</div><div class="d">舍卫国／毗舍离菴罗园</div>
+    <div class="n">609</div><div class="k">47.42 集起</div><div>四念处的集与灭</div><div class="d">法的集：杂阿含「忆念」，相应部「作意」</div>
+    <div class="n">616</div><div class="k">47.8 厨士</div><div>厨士不懂主人口味</div><div class="d">杂阿含：「当取自心相，莫令外散」</div>
+    <div class="n">617</div><div class="k">47.6 鹰</div><div>鹌鹑与鹰，父母境界</div><div class="d">杂阿含多一首鹌鹑（罗婆）说的偈</div>
+    <div class="n">619</div><div class="k">47.19 私伽陀</div><div>缘幢伎师，自护护他</div><div class="d">谁的说法被肯定，两经不同</div>
+    <div class="n">620</div><div class="k">47.7 猿猴</div><div>黐胶，五处被粘</div><div class="d">杂阿含多一段：「入村乞食，不善护身，不守根门」</div>
+    <div class="n">623</div><div class="k">47.20 国土</div><div>持满油钵过人群</div><div class="d">相应部落在身念；杂阿含说到四念处，多一首偈</div>
+    <div class="n">638</div><div class="k">47.13 纯陀</div><div>舍利弗涅槃，自洲法洲</div><div class="d">情节相同</div>
+  </div>
+  <div class="foot"><span>杂阿含念处相应：卷 24 第 605–639 经；相应部：汉译南传 N17</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 11 缘幢伎师 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">缘幢伎师 · 自护护他</div>
+  <h1 class="title">竿上的师徒：相应部肯定弟子，杂阿含由师父合说</h1>
+  <div class="rule"></div>
+  <div class="vs">
+    <div class="side r"><h3>相应部 47.19</h3>
+      <p>师父：「汝护我，我护汝」。弟子迷勒迦：「汝须护己，我当自护」。</p>
+      <p>世尊：「犹如弟子迷勒迦对乃师之所言……应以『自护』以修习念处，应以『护他』以修习念处」。</p>
+      <p>自护：「依修习、多修」。护他：「依于忍辱、无害、慈爱、哀愍」。</p></div>
+    <div class="side"><h3>杂阿含 619</h3>
+      <p>师父：「汝等于幢上下向护我，我亦护汝」。弟子：「但当各各自爱护」。</p>
+      <p>师父：「如汝所言，各自爱护，然其此义亦如我说，己自护时即是护他，他自护时亦是护己」。</p>
+      <p>自护：「心自亲近，修习随护作证」。护他：「不恐怖他、不违他、不害他，慈心哀彼」。</p></div>
+  </div>
+  <div class="concl" style="font-size:28px">两经结语相同：自护的，修四念处；护他的，也修四念处。相应部：「自护者则护他，护他者则自护」</div>
+  <div class="foot"><span>缘幢伎师：在竿上表演的杂技艺人</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<!-- ===== 12 油钵与父母境界 ===== -->
+<section class="card">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含经中的四念处</span><span class="pg"></span></div>
+  <div class="kicker">油钵 · 父母境界</div>
+  <h1 class="title">护住一钵油；待在自己的田埂里</h1>
+  <div class="rule"></div>
+  <div class="cols2">
+    <div class="ev r"><h3>持满油钵</h3><div class="tag">杂阿含 623 · 相应部 47.20</div>
+      <div class="qt">「若失一渧油者，辄当斩汝命」</div>
+      <p>杂阿含：比丘答，那人「唯一其心，系念油钵，于世间美色及大众中徐步而过，不敢顾眄」。</p>
+      <p>相应部：「『油满之瓶』，即身念之增上语是」。</p></div>
+    <div class="ev"><h3>父母境界</h3><div class="tag">杂阿含 617、620 · 相应部 47.6、47.7</div>
+      <div class="qt">「自处父母境界者，谓四念处」</div>
+      <p>鹌鹑躲进田埂的土块下，追来的鹰撞死在土块上。猿猴碰了猎人的黐胶，两手两脚和嘴五处被粘住。他境界是五欲。</p>
+      <p>相应部：「何为比丘之自行处、父母境界耶？谓四念处是」。</p></div>
+  </div>
+  <div class="concl" style="font-size:27px">四部阿含与南传三经：身受心法四项、一乘道、七年到七日，这些相同；每一项下面列什么、排第几、用什么比喻，各有出入。</div>
+  <div class="foot"><span>佛学图文 · 阿含系列 6</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+
+<script>
+  var cards = document.querySelectorAll('.card');
+  cards.forEach(function (el, i) {
+    el.id = 'c' + (i + 1);
+    var pg = el.querySelector('.pg');
+    if (pg) pg.textContent = (i + 1) + ' / ' + cards.length;
+  });
+  var m = location.search.match(/[?&]c=(\d+)/);
+  if (m) {
+    document.body.className = 'single';
+    var el = document.getElementById('c' + m[1]);
+    if (el) el.classList.add('on');
+  }
+</script>
+</body>
+</html>

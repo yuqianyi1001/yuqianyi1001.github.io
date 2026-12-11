@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>阿含经中的四念处 · 封面</title>
+<style>
+  /* 本机没有宋体时（Linux 预览）用 Noto Serif SC；Mac 上用 Songti SC */
+  @font-face { font-family: "PreviewSerif"; font-weight: 400; src: local("Songti SC"), url("file:///root/.fonts/nss-400.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 700; src: local("Songti SC Bold"), url("file:///root/.fonts/nss-700.woff2"); }
+  @font-face { font-family: "PreviewSerif"; font-weight: 900; src: local("Songti SC Black"), url("file:///root/.fonts/nss-900.woff2"); }
+  :root {
+    --paper: #f2e8d2;
+    --paper-deep: #e6d7b8;
+    --ink: #2a241e;
+    --ink-soft: #5e5448;
+    --ink-faint: #9a8d7a;
+    --cinnabar: #a8352a;
+    --cinnabar-soft: #c9685a;
+    --line: rgba(42, 36, 30, 0.22);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #8a8072;
+    font-family: "Songti SC", "STSong", "PreviewSerif", serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  body.review { padding: 40px 0; }
+  body.review .card { margin: 0 auto 40px; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  body.single { background: var(--paper); }
+  body.single .card:not(.on) { display: none !important; }
+  body.single .card.on { display: block; }
+
+  .card {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    overflow: hidden;
+    padding: 110px 96px 120px;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(ellipse at 50% 40%, rgba(255,250,238,.55) 0%, rgba(255,250,238,0) 60%),
+      radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(120,90,50,.16) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .27  0 0 0 0 .17  0 0 0 .10 0'/></filter><rect width='400' height='400' filter='url(%23n)'/></svg>"),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.012 .04' numOctaves='2' seed='7'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .22  0 0 0 .07 0'/></filter><rect width='900' height='900' filter='url(%23f)'/></svg>");
+  }
+  .card { width: 1440px; height: 1080px; }
+  body.r34 .card { width: 1080px; height: 1440px; }
+  .head, .foot { position: absolute; left: 72px; right: 72px; display: flex; justify-content: space-between; color: var(--ink-faint); }
+  .head { top: 52px; font-size: 24px; letter-spacing: 4px; align-items: center; }
+  .head .series::before { content: ""; display: inline-block; width: 12px; height: 12px; background: var(--cinnabar); margin-right: 14px; vertical-align: 2px; }
+  .foot { bottom: 46px; font-size: 22px; letter-spacing: 3px; align-items: flex-end; }
+  .foot .sign { display: flex; align-items: center; gap: 18px; }
+  .foot .url { text-align: right; line-height: 1.45; }
+  .seal { display: inline-flex; align-items: center; justify-content: center; width: 66px; height: 66px; border-radius: 6px; background: var(--cinnabar); color: #f6e9d6; font-size: 20px; line-height: 1.05; font-weight: 700; writing-mode: vertical-rl; letter-spacing: 1px; box-shadow: inset 0 0 0 3px var(--cinnabar), inset 0 0 0 5px rgba(246,233,214,.8); transform: rotate(-2deg); }
+  .bg-char { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -52%); font-size: 900px; font-weight: 900; line-height: 1; color: rgba(42,36,30,.04); }
+  .main { position: absolute; left: 72px; right: 72px; top: 120px; bottom: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .kicker { font-size: 30px; letter-spacing: 8px; color: var(--cinnabar); }
+  .pre { margin-top: 14px; font-size: 40px; letter-spacing: 10px; color: var(--ink-soft); }
+  .big { font-size: 170px; font-weight: 900; letter-spacing: 20px; line-height: 1.15; margin-right: -20px; }
+  .sub { margin-top: 8px; font-size: 36px; letter-spacing: 6px; color: var(--ink-soft); }
+  .sub b { color: var(--cinnabar); }
+  .p4 { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 150px); gap: 18px; }
+  .p4 b { display: flex; align-items: center; justify-content: center; height: 130px; font-size: 76px; font-weight: 900; border: 3px solid var(--ink); background: rgba(255,250,238,.55); }
+  .p4 b.r { border-color: var(--cinnabar); color: var(--cinnabar); }
+  .p4 span { display: block; margin-top: 8px; font-size: 22px; letter-spacing: 3px; color: var(--ink-soft); }
+  .pr { margin-top: 36px; font-size: 26px; line-height: 1.75; letter-spacing: 2px; color: var(--ink-soft); }
+  .pr b { color: var(--ink); font-weight: 700; }
+  .pr i { font-style: normal; color: var(--cinnabar); margin: 0 12px; }
+  body.r34 .big { font-size: 180px; }
+  body.r34 .p4 { grid-template-columns: repeat(2, 200px); gap: 18px 24px; margin-top: 48px; }
+  body.r34 .p4 b { height: 150px; font-size: 84px; }
+  body.r34 .pr { margin-top: 44px; font-size: 28px; }
+</style>
+</head>
+<body class="single">
+<section class="card on">
+  <div class="head"><span class="series">佛学图文 · 09 · 阿含系列 6</span><span>CBETA 可检索</span></div>
+  <div class="bg-char">念</div>
+  <div class="main">
+    <div class="kicker">阿含系列 · 六</div>
+    <div class="pre">阿含经中的</div>
+    <div class="big">四念处</div>
+    <div class="sub">对照<b>南传</b>：中部 · 长部 · 相应部</div>
+    <div class="p4">
+      <div><b>身</b><span>身念处</span></div>
+      <div><b>受</b><span>受念处</span></div>
+      <div><b>心</b><span>心念处</span></div>
+      <div><b class="r">法</b><span>法念处</span></div>
+    </div>
+    <div class="pr"><b>中阿含第 98 经</b><i>⟷</i>中部第 10 经 · 长部第 22 经<br><b>杂阿含念处相应</b><i>⟷</i>相应部第 47 念处相应</div>
+  </div>
+  <div class="foot"><span>经文出处均可在 CBETA 检索</span><span class="sign"><span class="url">sutratoday.com<br>愚千一 · yuqianyi.com</span><span class="seal">愚千一</span></span></div>
+</section>
+<script>if (/[?&]r=3x4/.test(location.search)) document.body.classList.add('r34');</script>
+</body>
+</html>
