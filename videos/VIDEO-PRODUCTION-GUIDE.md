@@ -373,6 +373,18 @@ slidev 项目（旧）用的是 `Fontsize 38`、`MarginV 70`、`Outline 8`：PPT
 3. 章节时间戳（让 YouTube 算法识别为深度内容）
 4. AI 推荐底层信号自检（主题词重复、经典名、人物、系列标识、受众明示、长尾词、章节戳、立场标识 等）
 
+### 封面图：三个尺寸
+
+每个视频（单集和合集）都出三张封面，放在项目的 `out/` 里，PNG 和 JPG 各一份：
+
+| 文件 | 尺寸 | 做法 |
+|---|---|---|
+| `cover-16x9` | 1920×1080 | 横版原图 |
+| `cover-4x3` | 1440×1080 | 从 16:9 居中裁切 x=240–1680，所以 16:9 版的文字、页眉页脚、印章都要放在 x=300–1620 之内 |
+| `cover-3x4` | 1080×1440 | 竖版单独排版（`cover-3x4.html`），不是裁切 |
+
+导出后三张都要看一遍：文字不出界、不贴页眉页脚。参照 `agama-series-compilation/`（`cover.html`、`cover-3x4.html`、`render_cover.sh`）。图文单集的第一张图卡是 16:9 封面；4:3 和 3:4 另外出。
+
 ### 简繁互转
 
 用 OpenCC 的 `s2t`（与「佛学图文」02、03 期一致：爲、衆、裏）。云端没有 opencc 命令时：`pip install opencc-python-reimplemented`，`opencc.OpenCC('s2t').convert(text)`。中文常用术语手工微调（如「軟件」/「軟體」）。
