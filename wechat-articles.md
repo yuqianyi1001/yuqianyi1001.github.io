@@ -6,15 +6,59 @@ permalink: /wechat-articles/
 
 微信公众号「愚千一」的全部发表记录快照，从公众号后台「发表记录」导出。
 
-* 快照时间：**2026-09-06 13:24**（此后新发表的内容不在本表中）
-* 共 **338** 条（文章 / 图文 / 视频 / 其他）
+* 快照时间：**2026-12-13 00:49**（此后新发表的内容不在本表中）
+* 共 **382** 条（文章 / 图文 / 视频 / 其他）
 * 「博客」列为对应的本站文章（按标题匹配，图文与文章同标题的共用一篇）
 
 
-## 2026 年（65 条）
+## 2026 年（109 条）
 
 | 日期 | 类型 | 标题 | 博客 |
 | --- | --- | --- | --- |
+| 2026-12-11 | 文章 | [阿含经中的四念处：对照南传中部、长部与相应部](https://mp.weixin.qq.com/s/chgpb_jNcdCcvzYNYxsGsA) | [✓](/agama-satipatthana/) |
+| 2026-12-01 | 文章 | [佛教是消极避世的吗？谈出世间法、菩萨道与自度度人](https://mp.weixin.qq.com/s/5nJWz0KQkUEx8Jcffx6ZJA) | [✓](/bodhisattva-in-daily-life/) |
+| 2026-11-29 | 文章 | [佛教为什么反对宿命论？从命理学谈到因果与改命](https://mp.weixin.qq.com/s/UBZfXMuXGQfc-2A2sHopyw) | [✓](/karma-and-destiny/) |
+| 2026-11-20 | 文章 | [《八识规矩颂》100 问（含答案）](https://mp.weixin.qq.com/s/GlB1OFyEVVcG5vexswYPqQ) | [✓](/bashi-guiju-song-100-wen-da/) |
+| 2026-11-18 | 文章 | [阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://mp.weixin.qq.com/s/dooDeQZzwjTv7Alj38NgWA) | [✓](/agama-vs-kosa/) |
+| 2026-11-14 | 文章 | [阿含经中的三十七道品：七组修法，怎样说，怎样连在一起](https://mp.weixin.qq.com/s/hPrQKJxL8vR57hKAVuCa4A) | [✓](/agama-37-aids/) |
+| 2026-11-06 | 文章 | [《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://mp.weixin.qq.com/s/4DfdO7hXBZUSuSiU96PmHA) | [✓](/baifa-5-path-of-seeing-arhatship/) |
+| 2026-11-05 | 文章 | [《大乘百法明门论》第四讲：与三十七道品](https://mp.weixin.qq.com/s/NdbbIHNbsIO1_UQ92sxLjg) | [✓](/baifa-4-thirty-seven-aids/) |
+| 2026-11-04 | 文章 | [《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://mp.weixin.qq.com/s/hZkxaAJcp-0zYG2CDl-r_g) | [✓](/baifa-3-aggregates-bases-elements/) |
+| 2026-11-03 | 文章 | [《大乘百法明门论》第二讲：心王与心所](https://mp.weixin.qq.com/s/OVv2wMiSzI86QsvOXb4cbg) | [✓](/baifa-2-mind-and-mental-factors/) |
+| 2026-11-02 | 文章 | [《大乘百法明门论》第一讲：五位百法](https://mp.weixin.qq.com/s/BZG4UfBunYxzsxHPDZOu-A) | [✓](/baifa-1-hundred-dharmas/) |
+| 2026-11-01 | 文章 | [从美国回国，手机怎么用？我折腾过的几种方案](https://mp.weixin.qq.com/s/LxHaGfg-UhkOtlA2wV5ZPg) | [✓](/using-phone-in-china/) |
+| 2026-10-29 | 文章 | [阿含经中的八正道：古仙人走过的路](https://mp.weixin.qq.com/s/2nCBbmgWwORw4vGLJ4qm3g) | [✓](/agama-eightfold-path/) |
+| 2026-10-28 | 文章 | [阿含经中的十二因缘：此有故彼有，此起故彼起](https://mp.weixin.qq.com/s/8nC4iJjY_mtToB406Fw77A) | [✓](/agama-twelve-links/) |
+| 2026-10-24 | 文章 | [阿含经中的四圣谛：四部阿含怎样解释苦集灭道](https://mp.weixin.qq.com/s/kgONxiHueu13mhdi3risSA) | [✓](/agama-four-noble-truths/) |
+| 2026-10-20 | 文章 | [梦参长老讲述虚云、弘一等大师（座谈逐字稿）](https://mp.weixin.qq.com/s/0RmAhw4volgGBmhtouaxxg) |  |
+| 2026-10-16 | 图文 | [四圣谛：佛教的核心思想，十二因缘、八正道](https://mp.weixin.qq.com/s/hSBKhQs8z1tZTkTCcQtNBg) | [✓](/four-noble-truths/) |
+| 2026-10-15 | 文章 | [四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://mp.weixin.qq.com/s/WAOWCjbWcDSwmZmyhfesvA) | [✓](/four-noble-truths/) |
+| 2026-10-13 | 文章 | [所知障，是知道得太多吗？](https://mp.weixin.qq.com/s/-y48EXegC7T7-7TV0RCZQw) | [✓](/what-is-jneyavarana/) |
+| 2026-10-06 | 图文 | [念诵AI计数器，支持打卡和分享了](https://mp.weixin.qq.com/s/oZ_XzHuQ2Yo8BEiyg6hnLw) |  |
+| 2026-10-06 | 文章 | [佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://mp.weixin.qq.com/s/f5GqlhtFr77g2HiJuIxA_g) | [✓](/buddhism-four-systems/) |
+| 2026-10-05 | 图文 | [今文佛典 增加了打卡和分享功能了](https://mp.weixin.qq.com/s/5AMg41HqtKlkUHw4GHuSVw) |  |
+| 2026-10-04 | 图文 | [征集念诵录音｜帮念诵AI计数器学会听您念](https://mp.weixin.qq.com/s/Fps8WS_bgMfU4p9Jv-Q5Jg) |  |
+| 2026-10-04 | 图文 | [征集念诵录音｜帮念诵AI计数器学会听您念](https://mp.weixin.qq.com/s/Rs1XxIF5ZicYqJNEnrZulA) |  |
+| 2026-10-01 | 文章 | [科技与念诵计数——让手机听我念佛，自动帮我数数](https://mp.weixin.qq.com/s/iij9aFndSxPGojvkzDkXdQ) | [✓](/chant-counter-voice-model/) |
+| 2026-09-29 | 文章 | [《八识规矩颂》第四讲：第八阿赖耶识颂](https://mp.weixin.qq.com/s/yaxlcyo-J6atr2IraF6hBQ) | [✓](/bashi-guiju-song-eighth-consciousness/) |
+| 2026-09-28 | 文章 | [《八识规矩颂》第三讲：第七末那识颂](https://mp.weixin.qq.com/s/Vh-YT3bPaxSAPhn9YIIwdg) | [✓](/bashi-guiju-song-seventh-consciousness/) |
+| 2026-09-27 | 文章 | [《八识规矩颂》第二讲：第六识颂](https://mp.weixin.qq.com/s/orpL382kZOBkb8m1DzMYUg) | [✓](/bashi-guiju-song-sixth-consciousness/) |
+| 2026-09-26 | 文章 | [《八识规矩颂》第一讲：前五识颂](https://mp.weixin.qq.com/s/W9pAl8T-MGOCbjsB2gYaxA) | [✓](/bashi-guiju-song-five-consciousnesses/) |
+| 2026-09-25 | 文章 | [2023年暑假 回国感受](https://mp.weixin.qq.com/s/BEqG6Cd4n6fkUthhQhb6RA) | [✓](/back-to-china-summer-2023/) |
+| 2026-09-25 | 文章 | [第二个百万地藏菩萨圣号](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9XZUN0VWZLa3JYbUppZStyX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbkJONmh2c1FGbXIxZ2t0dmRDVlpJLW9fd3lma0oxRkpMdnlxSTZiRnpNODNDOFd0cEFtSnJWQjhKdms0UFp4akpBNlRwbGNKTkhkTjdDaHJCbE9CY2hZSmxabzdOY2FYN2dqMGQtbzNUalRnfn4%3D&chksm=c27a8ed8f50d07ce3d2f5ee2336c1af1e14fa7413cf6b06a466e02aa2306ec18c47a9b8e90b0#rd) | [✓](/second-million-ksitigarbha-recitation/) |
+| 2026-09-25 | 文章 | [第二个百万地藏菩萨圣号](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9peVpxc0N0aGx3UjdtWDFPX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbWpVQTNRYjF2TV9JNlp6RDBQam9mRGlwZks0dzU0c0VBbS1KUnRuWkJzT0hxMVplMl9paTQzMlFTbmE2VDV0TFFFTlZaRHdjdDRrTS1pODZnd2dYSnhYdUFHQlYwVm14WWRldDBsQ242VE5nfn4%3D&chksm=c27a8edbf50d07cdc03f5d76f45baed770a27d6e4dd8639210cadcb94c579a4134c27ab13dbe#rd) | [✓](/second-million-ksitigarbha-recitation/) |
+| 2026-09-25 | 文章 | [地藏法门：第二个百万地藏菩萨圣号](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9kZkU4YmtUZWEzcmYrQUZzX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbUtIM3VoeU03R2dmalJ4OVFESXpfVFpCVFk1dEpVNmVZV2gyVXE5LTg5eTRvdEZZbGZmOWdEcWd0ZWZjUWF5Q2NsYVdnYlBOdWFaYzdnMHlmVWM5OWVFS0VJSjk5M1pkR09ldnh5UWZSOWJBfn4%3D&chksm=c27a8eddf50d07cb0ff9c82b0a619caf3076ebc9e45ca41bdc9ac52e1761036026a964d86045#rd) | [✓](/second-million-ksitigarbha-recitation/) |
+| 2026-09-24 | 文章 | [为什么佛教说人生是苦？](https://mp.weixin.qq.com/s/xOne1U2RKDcv3FJOTRLwlw) | [✓](/why-buddhism-says-life-is-suffering/) |
+| 2026-09-23 | 文章 | [用三个维度把佛教全景图一次看明白](https://mp.weixin.qq.com/s/Anzwpx8FU7Mr8J1WKkVJNA) | [✓](/buddhism-overview-three-dimensions/) |
+| 2026-09-21 | 文章 | [价值380 美金的维权记录](https://mp.weixin.qq.com/s/NxZ3kHKR10DvjtdrPG30KA) | [✓](/phone-bill-credits-dispute-win/) |
+| 2026-09-20 | 文章 | [2022年暑假 奥林匹克公园和黄石公园出行总结](https://mp.weixin.qq.com/s/TdjubvomHvi6BFOJar_tgA) | [✓](/olympic-yellowstone-2022-trip/) |
+| 2026-09-19 | 文章 | [《高僧传》如何批判所谓的专读一经的？](https://mp.weixin.qq.com/s/6Cwud6xyQwNTN3HcV24VRg) | [✓](/gaoseng-zhuan-critique-reading-one-sutra/) |
+| 2026-09-12 | 文章 | [《楞严经》白话和解释（卷一）](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9ka2s0RWJjdnI0ZENqVC8wX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbGxkbTZsSGZDbDBYdk9qMnVZaWFZVkJfanZQYWJQa2dlby1vbk1yTG5sdWNzOFFoQmF3SGM1LVdlbjRuWWpQSnlhRmpScHFYQlJZNlViQWQ2UFo5bmJLTkVnODBOLTBNMEtJN3lSYi1CU0Fnfn4%3D&chksm=c27a8e81f50d079768b02356bbeed7b9c73fc5d5257e4c9d6257c58dc727778966fc7548cc99#rd) | [✓](/shurangama-sutra-vol1-line-by-line/) |
+| 2026-09-10 | 图文 | [闻思修与戒定慧是什么关系？有先后吗？](https://mp.weixin.qq.com/s/cmPynHaMLk0Zb3vL85fyzw) | [✓](/wensixiu-vs-jiedinghui/) |
+| 2026-09-09 | 文章 | [《心经》白话和解释（般若、唯识、如来藏对照）](https://mp.weixin.qq.com/s/da1vVQXRiBsfwjtLi07wdA) | [✓](/heart-sutra-line-by-line-duizhao/) |
+| 2026-09-08 | 文章 | [《心经》白话和解释（如来藏版）](https://mp.weixin.qq.com/s/MCHj38VCzPqhw322dkEiew) | [✓](/heart-sutra-line-by-line-rulaizang/) |
+| 2026-09-07 | 文章 | [《心经》白话和解释（唯识版）](https://mp.weixin.qq.com/s/xM9I7A_GPIU6RmE7blTKrw) | [✓](/heart-sutra-line-by-line-weishi/) |
+| 2026-09-06 | 文章 | [《心经》白话和解释（般若版）](https://mp.weixin.qq.com/s/OtajLZ1CqWWUrbK5yaCmhA) | [✓](/heart-sutra-line-by-line/) |
 | 2026-09-02 | 图文 | [在美国餐馆吃饭，旁边竟然开始“拉皮条”](https://mp.weixin.qq.com/s/TyZ-Jr83XWnoBPn51adTEg) | [✓](/pimping-next-table-at-us-restaurant/) |
 | 2026-09-01 | 文章 | [在美国餐馆吃饭，旁边竟然开始“拉皮条”](https://mp.weixin.qq.com/s/0D9wffzbTzPCzyfirpDshQ) | [✓](/pimping-next-table-at-us-restaurant/) |
 | 2026-08-31 | 图文 | [《八识规矩颂》100 问](https://mp.weixin.qq.com/s/NdRHJ2OsMgcmwNrO1diG5w) | [✓](/bashi-guiju-song-100-wen-da/) |
@@ -41,7 +85,7 @@ permalink: /wechat-articles/
 | 2026-04-30 | 文章 | [学习体会：离苦得乐与离苦离乐](https://mp.weixin.qq.com/s/ENbCgLh-Wokd-UKlRZKx1w) | [✓](/leaving-suffering-and-leaving-pleasure/) |
 | 2026-04-28 | 文章 | [菩萨 - 现代佛学词典](https://mp.weixin.qq.com/s/zGofvuvqoFDbheOwZOudpg) | [✓](/bodhisattva-modern-buddhist-dictionary/) |
 | 2026-04-26 | 文章 | [佛 - 现代佛学词典](https://mp.weixin.qq.com/s/74i_vZulxoP9OBce50vjlw) | [✓](/buddha-modern-buddhist-dictionary/) |
-| 2026-04-16 | 图文 | [美国国家公园的翻译笑话](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9QWllCUDJQZE1wOWdaTmhmTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMFpnb0VIN3lDUFlWWGpSWmZYVUY0OXVFMjBISDZXVmtSU1ktZy1vRDNRVnU4VEpSZURKOWd2VExDT0ZDU3ZEQUU4RjV3MHdhUnlTQnIybGNQUzlXdFBUTDZCVVlOaXhvaHM2ZDJZSmJOZGZRfn4%3D&chksm=c27a8fc5f50d06d361d18e0ee66ec037c8157cc057ba2458ba0b2ec306368b4a0602a29a4a41#rd) |  |
+| 2026-04-16 | 图文 | [美国国家公园的翻译笑话](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF83T2FzVm5UTWxKOUcxVTYxX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbHlnZzk2bi1kUzE3MkdndDYxbnVDZURPNnFDZExGZC11b094dUtmRHh4ZV95MGExTnhVRzJZQUdYTlhqNm9yQWNTZi1GV2Z4V2wtZFFER1c1Zk9abnNwZk5HVjVNMXZma1hpWVlzX216ZGNnfn4%3D&chksm=c27a8fc5f50d06d361d18e0ee66ec037c8157cc057ba2458ba0b2ec306368b4a0602a29a4a41#rd) |  |
 | 2026-04-11 | 文章 | [修改下加佛经共读群的方式](https://mp.weixin.qq.com/s/bU1UryNc4uC1gN3oiG8HNQ) | [✓](/sutra-reading-group-update/) |
 | 2026-04-06 | 图文 | [今文佛典 1.0 正式上线｜召集读经人](https://mp.weixin.qq.com/s/qtaN-cUeQxsTE8Eyy9MS9Q) |  |
 | 2026-04-02 | 图文 | [用AI把佛经翻译成白话，进度超过50%了](https://mp.weixin.qq.com/s/aoNC6gC2vPHmcKRKf0zw1Q) |  |
@@ -104,7 +148,7 @@ permalink: /wechat-articles/
 | 2025-11-03 | 图文 | [打卡：读完了《显扬圣教论》和《大乘五蕴论》](https://mp.weixin.qq.com/s/EJbUjV4sO-xRMJga5lM5PQ) |  |
 | 2025-11-02 | 文章 | [记住，不要在轮回中找出路](https://mp.weixin.qq.com/s/-7Kc6fTHDdp1qh8eOqXUcw) | [✓](/stop-seeking-answers-in-samsara/) |
 | 2025-11-01 | 文章 | [佛学基础（图表）：四食与三界的关系](https://mp.weixin.qq.com/s/zwhtJ6tbO2sz4LHQuCowyw) | [✓](/si-shi/) |
-| 2025-10-06 | 文章 | [佛学基础（图表）：四食与三界的关系](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9tdG1SUy8xaCtvZXlMMWczTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMlNJOTNicmlwcVlBRG5RRmgwTkE3Y2kwNkE3aEpmY2dzY3h6TVFpZjc2OHBLdWhEWGRiX0NwVlNScGJRVFhVUEdjdnRTcmxQVmExbzlpUGhERkJjSHdWYVdqTnFybWx0bkN0a0FKQXVCRzNnfn4%3D&chksm=c27a8ddff50d04c93580b3be6b1dd01ce7edc71c82108e17dc134d70af38f5628fe55747afa1#rd) | [✓](/si-shi/) |
+| 2025-10-06 | 文章 | [佛学基础（图表）：四食与三界的关系](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9kNkdJbmhDVDFlWmZ0aElEX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbk9iN1c0NUMzdGxhcW1OUVZzdzdRX2NOeWFqRE43eDVSRWkzMy1naU1xOVk0Vjk2SFpuQ2ozYnAxblZEeDBkaFhVbU9HRzlkOThrQ0lGajRxSi1SZDdtVlV1c20zLVVsUGpmeDJqblZBZUJnfn4%3D&chksm=c27a8ddff50d04c93580b3be6b1dd01ce7edc71c82108e17dc134d70af38f5628fe55747afa1#rd) | [✓](/si-shi/) |
 | 2025-10-05 | 文章 | [佛学基础（图表）：四生与六道的关系](https://mp.weixin.qq.com/s/0zVYH8ez_H6abyiKXr8AWw) | [✓](/si-sheng/) |
 | 2025-10-05 | 文章 | [佛学基础（图表）：四食与三界的关系](https://mp.weixin.qq.com/s/hiDkp6fW4NdOfvaWqjCo1Q) | [✓](/si-shi/) |
 | 2025-10-04 | 图文 | [所读的佛经和论典，数量已经超过600卷了](https://mp.weixin.qq.com/s/6ZdgX_gmTBDSfRf2-5dWnQ) |  |
@@ -151,13 +195,13 @@ permalink: /wechat-articles/
 | 2025-06-18 | 文章 | [藏传格鲁辩经，一次中文演示｜附完整的文字稿](https://mp.weixin.qq.com/s/MbHDZRMjxeM1OA5XDt1T9A) | [✓](/ge-lu-bian-jing-1/) |
 | 2025-06-17 | 文章 | [念佛：从阿含、般若至净土的演变与融通](https://mp.weixin.qq.com/s/GWuLldxdka1zU0i-a8lYGg) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
 | 2025-06-15 | 文章 | [《阿含》中的念佛 —— 佛随念](https://mp.weixin.qq.com/s/CdV-Slpngr5BsNB-XZmNZg) | [✓](/nian-fo-in-a-han-1/) |
-| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9EYlg0WlFYRE5vaWp5NWJqTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMDRmVk82S0JxWmtlRktzRnNuaWU0bDlBOU45cmpRbTNWbTAyUm5LN0NHbVh2cTVtLVVtTHdwdWEyS3lNM19SbWNmbEF4NkdncGJXT0M2UDEzTlllUG5sUXB2Z291eXRnaFE3em5BdG0wbjd3fn4%3D&chksm=c27a8216f50d0b00f391cb971f8af588a77a72cc001d64f30ddc8de3e80197b20e25a1b41dd8#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
-| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9CWW1HQmdYSW1hUjA0cFRJTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMXBUQkNZVTUyZE4xbTBZS2oySUU3V2ROSEtsWVllNENwZmVSMkJsOU9GT2t0UnAyQkMyeFlnOHhMMkl0djVJdkRQX1o1YW41UWFpTDY2QjMyVDFlQm42VkVxSUJ3TFZQanZFdFF0NnhkZXdnfn4%3D&chksm=c27a8219f50d0b0f692525133b9d61937b4a9c958b3cc22448e0f21dcba50b6709c15730eba5#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
-| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9CN21kSXkxTi9CSTllaGdkTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMkQtZFo3UVRkcnFWUkgtb1Y4VEEtNEVKN2ctQ3VYaTdOU2pRSUlWVmtnWnJVanpiSTNYRGdDV2JuUWY4ZVNwN0hJSGxVamtzblFqNmNHWmNkalZqb3ljUU8zUDMxcjM0VEFEY1NEcnVDRTV3fn4%3D&chksm=c27a8218f50d0b0e05bff2836f756b33e965e2ec426bc4cfc298d1761b807d7bc6874c306c60#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
+| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9SM1IzaVRINnZ3OFlFWEJPX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbVdCVUlwWDJRdnhjWERBYXFzX0xydl91NzZoaVBLUzJURnRqaFJSRXNkRDRwLTRGUWp4ZURlb0V5ZVQ4M0VPbHlmcUpPQ1RLXzViLVplY1AxTEpfUGVQOHh2eWlvNDBZTEZtZUxJNkJ4RjRnfn4%3D&chksm=c27a8216f50d0b00f391cb971f8af588a77a72cc001d64f30ddc8de3e80197b20e25a1b41dd8#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
+| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9vcDBkaTdrbDkvREwyY2MxX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbGZQVU9DTkp1SFZIUmRQWDZiazM4dkc2T0JQR0pyQUo4a3U2MmpTYmhjbnVxUko2WlEyVlBld0JWa3cyVXV6Y282TWhpOUVRSTF0Tk5ZN0hiUTBaT21lcC0taXV0cWw2am1xVUxyb1RqbEx3fn4%3D&chksm=c27a8219f50d0b0f692525133b9d61937b4a9c958b3cc22448e0f21dcba50b6709c15730eba5#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
+| 2025-06-15 | 文章 | [念佛：从阿含、般若至净土的演变与融通](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9yOUNsalQ2U0pIYUFVRXM1X2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbHN5dUxDc3AwZTBwbjJnOGFaOXBPY014Z1V0QUpZa0E5WGxTTTZabHM0LWpjZGFrUF84cWNoRnFmRXJFVTY0ZU9zbmlpTDJzY1J0RFl5TmxfajNSSHRNTjNmdGhfQW03cHFFaGdoR2pabFF3fn4%3D&chksm=c27a8218f50d0b0e05bff2836f756b33e965e2ec426bc4cfc298d1761b807d7bc6874c306c60#rd) | [✓](/nian-fo-in-a-han-bo-re-jing-tu/) |
 | 2025-06-14 | 文章 | [“七重栏楯、七重罗网、七重行树”就是“极乐世界”吗？大错特错！ ｜ 《长阿含经》第18-22卷，世记经](https://mp.weixin.qq.com/s/zxcubqmdeANVdvWouAh1LA) | [✓](/qi-chong-lan-xun/) |
 | 2025-06-08 | 文章 | [为什么我对一般的佛学讨论越来越无兴趣了｜《杂阿含经》第546经](https://mp.weixin.qq.com/s/uEWw72ONV9ivohgAbo3LUg) | [✓](/no-more-interests-in-general-discussion/) |
 | 2025-05-21 | 文章 | [舍利弗结集的佛法大纲｜《长阿含经》卷8，众集经](https://mp.weixin.qq.com/s/TRGNZzRJO6SuQfKi9mQPSA) | [✓](/she-li-fo-de-fo-fa-da-gang/) |
-| 2025-05-20 | 文章 | [佛说依人容易出现的五个问题｜《杂阿含经》卷30第837经｜依法不依人](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF84cnd6ZEZPY29IalU1N2FKTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCM0N6ZkFIRjlDSGhDTVB4U3V3bk1Gb05XWWZDU0RxRGN2Z0pZZXppU0FhU2lzblg2MFVyaHN3dThkc0tDYUlZSUJTN3BSWjFZamlKbkFVbFE0Wk05UWp6dmd5d0psTzFHWDgzOHIzSGpoMmFnfn4%3D&chksm=c27a822cf50d0b3aa8d79b403108307b10933f3782eb9cb76c7657a5a8dcab77f890cda29d64#rd) | [✓](/bu-yi-ren/) |
+| 2025-05-20 | 文章 | [佛说依人容易出现的五个问题｜《杂阿含经》卷30第837经｜依法不依人](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9mdVVYZmlFU3FwMEcwdUxXX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbHZqd2xhTG5PTEhfVmpidmFWVGpFb3Rmbnc2X2ZJNGtDV1VMdVVsQmdEbHQ5ZmI3TngyQzFWYVRfdnpuMklVSWs5VUJ2bHNOZ3dEOG9Ya1plWGkyYmFiNzV1ZXNIN2cwQUVSZWs0cDdYVDZnfn4%3D&chksm=c27a822cf50d0b3aa8d79b403108307b10933f3782eb9cb76c7657a5a8dcab77f890cda29d64#rd) | [✓](/bu-yi-ren/) |
 | 2025-05-20 | 文章 | [依法不依人｜依人容易出现的五个问题｜只跟一个人修行，可能有大麻烦｜《杂阿含经》卷30第837经](https://mp.weixin.qq.com/s/QajFyB9NUcVdUsBjH7IDCQ) | [✓](/bu-yi-ren/) |
 | 2025-05-19 | 文章 | [佛友的一句话，让阿弥陀佛的48大愿，都更加通俗易懂了](https://mp.weixin.qq.com/s/ti19auquSNWIgPF6OsLKww) | [✓](/li-jie-48-da-yuan/) |
 | 2025-05-17 | 文章 | [不相信有来世？看阿罗汉怎么回答｜《长阿含经》卷七](https://mp.weixin.qq.com/s/xebNCcuVHUzduqMXNWVtYg) | [✓](/bu-xin-lai-shi/) |
@@ -177,7 +221,7 @@ permalink: /wechat-articles/
 | 2025-04-11 | 文章 | [很多人讲的佛法都是不合格的，以及为何行善却堕入地狱 —— 《中阿含经》第171经《分别大业经》浅析](https://mp.weixin.qq.com/s/gihmD5JTEb_VhKIq4YN-Fg) | [✓](/zhong-a-han-171/) |
 | 2025-04-06 | 文章 | [纪念一下：我的文章被新加坡延庆寺的《延庆文坛》收录了](https://mp.weixin.qq.com/s/BWcEtvom65SVDHpyXQUpAQ) | [✓](/EAN-KENG-SI-Digest/) |
 | 2025-04-04 | 文章 | [【重发】为法鼓山西雅图分会道场建设募捐（募捐不该经由个人账号代为转捐）](https://mp.weixin.qq.com/s/Fh_lDFf0qj_uA0yS90a5Yg) | [✓](/ddm-ba-seattle-need-your-help/) |
-| 2025-04-03 | 文章 | [为法鼓山西雅图分会道场建设募捐](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF92Ui9PMEVzVW9ubXB6TWo1TXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMWxoeWlvcksxM1FTY2pVY2w0b1hTYXdPQnhiNEdVSXNTdWVFeTNMcHFwRnA1emI0R2psVWdwaEx3WjNpRjMtbWo1ZTVTYmdPT0tCeUo3bWtZNU9tOXFUajByck42WHdoU3RmTk1acXlwX2NRfn4%3D&chksm=c27a83b3f50d0aa55496c6e4df5ee04be9cd9efb57d7a26e415f46b6826a84b86088ed06a94e#rd) | [✓](/ddm-ba-seattle-need-your-help/) |
+| 2025-04-03 | 文章 | [为法鼓山西雅图分会道场建设募捐](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9Nbk1GeVJ3bFhtS0ZnNlRLX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbWxxZnh0cFZYLUZBZWdrQ0ZVQ014S21nd2ZzcTlyUkFLSGEzUFhZOUpRQ2x3TTBVNGhOcW5VZFVyUjEwbS0wWmZfYW5LOGYxSXlfUk5USkNGZTZQbmdnVmhEODZCdDBsejBLSXBLbUV2aml3fn4%3D&chksm=c27a83b3f50d0aa55496c6e4df5ee04be9cd9efb57d7a26e415f46b6826a84b86088ed06a94e#rd) | [✓](/ddm-ba-seattle-need-your-help/) |
 | 2025-04-02 | 文章 | [对不起，群里不再随便加人了，除非……](https://mp.weixin.qq.com/s/tk2e_-1YxXPMd7gRMjzVMQ) | [✓](/join-read-group-need-be-serious/) |
 | 2025-03-30 | 图文 | [若如來、無所著、等正覺解脫，及慧解脫、阿羅訶解脫，此三解脫無有差別，亦無勝如。](https://mp.weixin.qq.com/s/M_WrDfwFJIgzQ_35nN7eDQ) |  |
 | 2025-03-07 | 文章 | [忆家](https://mp.weixin.qq.com/s/H3RYKt5Vbk7BbbIWT1A9BA) | [✓](/missing-hometown/) |
@@ -212,7 +256,7 @@ permalink: /wechat-articles/
 | 2024-12-13 | 图文 | [学佛一定要多读几本，多交叉对比](https://mp.weixin.qq.com/s/a3I0cZc0mfsqtxLMtAmypA) |  |
 | 2024-12-13 | 文章 | [什么是悟后起修？悟后起修是修什么？](https://mp.weixin.qq.com/s/sS22HIHg-jsH9sbU6YH25Q) | [✓](/wu-hou-qi-xiu/) |
 | 2024-12-10 | 图文 | [一字一句拜完《法华经》](https://mp.weixin.qq.com/s/SYOpSCtZlLF95EScHve9ow) |  |
-| 2024-12-09 | 图文 | [分享图片](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9JUU1NUmxoNktkVVFkVzRsTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCM1FiT0lHQms2VkdubnZkVURkMG51WTdhcWNSQ0ZHZU9tck1KQ3V6UFdpLXpNTGxPNmxsMkhacHppVTZES2JrOFVUbVE3OWY1d2dQUU1ZczFwd29CQWdZS1o3RDFST0R2OFVRbVNYU0ZwMmxnfn4%3D&chksm=c27a809af50d098ca97b163439fb989efaa35d7e656828292c2b9f4ed480b9bd714ca31cd99b#rd) |  |
+| 2024-12-09 | 图文 | [分享图片](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF90dkxQcXBvR0lVQVRwVzlSX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfa2E0OHYzS2NYdzFLbjRCUFNsU3Y2VW8yZGlWMjRMZUhmRklsdzdpY3ZKVWdDWGlLRnFDVklOZ2VfOHNEdDJqcW82Ujg0LUtrRVpzT0lIZkQ0Q3dHeHBrOFhqRmNnZkRtOVJfVG12UmdNc1RBfn4%3D&chksm=c27a809af50d098ca97b163439fb989efaa35d7e656828292c2b9f4ed480b9bd714ca31cd99b#rd) |  |
 | 2024-11-28 | 文章 | [AMA - A whole picture of all Buddhism Dharma (on Reddit)｜附我的学佛经历](https://mp.weixin.qq.com/s/8zZe5JR0IBUaZp2WLneiKw) | [✓](/ama-on-reddit-a-whole-picture-of-all-buddhism-dharma/) |
 | 2024-11-27 | 文章 | [简单聊聊报身佛和化身佛的区别](https://mp.weixin.qq.com/s/twApGrB7FcxOLwBGn5MPyA) | [✓](/bao-shen-he-hua-shen/) |
 | 2024-11-17 | 文章 | [祛魅是禅宗的精髓之一（附 N 则公案）｜ 开悟，只是修行中的“副作用”而已](https://mp.weixin.qq.com/s/8vutlnqb1W0HRc86JZMlIA) | [✓](/chan-is-demystification/) |
@@ -221,7 +265,7 @@ permalink: /wechat-articles/
 | 2024-10-26 | 文章 | [什么是转识成智？以及它的常见误解](https://mp.weixin.qq.com/s/aZc1M8wXB2A05ZFTmbHT-A) | [✓](/zhuan-shi-cheng-zhi/) |
 | 2024-10-21 | 图文 | [走路禅，正念走路](https://mp.weixin.qq.com/s/8CjZ8auVqSORqtLwFJWqAw) |  |
 | 2024-10-12 | 文章 | [中道解经，中道说法 —— 讲层次、讲逻辑、讲人话](https://mp.weixin.qq.com/s/dmvmNlEmkHUMFJlFf6BXwg) | [✓](/the-middle-way-interpret/) |
-| 2024-10-12 | 图文 | [北京时间，今晚八点直播，有人来么](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF90eHJEZDVERTZ6NWh4RUNSTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMnNyVVVoVkNTUHUyWUJNams2ZWdsTlZHZEs4ZENjVDBHR0lTQ3M2QVM2U1NhcTdPOUFtcHAzU1hYczlfTFhaOHAzamxxc1VDNHNDVXFRVWw5Y2hqRG1zM25hbzMxOHJkenZSRlQzWUhsNFpnfn4%3D&chksm=c27a807ff50d0969a87bbbcbb9d290c7304798e4e5cb683d2299b4284ba509b182d77635895a#rd) |  |
+| 2024-10-12 | 图文 | [北京时间，今晚八点直播，有人来么](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9sMHhKSkVGYTlWY0d3bWw4X2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbHVCeklna0N2N2pBZGw3NkZIcXFXNjlWa1d1OFlrZElNRkRoSXlwZE5VMXRMSENtRlNKSDVOWXR1ZTB6aklnYmkxSjlFNEtyMEhyZnF4QXhvQmV2X2stX1NqcEE1eU1qM3h0SFN0SEFoaTFRfn4%3D&chksm=c27a807ff50d0969a87bbbcbb9d290c7304798e4e5cb683d2299b4284ba509b182d77635895a#rd) |  |
 | 2024-10-04 | 文章 | [我执和法执、八识对应的心所，以及三境、三量和三性 ——《八识规矩颂》的学习笔记(下)](https://mp.weixin.qq.com/s/AnAed3ttlISR9djs_WuY2w) | [✓](/ba-shi-2/) |
 | 2024-10-01 | 文章 | [八识的要点和修行中的关键转折点 ——《八识规矩颂》的学习笔记(上)](https://mp.weixin.qq.com/s/r5IuxxL98S7wcK9dMjrCvw) | [✓](/ba-shi/) |
 | 2024-09-25 | 文章 | [佛学四个体系和它们的“陷阱”](https://mp.weixin.qq.com/s/u9V8_StyBi4hvooEwnQ4aw) | [✓](/four-systems-of-buddhism-and-their-traps/) |
@@ -270,7 +314,7 @@ permalink: /wechat-articles/
 | 2024-02-25 | 文章 | [【原创】《阿弥陀经》是唯一的自说经典吗？](https://mp.weixin.qq.com/s/6FhUVCMr8qUDsR6b87sJSw) | [✓](/is-the-amitabha-sutra-the-only-autobiographical-scripture/) |
 | 2024-02-20 | 图文 | [【原创】百法可交互大图 - 欢迎转发和评论](https://mp.weixin.qq.com/s/crulnA3160_ikMfKnkEhrg) |  |
 | 2024-02-16 | 文章 | [佛陀在菩提树下的觉悟之十二因缘 ｜ 十二因缘的四种解说](https://mp.weixin.qq.com/s/PowTxSYGNDToqjlbtUU7_g) | [✓](/twelve-nidanas-and-four-explanations/) |
-| 2024-02-13 | 文章 | [佛陀在菩提树下觉悟了什么？｜ 在菩提树下修行了什么而成佛？](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF82SzROWWZMdHlGTjRpY0U0TXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMWREYWU2VFgwSHlwZkZKb2o2NkxPLVpKX0tsOEV6SU1IWVRpTkQycEc2R1RxYnZfT3IwTEZjZVhsVTB2VFozNjVha1NWQ0FDVE1lLUdPODNDTE5acllmdWhvTGpuRHg3WEVhc1cydTlwR1V3fn4%3D&chksm=c27a860cf50d0f1aadb2581d25b496e9e1c1863fc7fe5a4d50fbf95a17fc9d451343c1d33640#rd) | [✓](/what-did-the-buddha-attain-under-the-bodhi-tree/) |
+| 2024-02-13 | 文章 | [佛陀在菩提树下觉悟了什么？｜ 在菩提树下修行了什么而成佛？](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9aR2NBb2pjdDVyOWFReVB2X2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbjF6S2ZITVQ1VTJtQXFCUVhxWEZTRGNBUzlpMldpdWk3NmZzMlJJNmtjemRJSmpCYUNVNkZ1dEhXTXdWQk5xRWgzejBRejZKWl9MRWwxTW9LQllPTkVmY0RoM0NMeDdtb3BWSHdiM1BxZUFBfn4%3D&chksm=c27a860cf50d0f1aadb2581d25b496e9e1c1863fc7fe5a4d50fbf95a17fc9d451343c1d33640#rd) | [✓](/what-did-the-buddha-attain-under-the-bodhi-tree/) |
 | 2024-02-09 | 文章 | [恐龙时代有佛吗？](https://mp.weixin.qq.com/s/qv9HYrxzlf1b2YMon07UVQ) | [✓](/was-there-buddha-in-the-dinosaur-era/) |
 | 2024-02-07 | 文章 | [悉达多太子的履历（悉达多 aka 释迦牟尼）](https://mp.weixin.qq.com/s/RTYR1B8gD7a04x0c8ocW8g) | [✓](/the-buddha-cv/) |
 | 2024-01-31 | 文章 | [佛经中阿弥陀佛本生故事](https://mp.weixin.qq.com/s/UnkkH8CZBjP8CR73gFd0bg) | [✓](/amitabha-buddha-stories/) |
@@ -292,7 +336,7 @@ permalink: /wechat-articles/
 | 2023-12-08 | 文章 | [解构禅宗公案 ｜ 如何应对和理解 ｜ 万法归一的终极问题](https://mp.weixin.qq.com/s/OCSwWp2jbgXLxZB7tD2S5Q) | [✓](/chan-gong-an/) |
 | 2023-11-18 | 文章 | [常乐我净的两次大反转 ｜ 四颠倒与涅槃四德](https://mp.weixin.qq.com/s/LFqzJ6Ukg-_zyuFGouQo5A) | [✓](/change-le-wo-jing/) |
 | 2023-10-27 | 文章 | [基础佛学测试题，欢迎自评](https://mp.weixin.qq.com/s/SPlCEhNCu2TOr9wbsRtO3w) | [✓](/basic-buddhism-test/) |
-| 2023-10-24 | 其他 | [有人对直播交流感兴趣吗？如果有人有兴趣，我可以试试](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9CU01ndjh0MlF1YnpyUUJkTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMDhUTWRHeEdQOUgxdXR2NUJ0U1NCb1dZeGRJX3VjWElPTVNrSEpXanNJOWt0WFRhUHdIdzcyYU5UdDI2ZndXc3MtM0VPTDF4RWtTMjkzdEVzbzQ4Q0N2Sk5Mdnl6Nk1mcG1zcHkwd0VEQTdBfn4%3D&chksm=c27a87a1f50d0eb7d3d2d3471de4b45f48f38132dd2c05fcd08d223cb64cc1a4db5a91a307ab#rd) |  |
+| 2023-10-24 | 其他 | [有人对直播交流感兴趣吗？如果有人有兴趣，我可以试试](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9VSUVDSkVqUTVzbHlMd2owX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbV9vdkRBOGFUSWkzbWpWakpEeEtFUHVZYm1FTktZZkh4Y01sd0xIcGRyb2FqZjZkaThKWEltTkZ5YmE3UjM4YkR5VzBIVk5LQUNDLWZxZkZfemZLTy1ibGtRckNoVG1aSHZEWWNIOTVzbW5Bfn4%3D&chksm=c27a87a1f50d0eb7d3d2d3471de4b45f48f38132dd2c05fcd08d223cb64cc1a4db5a91a307ab#rd) |  |
 | 2023-10-21 | 文章 | [佛教时间的相对性 ｜ 你知道弥勒菩萨于5.7亿年下生人间是怎么算出来的吗？ ｜ 《华严经》之“寿量品”读书笔记](https://mp.weixin.qq.com/s/PeryHGNeoVzajbRpt-TKig) | [✓](/relativity-of-time-in-buddhism/) |
 | 2023-10-01 | 文章 | [学如来藏要当心印度教的梵我一如，因为它们太相似了！](https://mp.weixin.qq.com/s/WsVGvegGMHH8OwmQaH8Bbg) | [✓](/tathagatagarbha-and-hinduism/) |
 | 2023-09-29 | 文章 | [你相信佛经里的人比山还高吗？｜一种可能的科学解释](https://mp.weixin.qq.com/s/kY3ky45_brj63NXQjBjMLw) | [✓](/buddha-body-height/) |
@@ -304,7 +348,7 @@ permalink: /wechat-articles/
 | 2023-06-22 | 文章 | [《佛说阿弥陀经》和四十八大愿](https://mp.weixin.qq.com/s/dfVGRsREkSj9AmqlszroSg) | [✓](/amitabha-sutra-and-the-48-vowes/) |
 | 2023-06-15 | 文章 | [其实，你从未见到过一个真正的圆 —— π，哲学，真理](https://mp.weixin.qq.com/s/-8l5DDDTCS7Oe7XAI7OltA) | [✓](/pi-philosophy-truth/) |
 | 2023-06-14 | 文章 | [被误解的佛教之 —— 本来是佛 ｜ 正确解读的通用原则和通用方法 ｜ 浅析《圆觉经》中的“本来成佛”](https://mp.weixin.qq.com/s/DEntY9gHvjSg6pfsMRfSsA) | [✓](/misunderstanding-of-you-were-buddha/) |
-| 2023-06-02 | 文章 | [佛教徒爸爸和他9岁的女儿这样谈论人生目标 ｜ 符合普世价值的“快乐人生”](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF91VXpUenVFUEtoblVHbDNNTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMHB5MU1td2hFeUdQY1hpbmZLakpEY0RqcEVzQ3ZhYUltMGx3cGtNU28tV0hmWE15c1dUZi1lcVFmWXh6aUN3SURCaGQ2X0hYbk9WRlladVhVU1RIdEtSQkVHdlB1WURIZmQyQTA5Qi1XcDRnfn4%3D&chksm=c27a8770f50d0e6686e513286bfb08e47661f3c2a23c78d732c92bf80ad403af6061aad5e915#rd) | [✓](/the-goal-of-the-life/) |
+| 2023-06-02 | 文章 | [佛教徒爸爸和他9岁的女儿这样谈论人生目标 ｜ 符合普世价值的“快乐人生”](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9qQW5VekNicXhkUDAvUHdXX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbUtfMnIyMHFlYmdqNFZ0emlnNUlfc2FyNWxoclBwWDZpeTBiRDZxZXh1cElmUEhNVGtJN243TzBoQ2tITzNVdmE0OW5Ma2tTdkNCSVJFaTg2LTJ3U1ZrTXFqQ1NhaDdMc0Q2RGh0STR6ek5Bfn4%3D&chksm=c27a8770f50d0e6686e513286bfb08e47661f3c2a23c78d732c92bf80ad403af6061aad5e915#rd) | [✓](/the-goal-of-the-life/) |
 | 2023-05-28 | 文章 | [欢迎一起来读《华严经》—— 深入经藏，智慧如海](https://mp.weixin.qq.com/s/exPab92Lk-YvBw9lcWdyiA) | [✓](/let-read-sutra-together-the-avatamsaka-sutra/) |
 | 2023-05-26 | 文章 | [南传也有菩萨道 ｜《南传菩萨道》阅读笔记 ｜ 南北传菩萨道的简略对比](https://mp.weixin.qq.com/s/fwgHuMw9PTOZsy7OEDzDyA) | [✓](/bodhisattva-comparison/) |
 | 2023-04-09 | 文章 | [念佛法会参加心得 ｜ 一场两小时的禅修考试 ｜ 念佛与禅修 —— 念佛禅](https://mp.weixin.qq.com/s/EzFWXatoveCmWabrHtrYTg) | [✓](/my-experiences-of-amitabh-event/) |
@@ -342,7 +386,7 @@ permalink: /wechat-articles/
 | 2022-06-05 | 文章 | [咖啡自由，财富自由？—— 什么才是真正的自由？](https://mp.weixin.qq.com/s/DSk0VHc7OIzitzZwoDpQUw) | [✓](/what-is-real-freedom/) |
 | 2022-06-02 | 文章 | [如何用空性来降维打击一切烦恼？ —— 附《矮个子，到底是谁的错》后记](https://mp.weixin.qq.com/s/3bwK9w8WVqy2JSJodF1YIg) | [✓](/emptiness-is-the-king-killer-for-all-pains/) |
 | 2022-05-28 | 文章 | [试比较南传上座部与大乘佛教](https://mp.weixin.qq.com/s/5wnuFIAoA1bzH3MecyivYQ) | [✓](/theravada-and-mahayana/) |
-| 2022-05-20 | 文章 | [生活佛法之 —— 矮个子，到底是谁的错？](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9xTUpCaExTdnJuamY2TTY3TXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCMzlDZ2FYeEJpUDRfVTVxVjJhV0JKVzZoY3Z1SUR6QlJYRzk0MU15S1RZSUtBX2lFMERGSjExUWxSMGhXZUx2MW9TYmtRRllLZWJvdmpSSnJIcG9VWU5iLWJKS256YUZzZlpDRmFjWS1PeFl3fn4%3D&chksm=c27a8462f50d0d74eedabe53c0ea70c20d5857023e8be58de673081a933639012f8322d6ca2c#rd) | [✓](/who-decides-the-body-height/) |
+| 2022-05-20 | 文章 | [生活佛法之 —— 矮个子，到底是谁的错？](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9keWZwU0tZenpna0FFRG14X2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfbDFWSHliY3NBanF6QzFkQVdUdUVtWVJMZnNDQXo3ZTdrNzZ5ZkhpaDZadThUUnZPbVlXSVZGdmNkVVRXQ3duSlc2X3g1MDBxVVdyc1UxUC1VeWZBeDdCRm1PRERjT3pkVGRfNkF0cm1lZ0hBfn4%3D&chksm=c27a8462f50d0d74eedabe53c0ea70c20d5857023e8be58de673081a933639012f8322d6ca2c#rd) | [✓](/who-decides-the-body-height/) |
 | 2022-05-14 | 文章 | [关于轮回的一些误解](https://mp.weixin.qq.com/s/mASHTwtDa_9WbB1G3G-cHw) | [✓](/reincarnation/) |
 | 2022-05-07 | 文章 | [十年净土坎坷路](https://mp.weixin.qq.com/s/8BpLyRFxAcTLYx_3V39W4Q) | [✓](/my-pure-land-learning-and-practices/) |
 | 2022-04-30 | 文章 | [疫情中被迫“闭关”的日子和结缘法鼓山](https://mp.weixin.qq.com/s/8U_nHTIbLMWtqObid-pOGg) | [✓](/practices-in-covid-pandemic/) |
@@ -377,7 +421,7 @@ permalink: /wechat-articles/
 | 其他 | [有人说用车模来比喻佛经的内容是不合适的，我在写文章的时候就考虑到了这点，所以还是肯定了车模的价值的。但似乎大家看不到这几句，还是纠着说用车模来比喻是不合适，会令大家产生轻视佛经的感觉。  甚至还有人开始脱粉，因此而取消关注了。  那我就再反问大家几句？大家是在求法求智慧呢？  还是只是觉得用车模的比喻玷污了佛经？那你是不是对车模有偏见？觉得车模们都是低人一等？是不是自己先有了对车模的偏见所以才对比喻感觉不适呢？  [合十]](https://mp.weixin.qq.com/s/U0VKYTcNxbWHjaoAE0r8ew) |  |
 | 其他 | [我以为只是一个月没有写公众号文章而已，结果发了今天的文章才发现，已经有2个月没写了。[尴尬]](https://mp.weixin.qq.com/s/6Lrvzve36-hgubWf9qqD-A) |  |
 | 文章 | [留言或反馈 ｜ 我的联系方式](https://mp.weixin.qq.com/s/Jwic4r3tWItSw-0QcF6F1A) |  |
-| 文章 | [联系我 ｜ 留言或反馈](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTM5MF9zeW5HYVRMSE1WenVnWWxXTXg3bGcyazh6clRZSjROMDdsWkdPcTB6UHBiX05jOTJwakhjTDl5SEhCM0JzcGNKOURzeUUzV2d5X2xCSjUxZktHSDFtVVdNSWtlVWlHRHk5LUY3bE0tUk5MTk1UbzNwc2lReVVHUjlMaWljQ1VNT1pzdVdRVTVxNk53ZFhTOXJrdlJPbGMzY2xwalV3R0VLWjVBXzlBfn4%3D&chksm=c27a8718f50d0e0e2b62ba5eb6b4109856ae2cf72077af06468d24d95338b81852ecffb5edfe#rd) |  |
+| 文章 | [联系我 ｜ 留言或反馈](http://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&tempkey=MTQwNF9vMkMwWCt6eG10TmtjWDhIX2JGMmRkWmtIZVd3Y0MtbHRhNXJKdWRSUmkxY1QxdjJXcW0ySFVSYWtfa1Ezd2pxQ0FxTWpQbFNkNHVhaDU4SDl5Z1hGX3VOVlZuOTE1ZU1JR3FCYVRtNExWaGhJVTZPbUl6OUJSMkN2S0Y3cFdpc2ZOVDYyWTlNMGdJa1J5dmZWaEM5R2xhYklZZF9vaFpwT2xKRzNRfn4%3D&chksm=c27a8718f50d0e0e2b62ba5eb6b4109856ae2cf72077af06468d24d95338b81852ecffb5edfe#rd) |  |
 
 ## 如何更新本页
 
