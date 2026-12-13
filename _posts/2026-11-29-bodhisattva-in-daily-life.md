@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "佛教是消极避世的吗？谈出世间法、菩萨道与自度度人"
+wechat_link: https://mp.weixin.qq.com/s/5nJWz0KQkUEx8Jcffx6ZJA
 description: "出离烦恼与关心他人，可以在同一个人的生活中实践。从菩萨道、六度四摄谈起，理解独处修习、自度与度人的关系。"
 tags:
   - 教义解析

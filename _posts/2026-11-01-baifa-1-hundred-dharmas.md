@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《大乘百法明门论》第一讲：五位百法
+wechat_link: https://mp.weixin.qq.com/s/BZG4UfBunYxzsxHPDZOu-A
 date: 2026-11-01 08:00:00 +0800
 description: 百法系列第一讲。把五位百法逐个过一遍：心法八、心所五十一、色法十一、心不相应行二十四、无为六，每一法给出它的基本含义。
 excerpt:

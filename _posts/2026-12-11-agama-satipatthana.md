@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 阿含经中的四念处：对照南传中部、长部与相应部
+wechat_link: https://mp.weixin.qq.com/s/chgpb_jNcdCcvzYNYxsGsA
 description: 阿含系列第六期。中阿含《念处经》、增一阿含壹入道品、杂阿含念处相应，对照南传中部第10经、长部第22经、相应部念处相应：一乘道、身受心法各项修法、修习的结果、比喻经。
 excerpt:
 tags:

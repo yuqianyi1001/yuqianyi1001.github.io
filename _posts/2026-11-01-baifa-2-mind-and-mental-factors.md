@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《大乘百法明门论》第二讲：心王与心所
+wechat_link: https://mp.weixin.qq.com/s/OVv2wMiSzI86QsvOXb4cbg
 date: 2026-11-01 09:00:00 +0800
 description: 《百法》系列第二讲。先看八识各属善、恶、无记哪一性，再讲「相应」的四义，逐识列出相应心所：前五识34、第六识51、第七识18、第八识5，最后讲转识成智后佛位的21个清净心所。
 excerpt:

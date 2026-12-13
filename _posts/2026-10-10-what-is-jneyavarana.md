@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 所知障，是知道得太多吗？
+wechat_link: https://mp.weixin.qq.com/s/-y48EXegC7T7-7TV0RCZQw
 description: 佛教最容易被误解的概念之一。用《瑜伽师地论》《成唯识论》原文讲所知障：它的定义，它和烦恼障的分别，断了得什么，为什么不是书读多了的毛病，以及怎么断。
 excerpt:
 tags:

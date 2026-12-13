@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《大乘百法明门论》第四讲：与三十七道品
+wechat_link: https://mp.weixin.qq.com/s/NdbbIHNbsIO1_UQ92sxLjg
 date: 2026-11-01 11:00:00 +0800
 description: 《百法》系列第四讲。三十七道品分七组共三十七支，用百法来看，是反复训练信、精进、念、定、慧、轻安、行舍、欲八个心所；凡夫修相似道品，见道后才成无漏。
 excerpt:

@@ -3,7 +3,7 @@ layout: post
 title: 征集念诵录音（贴图）
 wechat_title: 征集念诵录音｜帮念诵AI计数器学会听您念
 wechat_type: 贴图
-wechat_link:
+wechat_link: https://mp.weixin.qq.com/s/Fps8WS_bgMfU4p9Jv-Q5Jg
 description: 征集佛号、菩萨圣号、短咒的念诵录音，5-10 分钟即可，用来训练念诵AI计数器。训练好后，手机、平板、电脑打开就能自动计数。
 excerpt:
 # Only for the WeChat 贴图 draft (scripts/wechat_auto_sync.py); not shown on the website.

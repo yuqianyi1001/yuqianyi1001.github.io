@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 一次 380 美金的维权记录
-wechat_link:
+wechat_link: https://mp.weixin.qq.com/s/NxZ3kHKR10DvjtdrPG30KA
 description: 运营商促销的“免费”line 并不全免；客服承诺每月 20 美金、连送 24 个月的 credits 却一直不到账，从 5 月拖到 9 月、找了五六次客服无果。最后在 X 上找官方客服，直接拿到 380 美金代金券。
 excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7CCzono0qqeS1Nl2DqWHnY9wvDH6ol_ogdky25XCInfJ

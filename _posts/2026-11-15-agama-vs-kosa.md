@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说
+wechat_link: https://mp.weixin.qq.com/s/dooDeQZzwjTv7Alj38NgWA
 description: 阿含系列第五期。对照阿含经与《俱舍论》：四谛的次第、苦与集、现观十六心、三转十二行，十二支三际与各支定义，三十七道品实事唯十、配阶位、有漏无漏。
 excerpt:
 tags:

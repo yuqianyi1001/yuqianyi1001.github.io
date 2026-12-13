@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系
+wechat_link: https://mp.weixin.qq.com/s/WAOWCjbWcDSwmZmyhfesvA
 description: 佛初转法轮讲四圣谛，大乘中观、唯识、如来藏也不离四圣谛。再从苦集讲十二因缘顺转，从灭道讲逆转，八正道是主干、三十七道品更全面，最后用一张图把四者的关系画出来。
 excerpt:
 tags:

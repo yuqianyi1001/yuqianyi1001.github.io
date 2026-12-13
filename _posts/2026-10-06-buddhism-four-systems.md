@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚
+wechat_link: https://mp.weixin.qq.com/s/f5GqlhtFr77g2HiJuIxA_g
 description: 四大思想体系各讲什么：根本佛教讲缘起与涅槃，中观讲缘起性空，唯识讲三性三无性，如来藏讲众生本具如来藏。再讲各自容易被误解的地方，以及怎样学才不容易走错。
 excerpt:
 tags:

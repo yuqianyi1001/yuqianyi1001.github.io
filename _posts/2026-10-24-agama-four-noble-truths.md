@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 阿含经中的四圣谛：四部阿含怎样定义苦集灭道
+wechat_link: https://mp.weixin.qq.com/s/kgONxiHueu13mhdi3risSA
 description: 阿含系列第一期。依杂阿含、中阿含、长阿含、增一阿含原文，看四圣谛的名目、三转十二行、苦集灭道的定义、为什么叫谛、良医喻和次第现观。
 excerpt:
 tags:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 阿含经中的八正道：古仙人走过的路
+wechat_link: https://mp.weixin.qq.com/s/2nCBbmgWwORw4vGLJ4qm3g
 description: 阿含系列第三期。依四部阿含原文，看八正道的译名、离欲乐与苦行的中道、八支定义、世俗与出世间两种、正见在前、七支助成正定、戒定慧三聚、学八支与无学十支。
 excerpt:
 tags:

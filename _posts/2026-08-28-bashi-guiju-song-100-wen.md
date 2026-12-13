@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 《八识规矩颂》100 问
-wechat_link: 
+wechat_link: https://mp.weixin.qq.com/s/w9l2j0GlfwHsWhBRVR-8wg
 description: 
 excerpt: 
 tags:

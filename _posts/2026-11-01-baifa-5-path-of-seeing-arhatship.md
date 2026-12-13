@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《大乘百法明门论》第五讲：与见道、证果成阿罗汉
+wechat_link: https://mp.weixin.qq.com/s/4DfdO7hXBZUSuSiU96PmHA
 date: 2026-11-01 12:00:00 +0800
 description: 《百法》系列第五讲。依《俱舍论》讲声闻乘修证次第：加行四位、见道十六心、八十八见惑、九地八十一品，用百法心所看四果各断什么、保留什么。
 excerpt:

@@ -3,7 +3,7 @@ layout: post
 title: 念诵AI计数器（贴图）
 wechat_title: 念诵AI计数器
 wechat_type: 贴图
-wechat_link:
+wechat_link: https://mp.weixin.qq.com/s/oZ_XzHuQ2Yo8BEiyg6hnLw
 description: 念诵AI计数器的宣传海报，以公众号贴图的形式发出。手机、平板、电脑的浏览器打开就能用，声音不上传。
 excerpt:
 # Only for the WeChat 贴图 draft (scripts/wechat_auto_sync.py); not shown on the website.

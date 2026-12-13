@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 从美国回国，手机怎么用？我折腾过的几种方案
+wechat_link: https://mp.weixin.qq.com/s/LxHaGfg-UhkOtlA2wV5ZPg
 description: 美国版 iPhone 14 起取消实体 SIM 卡槽。记录我尝试 T-Mobile 国际漫游、无忧行、Pixel、备用 iPhone 和虚拟电话的实际体验，以及各自的麻烦。
 excerpt:
 tags:

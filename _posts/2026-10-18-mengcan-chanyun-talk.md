@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 坐地参方：忏公上人与梦参长老座谈（逐字稿）
+wechat_link: https://mp.weixin.qq.com/s/0RmAhw4volgGBmhtouaxxg
 description: 1992 年寒假，台中莲因寺，忏公上人请梦参长老讲亲近虚云老和尚、弘一大师、慈舟老法师、倓虚老法师、能海上师的经过。按视频字幕整理成逐字稿，标出两位的问答。
 excerpt:
 tags:

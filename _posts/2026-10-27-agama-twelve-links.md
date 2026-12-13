@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 阿含经中的十二因缘：此有故彼有，此起故彼起
+wechat_link: https://mp.weixin.qq.com/s/8nC4iJjY_mtToB406Fw77A
 description: 阿含系列第二期。依四部阿含原文，看缘起的法说与义说、十二支逐支定义、各部支数、法住法界、三芦喻、佛陀成道观缘起，以及缘起是离开两边的中道。
 excerpt:
 tags:

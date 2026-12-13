@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 《大乘百法明门论》第三讲：与五蕴、十二处、十八界
+wechat_link: https://mp.weixin.qq.com/s/hZkxaAJcp-0zYG2CDl-r_g
 date: 2026-11-01 10:00:00 +0800
 description: 《百法》系列第三讲。用五蕴、十二处、十八界三科回看百法，并与俱舍七十五法逐项对照：各科摄多少法、无为为何不入蕴、受想为何单立为蕴、意根的两种说法。
 excerpt:
