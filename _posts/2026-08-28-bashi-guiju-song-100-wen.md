@@ -6,7 +6,6 @@ description:
 excerpt: 
 tags:
  - 唯识
- - 八识规矩颂
 ---
 
 # 《八识规矩颂》100 问

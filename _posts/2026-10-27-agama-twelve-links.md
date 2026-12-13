@@ -5,10 +5,6 @@ description: 阿含系列第二期。依四部阿含原文，看缘起的法说�
 excerpt:
 tags:
  - 佛教
- - 十二因缘
- - 缘起
- - 阿含经
- - 杂阿含经
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-1.jpg)

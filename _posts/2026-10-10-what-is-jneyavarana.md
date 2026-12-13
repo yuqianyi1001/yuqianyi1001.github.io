@@ -5,9 +5,6 @@ description: 佛教最容易被误解的概念之一。用《瑜伽师地论》�
 excerpt:
 tags:
  - 唯识
- - 成唯识论
- - 瑜伽师地论
- - 所知障
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-1.jpg)

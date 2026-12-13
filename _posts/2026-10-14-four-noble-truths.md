@@ -5,10 +5,6 @@ description: 佛初转法轮讲四圣谛，大乘中观、唯识、如来藏也�
 excerpt:
 tags:
  - 佛教
- - 四圣谛
- - 十二因缘
- - 八正道
- - 三十七道品
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-1.jpg)

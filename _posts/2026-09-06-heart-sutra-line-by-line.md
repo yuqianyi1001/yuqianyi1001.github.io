@@ -6,8 +6,8 @@ description: 逐句给出《心经》的白话直译、义理解释与术语，�
 excerpt: 
 thumb_media_id: LJGNckXOaezci8bZiAJY7HQ56STY06u2z19JmRZT3XgPE1Ux-6769RbqS9ePbSs6
 tags:
- - 般若
- - 心经
+ - 经典导读
+ - 教义解析
 ---
 
 # 写在前面

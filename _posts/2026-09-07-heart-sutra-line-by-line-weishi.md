@@ -7,7 +7,6 @@ excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7PX9xq_iFpbWsfQq2RMeEIA0ZdIppFo-AbY5JdEOWqIj
 tags:
  - 唯识
- - 心经
 ---
 
 # 写在前面

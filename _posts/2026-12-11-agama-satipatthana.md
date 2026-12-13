@@ -5,11 +5,6 @@ description: 阿含系列第六期。中阿含《念处经》、增一阿含壹�
 excerpt:
 tags:
  - 佛教
- - 四念处
- - 阿含经
- - 南传佛教
- - 念处经
- - 杂阿含经
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-1.jpg)

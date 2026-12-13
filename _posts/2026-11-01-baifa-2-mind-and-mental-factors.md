@@ -7,11 +7,6 @@ excerpt:
 tags:
  - 佛教
  - 唯识
- - 百法明门论
- - 成唯识论
- - 八识规矩颂
- - 心所
- - 八识
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-1.jpg)

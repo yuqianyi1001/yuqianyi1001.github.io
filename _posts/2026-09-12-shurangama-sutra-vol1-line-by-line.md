@@ -6,8 +6,8 @@ description: 逐段给出《楞严经》卷一的白话直译、义理解释与�
 excerpt: 
 thumb_media_id: LJGNckXOaezci8bZiAJY7AVu4_5LGHM-w2zb1EPyLxiCa4omjLKVE-QhnJrIL1lG
 tags:
- - 如来藏
- - 楞严经
+ - 经典导读
+ - 教义解析
 ---
 
 # 写在前面

@@ -5,10 +5,8 @@ description: 用阿含经原文讲佛教说的苦：《分别圣谛经》的八�
 excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7Lojh8v8KmF0KWOoRzbnVjS6RhkJwBpBVQ29Dkjifg7I
 tags:
- - 四圣谛
- - 阿含经
- - 苦谛
- - 无常
+ - 教义解析
+ - 经典导读
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-1.jpg)

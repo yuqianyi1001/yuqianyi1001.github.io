@@ -5,10 +5,7 @@ description: 四大思想体系各讲什么：根本佛教讲缘起与涅槃，�
 excerpt:
 tags:
  - 佛教
- - 思想体系
- - 中观
  - 唯识
- - 如来藏
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-1.jpg)

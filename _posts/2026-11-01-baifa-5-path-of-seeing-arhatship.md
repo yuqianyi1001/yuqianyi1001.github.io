@@ -6,12 +6,6 @@ description: 《百法》系列第五讲。依《俱舍论》讲声闻乘修证�
 excerpt:
 tags:
  - 唯识
- - 百法明门论
- - 见道
- - 阿罗汉
- - 俱舍论
- - 四果
- - 修证次第
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-1.jpg)

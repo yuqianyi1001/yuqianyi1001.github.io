@@ -5,9 +5,6 @@ description: 阿含系列第一期。依杂阿含、中阿含、长阿含、增�
 excerpt:
 tags:
  - 佛教
- - 四圣谛
- - 阿含经
- - 杂阿含经
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-1.jpg)

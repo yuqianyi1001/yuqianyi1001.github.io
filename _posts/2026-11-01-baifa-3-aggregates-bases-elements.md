@@ -6,11 +6,6 @@ description: 《百法》系列第三讲。用五蕴、十二处、十八界三�
 excerpt:
 tags:
  - 唯识
- - 百法明门论
- - 五蕴
- - 十二处
- - 十八界
- - 俱舍论
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-1.jpg)

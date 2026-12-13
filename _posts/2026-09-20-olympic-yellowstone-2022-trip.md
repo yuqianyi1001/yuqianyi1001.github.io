@@ -6,10 +6,7 @@ description: 2022年暑假，疫情后第一次出门旅行：先在奥林匹克
 excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7L0A6uzSXyq-kUX8nvLYs65I66B5PkCspmmORfu3Mfzc
 tags:
- - 旅行
- - 露营
- - 黄石公园
- - 奥林匹克公园
+ - 生活随笔
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-20-olympic-yellowstone-2022-trip-cover.png)

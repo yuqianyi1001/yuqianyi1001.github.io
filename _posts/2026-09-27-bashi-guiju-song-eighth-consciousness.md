@@ -6,9 +6,6 @@ description: 讲《八识规矩颂》第八识颂三颂十二句：阿赖耶识�
 excerpt:
 tags:
  - 唯识
- - 八识规矩颂
- - 阿赖耶识
- - 成唯识论
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-eighth-consciousness-cover.png)

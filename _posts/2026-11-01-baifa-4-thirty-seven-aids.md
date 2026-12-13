@@ -7,10 +7,6 @@ excerpt:
 tags:
  - 佛教
  - 唯识
- - 百法明门论
- - 三十七道品
- - 俱舍论
- - 八正道
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-1.jpg)

@@ -5,10 +5,6 @@ description: 阿含系列第三期。依四部阿含原文，看八正道的译�
 excerpt:
 tags:
  - 佛教
- - 八正道
- - 阿含经
- - 杂阿含经
- - 中道
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-1.jpg)

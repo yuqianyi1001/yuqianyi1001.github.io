@@ -3,8 +3,8 @@ layout: post
 title: "佛教是消极避世的吗？谈出世间法、菩萨道与自度度人"
 description: "出离烦恼与关心他人，可以在同一个人的生活中实践。从菩萨道、六度四摄谈起，理解独处修习、自度与度人的关系。"
 tags:
-  - 佛学
-  - 人生感悟
+  - 教义解析
+  - 修行
 ---
 
 ![佛教是消极避世的吗？谈出世间法、菩萨道与自度度人——漫画封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-29-bodhisattva-in-daily-life-cover.png)

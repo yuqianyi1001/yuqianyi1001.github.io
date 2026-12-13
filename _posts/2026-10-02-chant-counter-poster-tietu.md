@@ -9,8 +9,7 @@ excerpt:
 # Only for the WeChat 贴图 draft (scripts/wechat_auto_sync.py); not shown on the website.
 published: false
 tags:
- - 念佛
- - AI
+ - 社群公告
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-02-chant-counter-poster.jpg)

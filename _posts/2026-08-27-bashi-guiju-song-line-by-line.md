@@ -6,7 +6,6 @@ description:
 excerpt: 
 tags:
  - 唯识
- - 八识规矩颂
 ---
 
 # 从《八识规矩颂》系列视频中摘录

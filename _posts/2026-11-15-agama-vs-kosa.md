@@ -5,11 +5,6 @@ description: 阿含系列第五期。对照阿含经与《俱舍论》：四谛�
 excerpt:
 tags:
  - 佛教
- - 俱舍论
- - 阿含经
- - 四圣谛
- - 十二因缘
- - 三十七道品
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-1.jpg)

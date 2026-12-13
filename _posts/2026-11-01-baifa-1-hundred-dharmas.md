@@ -6,11 +6,6 @@ description: 百法系列第一讲。把五位百法逐个过一遍：心法八�
 excerpt:
 tags:
  - 唯识
- - 百法明门论
- - 成唯识论
- - 五位百法
- - 八识
- - 心所
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-1.jpg)

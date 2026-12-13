@@ -6,7 +6,6 @@ description: 没有先后，但有侧重：闻思修侧重正见与理论，戒�
 excerpt: 
 thumb_media_id: LJGNckXOaezci8bZiAJY7G8j9MHdq1XfqmWOzgl0e7J4ucKAwMXqb4Dqglol8IAs
 tags:
- - 问答
  - 修行
 ---
 

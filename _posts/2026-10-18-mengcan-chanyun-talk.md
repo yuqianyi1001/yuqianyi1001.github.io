@@ -5,11 +5,6 @@ description: 1992 年寒假，台中莲因寺，忏公上人请梦参长老讲�
 excerpt:
 tags:
  - 佛教
- - 梦参长老
- - 忏云法师
- - 虚云老和尚
- - 弘一大师
- - 倓虚老法师
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-cover.png)

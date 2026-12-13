@@ -6,9 +6,8 @@ description: 慧皎《高僧传》为二百五十七位高僧立传，却在书�
 excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7OSb6cw85SbY3Sk5heDKnaIgE82FdT7xpM8J1J8Uiin8
 tags:
- - 高僧传
- - 读经
- - 慧皎
+ - 学习方法
+ - 佛教史
 ---
 
 有人说：一门深入，专读一部经好，读多了心乱。

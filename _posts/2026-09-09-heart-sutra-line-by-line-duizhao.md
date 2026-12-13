@@ -6,10 +6,7 @@ description: 先对照般若、唯识、如来藏三家的核心理论，再逐�
 excerpt: 
 thumb_media_id: LJGNckXOaezci8bZiAJY7DPTXC4_hqEWRF54YD4jfWlS9z7rj73P6kCQ1FplbXkM
 tags:
- - 般若
  - 唯识
- - 如来藏
- - 心经
 ---
 
 # 写在前面

@@ -7,9 +7,6 @@ excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7H8LUl7SXmB1Y_BmP_Jz0okXLVZdjhtOeJ4G5hl1bkem
 tags:
  - 佛教史
- - 思想体系
- - 如来藏
- - 中观
  - 唯识
 ---
 

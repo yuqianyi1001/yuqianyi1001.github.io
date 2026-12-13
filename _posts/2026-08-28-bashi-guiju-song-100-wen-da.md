@@ -7,7 +7,6 @@ excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7HiQJTJRmEwPueNjcseMKQT84rRs0i7Mc8aCI2n1D4gB
 tags:
  - 唯识
- - 八识规矩颂
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-08-28-bashi-guiju-song-100-wen-da-cover.png)

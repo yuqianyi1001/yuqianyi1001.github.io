@@ -5,10 +5,7 @@ wechat_link:
 description: 想再念一百万遍地藏菩萨圣号，开车时却没法一边念一边按计数器。于是用 AI 做了一个网页，让手机听着念诵自动数遍数：先试了现场学习再套模板的办法，漏数一成；又从零训练了一个小模型，念 100 遍数出 100 遍。网页已公开，别人也可以用。
 excerpt:
 tags:
- - 地藏菩萨
- - 念佛
  - 修行
- - AI
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-voice-model-cover.png)

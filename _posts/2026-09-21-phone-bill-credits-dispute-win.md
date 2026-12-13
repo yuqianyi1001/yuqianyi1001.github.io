@@ -6,9 +6,7 @@ description: 运营商促销的“免费”line 并不全免；客服承诺每�
 excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7CCzono0qqeS1Nl2DqWHnY9wvDH6ol_ogdky25XCInfJ
 tags:
- - 维权
- - 客服
- - 美国生活
+ - 生活随笔
 ---
 
 ![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-21-phone-bill-credits-dispute-win-cover.png)
