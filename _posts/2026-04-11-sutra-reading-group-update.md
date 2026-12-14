@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 修改下加佛经共读群的方式
-wechat_link: https://mp.weixin.qq.com/s/bU1UryNc4uC1gN3oiG8HNQ
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/bU1UryNc4uC1gN3oiG8HNQ"
+description: 调整佛经共读群加入方式：配合今文佛典网站上线，说明新的读经与入群安排。
 tags:
+ - 社群公告
 ---
+
 
 **《修改下加佛经共读群的方式》**
 

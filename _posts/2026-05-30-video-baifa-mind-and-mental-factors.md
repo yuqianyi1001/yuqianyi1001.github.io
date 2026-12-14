@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 视频：《百法》心王和心所｜为什么修行的真正主战场，是第六识？
-wechat_link: https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486274&idx=1&sn=e33d54f87c683a1c2d601623830724ea&chksm=c3e69fb953bdafdbfe82548197c85b6340265617db435e098aa9a768b1fe734621d38b053666#rd
-description: 
-excerpt: 
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486274&idx=1&sn=e33d54f87c683a1c2d601623830724ea&chksm=c3e69fb953bdafdbfe82548197c85b6340265617db435e098aa9a768b1fe734621d38b053666#rd"
+description: 视频文稿：心王与心所如何配合；为何修行的真正主战场常落在第六识。
+tags:
+ - 论典笔记
 ---
+
 
 # 视频：《百法》心王和心所｜为什么修行的真正主战场，是第六识？
 

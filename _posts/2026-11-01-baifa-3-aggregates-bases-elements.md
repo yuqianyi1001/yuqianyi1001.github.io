@@ -1,21 +1,22 @@
 ---
 layout: post
 title: 《大乘百法明门论》第三讲：与五蕴、十二处、十八界
-wechat_link: https://mp.weixin.qq.com/s/hZkxaAJcp-0zYG2CDl-r_g
-date: 2026-11-01 10:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/hZkxaAJcp-0zYG2CDl-r_g"
 description: 《百法》系列第三讲。用五蕴、十二处、十八界三科回看百法，并与俱舍七十五法逐项对照：各科摄多少法、无为为何不入蕴、受想为何单立为蕴、意根的两种说法。
-excerpt:
+image: /images/2026-11-01-baifa-3-aggregates-bases-elements-card-1.jpg
 tags:
  - 唯识
+date: 2026-11-01 10:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-1.jpg)
+
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-1.jpg)
 
 这是《大乘百法明门论》（下称《百法》）系列的第三讲，根据视频讲稿整理成文。
 
 第一讲讲百法的基本含义，第二讲讲八识和心所的相应关系。这一讲换三个角度——五蕴、十二处、十八界——回看百法，同时和《俱舍论》的七十五法做对照。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-2.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-2.jpg)
 
 前面几讲的位置：
 
@@ -25,7 +26,7 @@ tags:
 
 对一般读者来说，五蕴、十二处、十八界这套名相比「百法」更常听到。所以拿三科来对照百法，反过来也能把三科本身弄得更准确。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-3.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-3.jpg)
 
 本讲回答五个问题：
 
@@ -35,11 +36,11 @@ tags:
 4. 为什么百法包含五蕴，五蕴却不包含百法？
 5. 百法和七十五法差在哪里？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-4.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-4.jpg)
 
 ## 一、三科是什么
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-5.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-5.jpg)
 
 三科就是五蕴、十二处、十八界，是佛教对一切法的三种基础归纳。
 
@@ -51,7 +52,7 @@ tags:
 
 补充一点：五蕴所摄的是有为法。经论里说「一切法」，有时只指有为法，例如《金刚经》「一切有为法，如梦幻泡影」；有时兼指有为法和无为法，要看上下文。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-6.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-6.jpg)
 
 五蕴回答的问题是：这一切法是什么。
 
@@ -67,7 +68,7 @@ tags:
 
 五个合在一起，一次认识活动才能完成。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-7.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-7.jpg)
 
 十二处回答的问题是：认识怎样发生。
 
@@ -76,7 +77,7 @@ tags:
 
 「处」的本义是心、心所生起的地方，也就是认识活动得以发生的接触点。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-8.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-8.jpg)
 
 十八界比十二处多出六识，从「根 + 境」扩展到「根 + 境 + 识」。
 
@@ -84,13 +85,13 @@ tags:
 
 所以在三科里，五蕴分得最粗，十二处居中，十八界最细。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-9.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-9.jpg)
 
 ## 二、俱舍七十五法
 
 讲完三科，先简单看一下俱舍七十五法。它可以看作百法的前身。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-10.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-10.jpg)
 
 俱舍七十五法的结构：
 
@@ -102,7 +103,7 @@ tags:
 
 合起来 75 法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-11.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-11.jpg)
 
 百法和七十五法逐类比较：
 
@@ -117,13 +118,13 @@ tags:
 
 百法分得更细的主要是三处：心王分成八识，不相应行多 10 个，无为多 3 个。心所只多 5 个，色法数目相同。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-12.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-12.jpg)
 
 ## 三、对照五蕴
 
 下面进入对照。第一种切法：对照五蕴。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-13.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-13.jpg)
 
 五蕴的对照有一首摄颂。这首颂不是《俱舍论》本论的原颂，而是后人按百法的数目整理出来的：
 
@@ -133,7 +134,7 @@ tags:
 
 对应俱舍七十五法的版本写作「行五十八种、一心识蕴摄」，数字不同，道理相同。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-14.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-14.jpg)
 
 对照表：
 
@@ -146,7 +147,7 @@ tags:
 | 识蕴 | 八识 8 | 心王 1 |
 | 入蕴小计 | 94 | 72 |
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-15.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-15.jpg)
 
 核对数字：
 
@@ -155,7 +156,7 @@ tags:
 
 两套都满足同一个等式：入蕴的法 + 不入蕴的无为法 = 总数。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-16.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-16.jpg)
 
 无为法为什么不入蕴？
 
@@ -165,13 +166,13 @@ tags:
 
 《大毗婆沙论》也讨论过蕴与无为的关系，结论相同：五蕴不摄无为法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-17.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-17.jpg)
 
 ## 四、对照十二处
 
 第二种切法：对照十二处。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-18.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-18.jpg)
 
 十二处也有一首按百法数目整理的摄颂：
 
@@ -179,7 +180,7 @@ tags:
 
 颂文分四段：前五根、前五尘、意处、法处。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-19.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-19.jpg)
 
 对照表：
 
@@ -191,7 +192,7 @@ tags:
 | 法处 | 法处所摄色 1 + 心所 51 + 不相应行 24 + 无为 6 = 82 | 无表色 1 + 心所 46 + 不相应行 14 + 无为 3 = 64 |
 | 合计 | 100 | 75 |
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-20.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-20.jpg)
 
 核对数字：
 
@@ -202,13 +203,13 @@ tags:
 
 这是十二处和五蕴的差别：十二处摄无为法，五蕴不摄。因为「处」没有聚集的意思，无为法也可以归入。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-21.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-21.jpg)
 
 ## 五、对照十八界
 
 第三种切法：对照十八界。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-22.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-22.jpg)
 
 十八界的摄颂：
 
@@ -218,7 +219,7 @@ tags:
 
 这一句是说，把百法的八个识归到七个心识界里：前五识各占一界，意识占一界，末那识和阿赖耶识合占意界。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-23.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-23.jpg)
 
 对照表：
 
@@ -233,7 +234,7 @@ tags:
 | 法界 | 82（与法处相同） | 64（与法处相同） |
 | 合计 | 100 | 75 |
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-24.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-24.jpg)
 
 核对数字：
 
@@ -246,13 +247,13 @@ tags:
 
 俱舍七十五法的一个心王则相反，要按作用拆开，分散到七个界里。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-25.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-25.jpg)
 
 ## 六、三科之间的对照
 
 讲完百法和三科的对照，再看三科彼此之间怎样对应。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-26.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-26.jpg)
 
 五蕴怎样落入十二处和十八界：
 
@@ -262,7 +263,7 @@ tags:
 
 同一个识蕴，在十二处里是一块，在十八界里是七块。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-27.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-27.jpg)
 
 几种归纳切分心法的粗细，由粗到细排：
 
@@ -277,11 +278,11 @@ tags:
 
 几种切法粗细不同，各有用处，相互参照着看，理解才不会只停在一个角度。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-28.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-28.jpg)
 
 ## 七、几个常见疑问
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-29.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-29.jpg)
 
 **问：心所有 51 个（俱舍是 46 个），为什么只把受和想单独立为一蕴？**
 
@@ -294,7 +295,7 @@ tags:
 
 所以受、想不并在行蕴里，而是各自单立为蕴。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-30.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-30.jpg)
 
 **问：五蕴为什么按色、受、想、行、识这个顺序排？**
 
@@ -310,7 +311,7 @@ tags:
 
 这套比喻出自《俱舍论颂疏》（圆晖），智敏上师《讲记》里又作了展开。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-31.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-31.jpg)
 
 **问：意根、意界到底是什么？**
 
@@ -325,7 +326,7 @@ tags:
 
 本系列沿用百法的解释：意根是末那识。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-32.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-32.jpg)
 
 ## 八、小结
 
@@ -339,7 +340,7 @@ tags:
 
 把前三讲连起来看：百法是一张地图，心王心所的相应关系讲这张地图上的法怎样一起运作，三科是看这张地图的三种坐标。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-33.jpg)
+![《大乘百法明门论》第三讲：与五蕴、十二处、十八界](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-3-aggregates-bases-elements-card-33.jpg)
 
 这一讲对照了《百法》、俱舍七十五法和五蕴、十二处、十八界。
 

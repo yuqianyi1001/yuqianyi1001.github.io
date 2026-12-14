@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 阿含经中的八正道：古仙人走过的路
-wechat_link: https://mp.weixin.qq.com/s/2nCBbmgWwORw4vGLJ4qm3g
+wechat_link: "https://mp.weixin.qq.com/s/2nCBbmgWwORw4vGLJ4qm3g"
 description: 阿含系列第三期。依四部阿含原文，看八正道的译名、离欲乐与苦行的中道、八支定义、世俗与出世间两种、正见在前、七支助成正定、戒定慧三聚、学八支与无学十支。
-excerpt:
+image: /images/2026-10-27-agama-eightfold-path-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-1.jpg)
+
+![阿含经中的八正道：古仙人走过的路配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-1.jpg)
 
 这是「佛学图文」第六期，也是阿含系列的第三期：阿含经中的八正道。
 
@@ -16,7 +17,7 @@ tags:
 
 上一期讲十二因缘，最后说到：佛成道前观缘起，找到的是一条「古仙人道」，这条古道就是八圣道。这一期就讲这条路。和前两期一样，只看四部阿含原文，杂阿含优先，不引论典。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-2.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-2.jpg)
 
 先看数字。
 
@@ -26,7 +27,7 @@ tags:
 
 各支的译名，杂阿含和中阿含相同。增一阿含卷十七四谛品第一经作：正见、正治、正语、正行、正命、正方便、正念、正三昧；卷十四高幢品第五经，「正」都作「等」：等见、等治、等语、等业、等命、等方便、等念、等定。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-3.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-3.jpg)
 
 八正道为什么叫中道？
 
@@ -38,7 +39,7 @@ tags:
 
 杂阿含讲「中道」，多在缘起那一边：离开有、无，离开常、断，这是上一期讲过的。把八正道叫作离开欲乐、苦行两边的中道，在中阿含里。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-4.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-4.jpg)
 
 八支每一支是什么？《杂阿含经》卷二十八第七八四经，佛一支一支说了。
 
@@ -58,7 +59,7 @@ tags:
 
 正定：「谓住心不乱、坚固、摄持、寂止、三昧、一心」。中阿含第一八九经《圣道经》说得更具体：正定是离欲、离恶不善之法，「至得第四禅成就游」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-5.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-5.jpg)
 
 紧接着的第七八五经，把每一支都分成两种：「正见有二种，有正见，是世、俗，有漏、有取，转向善趣；有正见，是圣、出世间，无漏、无取，正尽苦，转向苦边。」
 
@@ -68,7 +69,7 @@ tags:
 
 第七八九经，生闻婆罗门来问什么是正见，佛的回答也是这两种。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-6.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-6.jpg)
 
 八支里，哪一支在前？正见。
 
@@ -76,7 +77,7 @@ tags:
 
 第七四九经，把正、邪两条线都画出来了。无明在前，就生无惭、无愧；无惭、无愧生了，就生邪见；邪见生了，就起邪志、邪语、邪业、邪命、邪方便、邪念、邪定。反过来：「若起明为前相，生诸善法。时，惭愧随生，惭愧生已，能生正见，正见生已，起正志、正语、正业、正命、正方便、正念、正定，次第而起。」正定起来，圣弟子就正解脱贪欲、瞋恚、愚痴。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-7.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-7.jpg)
 
 八支之间是什么关系？中阿含第一八九经《圣道经》讲得最细。
 
@@ -86,7 +87,7 @@ tags:
 
 还有一层：正见、正方便、正念，随着每一支一起运作。以正见本身为例：「若见邪见是邪见者，是谓正见，若见正见是正见者，亦谓正见。」能认出邪见是邪见、正见是正见，这就是正见；为断邪见、成就正见而努力，是正方便；以念断邪见、成就正见，是正念。经里说：「此三支随正见从见方便，是故正见最在前也。」接下来讲正志、正语、正业、正命，也都是这三支跟着。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-8.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-8.jpg)
 
 八支和戒、定、慧三学怎么对应？
 
@@ -94,7 +95,7 @@ tags:
 
 正语、正业、正命是戒；正念、正定是定；正见、正志、正方便是慧。注意这里正方便归在慧聚；巴利《中部》第四十四经，把正精进归在定聚，两处说法不同。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-9.jpg)
+![阿含经中的八正道：古仙人走过的路](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-9.jpg)
 
 修学中的人和阿罗汉，八正道有什么不同？
 
@@ -104,7 +105,7 @@ tags:
 
 杂阿含第七六一经的说法是：学者成就学正见，乃至学正定；无学成就无学正见，乃至无学正定。学和无学都说八支，用「学」「无学」来区分。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-10.jpg)
+![阿含经中的八正道：古仙人走过的路配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-eightfold-path-card-10.jpg)
 
 最后，佛涅槃那一夜的事。
 

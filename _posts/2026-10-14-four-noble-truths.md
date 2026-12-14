@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系
-wechat_link: https://mp.weixin.qq.com/s/WAOWCjbWcDSwmZmyhfesvA
+wechat_link: "https://mp.weixin.qq.com/s/WAOWCjbWcDSwmZmyhfesvA"
 description: 佛初转法轮讲四圣谛，大乘中观、唯识、如来藏也不离四圣谛。再从苦集讲十二因缘顺转，从灭道讲逆转，八正道是主干、三十七道品更全面，最后用一张图把四者的关系画出来。
-excerpt:
+image: /images/2026-10-14-four-noble-truths-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-1.jpg)
+
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-1.jpg)
 
 这是「佛学图文」系列，今天讲四圣谛。
 
@@ -18,7 +19,7 @@ tags:
 
 还要先说明一点：四圣谛不是小乘思想。大乘的中观、唯识、如来藏，都不离四圣谛。我们直接看藏经原文。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-2.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-2.jpg)
 
 先说，为什么说四圣谛是佛教的核心。
 
@@ -26,7 +27,7 @@ tags:
 
 第二个理由：从初果到成佛，都是知四圣谛。《杂阿含经》卷十五第三九三经，佛在鹿野苑告诉比丘们：「若善男子正信非家，出家学道，彼一切所应当知四圣谛法。」接着一层一层往上说：三结尽，得须陀洹，「一切当知四圣谛」；贪、恚、痴薄，得斯陀含，「彼一切皆于四圣谛如实知故」；阿那含、阿罗汉，也是一切知四圣谛；「若得辟支佛道证，彼一切知四圣谛故」；最后是「若得无上等正觉，彼一切知四圣谛故」。从出家学道，到证初果，到成佛，经里说的都是知四圣谛。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-3.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-3.jpg)
 
 有人会说，四圣谛是小乘法，大乘讲的是空、是唯识、是如来藏。我们分别看大乘三系的论典和经典是怎么说的。
 
@@ -38,7 +39,7 @@ tags:
 
 所以，离开四圣谛，大乘的见道、修道就无从说起。四圣谛不是小乘思想，是佛教的核心思想。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-4.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-4.jpg)
 
 那么，四圣谛是什么？
 
@@ -58,7 +59,7 @@ tags:
 
 佛初转法轮时，对每一谛说了三遍，叫三转十二行。第一转是示转，指出这是什么：此是苦，此是集，此是灭，此是道。第二转是劝转，说应当怎样：《杂阿含》第三七九经说，「苦圣谛知当复知」「苦集圣谛已知当断」「苦灭圣谛已知当作证」「苦灭道迹圣谛已知当修」。第三转是证转，说已经做到：苦已知，集已断，灭已作证，道已修。四谛各三转，一共十二行。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-5.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-5.jpg)
 
 接下来，从苦、集两谛，展开十二因缘的顺转。
 
@@ -70,7 +71,7 @@ tags:
 
 《俱舍论》同一卷还说：「如是诸缘起，十二支三际，前后际各二，中八据圆满。」十二支分在过去、现在、未来三世：无明、行是过去的因；识、名色、六入、触、受是现在的果；爱、取、有是现在的因；生、老死是未来的果。因就是集，果就是苦。在三世里，集和苦出现了两次，所以叫三世两重因果。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-6.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-6.jpg)
 
 再从灭、道两谛，展开十二因缘的逆转。
 
@@ -80,7 +81,7 @@ tags:
 
 八正道从哪里下手？从惑下手。无明、爱、取是惑，修道断了惑，行、有这些业也就随着灭了，未来的生、老死也就不再生起。经里打了一个比方：「老死则断，则知断其根本，如截多罗树头，于未来世成不生法。」像砍断了多罗树的树头，这棵树以后就不会再长了。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-7.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-7.jpg)
 
 道，就是八正道。八正道每一支是什么？《杂阿含经》卷二十八第七八四经，佛一支一支解释了。
 
@@ -104,7 +105,7 @@ tags:
 
 八支又可以归成戒、定、慧三聚。《杂阿含》没有逐支说三聚，《中阿含经》卷五十八第二一〇经有：法乐比丘尼回答毗舍佉优婆夷说：「正语、正业、正命，此三道支圣戒聚所摄。正念、正定，此二道支圣定聚所摄。正见、正志、正方便，此三道支圣慧聚所摄。」她还说明，是三聚摄八支圣道，不是八支圣道摄三聚。这里正方便归在慧聚；巴利《中部》第四十四经，把正精进归在定聚，两处说法不同。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-8.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-8.jpg)
 
 八正道是道的主干，更全面的修法，是三十七道品。
 
@@ -122,7 +123,7 @@ tags:
 
 《俱舍论》把四念处归入「慧」，因为四念处的体是慧。这一点和《杂阿含》第一〇二八经用四念处解释正念不同，这里依《杂阿含》。《解脱道论》卷十一另有一种分法，把三十七道品全部归入八正道，这里不采用。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-9.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-9.jpg)
 
 三十七道品之间的关系，可以再看这张思维导图。这张图是依一张流传的三十七道品思维导图重绘的，保留了原图的繁体字和画法。
 
@@ -132,7 +133,7 @@ tags:
 
 正见到慧根的那条线，标的是「四圣谛」。《杂阿含经》第六五八经说「慧根谓四圣谛」；第七八五经说，出世间的正见，是「苦苦思惟，集、灭、道道思惟」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-10.jpg)
+![四圣谛：佛教的核心思想，和十二因缘、八正道、三十七道品的关系配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-14-four-noble-truths-card-10.jpg)
 
 最后，用一张图，把四圣谛、十二因缘、八正道和三十七道品的关系画出来。
 

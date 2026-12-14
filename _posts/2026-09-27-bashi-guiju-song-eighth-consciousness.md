@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 《八识规矩颂》第四讲：第八阿赖耶识颂
-wechat_link: https://mp.weixin.qq.com/s/yaxlcyo-J6atr2IraF6hBQ
-date: 2026-09-27 11:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/yaxlcyo-J6atr2IraF6hBQ"
 description: 讲《八识规矩颂》第八识颂三颂十二句：阿赖耶识为什么只是无覆无记、只和五个遍行相应，能藏、所藏、执藏三义，受熏、持种、根身、器四种作用，「去后来先作主公」；圣者位八地舍阿赖耶名，成佛时舍异熟名，大圆镜智和无垢识同时生起。
-excerpt:
+image: /images/2026-09-27-bashi-guiju-song-eighth-consciousness-cover.png
 tags:
  - 唯识
+date: 2026-09-27 11:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-eighth-consciousness-cover.png)
+
+![《八识规矩颂》第四讲：第八阿赖耶识颂封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-eighth-consciousness-cover.png)
 
 这是《八识规矩颂》四讲视频改写成的文章，今天是最后一讲：第八阿赖耶识颂。
 

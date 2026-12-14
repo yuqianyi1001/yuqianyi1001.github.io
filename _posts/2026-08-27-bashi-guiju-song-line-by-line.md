@@ -1,12 +1,12 @@
 ---
 layout: post
 title: 《八识规矩颂》逐句解释
-wechat_link: https://mp.weixin.qq.com/s/9fSjIO58hjBaZXmM0u6q5w
-description: 
-excerpt: 
+wechat_link: "https://mp.weixin.qq.com/s/9fSjIO58hjBaZXmM0u6q5w"
+description: 从系列视频摘录《八识规矩颂》逐句白话与术语，依《成唯识论》校准，方便查阅。
 tags:
  - 唯识
 ---
+
 
 # 从《八识规矩颂》系列视频中摘录
 

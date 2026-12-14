@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 没事别瞎聊
-wechat_link: https://mp.weixin.qq.com/s/Dtwfe_lFq65s2m2awK5Huw
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/Dtwfe_lFq65s2m2awK5Huw"
+description: 转发佛友短文《没事别瞎聊》：说话要清楚、有分寸，少做无义闲谈。
 tags:
+ - 生活随笔
+ - 社会观察
 ---
+
 
 刊登下佛友发在她朋友圈一篇文章，做人，就该如此透彻，就该清清楚楚，不含糊。相对原文，略有调整。
 

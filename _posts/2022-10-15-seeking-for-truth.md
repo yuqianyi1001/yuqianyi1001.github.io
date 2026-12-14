@@ -1,11 +1,15 @@
 ---
 layout: post
 title: 公理、常识、常理都是正确的吗？
-wechat_link: https://mp.weixin.qq.com/s/R0zEaey4JsCtsOzekB2MGA
-tags: [学习方法]
+wechat_link: "https://mp.weixin.qq.com/s/R0zEaey4JsCtsOzekB2MGA"
+description: 公理、常识、常理是否必然正确？从逻辑与佛教角度谈何谓可检验、可依止的道理。
+image: /images/2022-10-15-10-43-36.png
+tags:
+ - 学习方法
 ---
 
-![](../images/2022-10-15-10-43-36.png)
+
+![公理、常识、常理都是正确的吗？](../images/2022-10-15-10-43-36.png)
 （图片来源：继程法师 chernart.com）
 
 公理是一个逻辑学和数学上的概念，经常表示无需证明即被大家承认的事实和基础，而定理则不同，定理是可以用其他理论推导出来的，所以公理只能被记忆，而定理却经常用来被考试，要求完成其推导过程。
@@ -23,4 +27,4 @@ tags: [学习方法]
 谢谢阅读。<br>
 愚夫合十。
 
-![](../images/signature.png)
+![公理、常识、常理都是正确的吗？](../images/signature.png)

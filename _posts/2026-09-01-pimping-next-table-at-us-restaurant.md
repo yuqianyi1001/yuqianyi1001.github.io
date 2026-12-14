@@ -1,13 +1,16 @@
 ---
 layout: post
 title: 在美国餐馆吃饭，旁边竟然开始“拉皮条”
-wechat_link: https://mp.weixin.qq.com/s/0D9wffzbTzPCzyfirpDshQ
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/0D9wffzbTzPCzyfirpDshQ"
+description: 美国餐馆就餐见闻：邻座骚扰与拉客，记录一次糟糕经历与当下的处理。
+image: /images/2026-09-01-wx-1.png
 tags:
+ - 生活随笔
+ - 社会观察
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-01-wx-1.png)
+
+![在美国餐馆吃饭，旁边竟然开始“拉皮条”](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-01-wx-1.png)
 
 分享一次糟糕的就餐经历。
 

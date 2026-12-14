@@ -1,10 +1,14 @@
 ---
 layout: post
 title: 我用画图AI生成了善财童子所参的53位善知识
-wechat_link: https://mp.weixin.qq.com/s/N6af8BOaI3rqdlxgPgtIww
+wechat_link: "https://mp.weixin.qq.com/s/N6af8BOaI3rqdlxgPgtIww"
 description: 借助画图AI，我生成了《华严经》中善财童子所参的五十三位善知识画像。希望可以帮助加深我们对这些善知识的印象。
-tags: [经典导读, 学习方法]
+image: /images/image-16.png
+tags:
+ - 经典导读
+ - 学习方法
 ---
+
 
 备注：
 1. 所有图片都是用AI生成的。生成图片时，有从经文中提取关键字，如背景，身份等。

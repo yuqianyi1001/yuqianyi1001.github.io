@@ -1,12 +1,14 @@
 ---
 layout: post
-title: "佛教为什么反对宿命论？从命理学谈到因果与改命"
-wechat_link: https://mp.weixin.qq.com/s/UBZfXMuXGQfc-2A2sHopyw
-description: "从因缘与日常行为谈命运能否改变：过去影响现在，当下的选择也会影响未来。改变脾气的例子，让改过与修行落到生活中。"
+title: 佛教为什么反对宿命论？从命理学谈到因果与改命
+wechat_link: "https://mp.weixin.qq.com/s/UBZfXMuXGQfc-2A2sHopyw"
+description: 从因缘与日常行为谈命运能否改变：过去影响现在，当下的选择也会影响未来。改变脾气的例子，让改过与修行落到生活中。
+image: /images/2026-11-29-karma-and-destiny-cover.png
 tags:
-  - 教义解析
-  - 修行
+ - 教义解析
+ - 修行
 ---
+
 
 ![佛教为什么反对宿命论？从命理学谈到因果与改命——漫画封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-29-karma-and-destiny-cover.png)
 

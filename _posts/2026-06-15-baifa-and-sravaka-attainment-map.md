@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 《大乘百法》与见道、证果成阿罗汉 · 声闻乘修证地图
-wechat_link: https://mp.weixin.qq.com/s/Tx-aJ3oU_QBgIPs5CMaNGA
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/Tx-aJ3oU_QBgIPs5CMaNGA"
+description: 百法系列第五讲：见道、证果成阿罗汉的声闻乘修证地图，与百法名相对照。
+tags:
+ - 论典笔记
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

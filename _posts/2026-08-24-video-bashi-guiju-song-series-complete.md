@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 视频：《八识规矩颂》系列完，全 4 讲
-wechat_link: https://mp.weixin.qq.com/s/uqosHtEzVtIdz9qIJLvyAA
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/uqosHtEzVtIdz9qIJLvyAA"
+description: 《八识规矩颂》系列四讲汇总入口：前五识至第八识，方便按讲次回看。
+tags:
+ - 论典笔记
 ---
+
 
 《八识规矩颂》系列开篇第一讲：前五识
 

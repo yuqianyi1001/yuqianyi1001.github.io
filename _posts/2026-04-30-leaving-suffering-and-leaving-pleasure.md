@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 学习体会：离苦得乐与离苦离乐
-wechat_link: https://mp.weixin.qq.com/s/ENbCgLh-Wokd-UKlRZKx1w
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/ENbCgLh-Wokd-UKlRZKx1w"
+description: 读《解深密经》《杂阿含》后的体会：离苦得乐与离苦离乐，如何理解无常即苦。
 tags:
+ - 教义解析
+ - 修行
 ---
+
 
 # 学习体会：离苦得乐与离苦离乐
 

@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 《八识规矩颂》第二讲：第六识颂
-wechat_link: https://mp.weixin.qq.com/s/orpL382kZOBkb8m1DzMYUg
-date: 2026-09-27 09:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/orpL382kZOBkb8m1DzMYUg"
 description: 讲《八识规矩颂》第六识颂三颂十二句：第六识为什么三性、三量、三境全通，五十一个心所都能相应，身语二业靠它发动，引业满业由它造作；到了圣者位，它为什么初地就开始转，八地以上纯无漏，到佛果成妙观察智。
-excerpt:
+image: /images/2026-09-27-bashi-guiju-song-sixth-consciousness-cover.png
 tags:
  - 唯识
+date: 2026-09-27 09:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-sixth-consciousness-cover.png)
+
+![《八识规矩颂》第二讲：第六识颂封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-sixth-consciousness-cover.png)
 
 这是《八识规矩颂》四讲视频改写成的文章，今天是第二讲：第六识颂。第六识就是我们平常说的「意识」。
 

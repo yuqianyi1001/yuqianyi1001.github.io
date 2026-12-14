@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 《百法》之前五识
-wechat_link: https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486264&idx=1&sn=b59db9479917f6ae18232e985c66c8d2&chksm=c35db0bdc73db2263d1424f9f32aa76bd07ca046f53901de73fc6d8d3be592cd97a1d8a2c2b0#rd
-description: 
-excerpt: 
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486264&idx=1&sn=b59db9479917f6ae18232e985c66c8d2&chksm=c35db0bdc73db2263d1424f9f32aa76bd07ca046f53901de73fc6d8d3be592cd97a1d8a2c2b0#rd"
+description: 《百法》前五识入门：凡夫阶段眼耳鼻舌身识的所缘、相应与基本功能（含视频）。
+tags:
+ - 论典笔记
 ---
+
 
 # 《百法》之前五识：凡夫阶段的基本介绍
 

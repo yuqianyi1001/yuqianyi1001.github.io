@@ -9,24 +9,31 @@ layout: default
       海外的朋友请<a href="mailto:jeffwoo2019@gmail.com" target="_blank">Email</a>我，有Line和Telegram群组。</div>
   </div> -->
 
-  <h1 id="post-title" style="display: none;">{{ page.title }}</h1>
+  {%- assign entry_has_h1 = false -%}
+  {%- if content contains '<h1' or content contains '<H1' -%}
+    {%- assign entry_has_h1 = true -%}
+  {%- endif -%}
+  {%- unless entry_has_h1 -%}
+  <h1 id="post-title">{{ page.title }}</h1>
+  {%- endunless -%}
 
   <div class="entry">
     {{ content }}
   </div>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      // 检查文章内容中是否存在 H1 标签
-      var entryDiv = document.querySelector('.entry');
-      var hasH1 = entryDiv.querySelector('h1');
-      
-      // 如果内容中不存在 H1 标签，则显示标题的 H1
-      if (!hasH1) {
-        document.getElementById('post-title').style.display = 'block';
-      }
-    });
-  </script>
+  {%- if page.tags and page.tags.size > 0 -%}
+  <div class="post-tags" style="margin: 12px 0 4px; font-size: smaller;">
+    {%- for tag in page.tags -%}
+      {%- assign tag_slug = tag -%}
+      {%- for t in site.data.tags -%}
+        {%- if t.name == tag -%}
+          {%- assign tag_slug = t.slug -%}
+        {%- endif -%}
+      {%- endfor -%}
+      <a href="{{ site.baseurl }}/tags/{{ tag_slug }}/" style="color: inherit; text-decoration: none;"><code style="font-size: smaller;">{{ tag }}</code></a>
+    {%- endfor -%}
+  </div>
+  {%- endif -%}
 
   <div class="date">
     写于 {{ page.date | date: "%B %e, %Y" }}

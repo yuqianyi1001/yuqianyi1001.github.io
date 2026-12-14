@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 一次 380 美金的维权记录
-wechat_link: https://mp.weixin.qq.com/s/NxZ3kHKR10DvjtdrPG30KA
+wechat_link: "https://mp.weixin.qq.com/s/NxZ3kHKR10DvjtdrPG30KA"
 description: 运营商促销的“免费”line 并不全免；客服承诺每月 20 美金、连送 24 个月的 credits 却一直不到账，从 5 月拖到 9 月、找了五六次客服无果。最后在 X 上找官方客服，直接拿到 380 美金代金券。
-excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7CCzono0qqeS1Nl2DqWHnY9wvDH6ol_ogdky25XCInfJ
+image: /images/2026-09-21-phone-bill-credits-dispute-win-cover.png
 tags:
  - 生活随笔
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-21-phone-bill-credits-dispute-win-cover.png)
+
+![一次 380 美金的维权记录封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-21-phone-bill-credits-dispute-win-cover.png)
 
 某天看到运营商有一个促销，可以免费加一条线（line），正好我有一部闲置手机，于是我就欣然接受了……
 

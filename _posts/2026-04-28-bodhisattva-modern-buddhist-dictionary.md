@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 菩萨 - 现代佛学词典
-wechat_link: https://mp.weixin.qq.com/s/zGofvuvqoFDbheOwZOudpg
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/zGofvuvqoFDbheOwZOudpg"
+description: 现代佛学词典词条「菩萨」：梵巴语源、音译，以及菩提萨埵的基本定义。
 tags:
+ - 教义解析
+ - 学习方法
 ---
+
 
 # 菩萨
 

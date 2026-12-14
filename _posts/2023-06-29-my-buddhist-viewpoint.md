@@ -1,10 +1,13 @@
 ---
 layout: post
-title: 我的佛学立场 | 无宗无派，归心净土
-wechat_link: https://mp.weixin.qq.com/s/kPNIXO9ag3ZOH47otpyqXw
+title: "我的佛学立场 | 无宗无派，归心净土"
+wechat_link: "https://mp.weixin.qq.com/s/kPNIXO9ag3ZOH47otpyqXw"
 description: 涉略过很多佛教的宗派，净土，禅宗，唯识，天台，华严……也涉略过南传佛教，藏传佛教。也许是涉略过多的原因，总有人来分我说，我是学习哪个宗派的。要回答这个问题并不简单，因此特意写了这篇文章来回答这个问题。
-tags: [修行]
+image: /images/2023-06-29-18-52-37.png
+tags:
+ - 修行
 ---
+
 
 ## 涉略广泛
 
@@ -51,7 +54,7 @@ tags: [修行]
 这些都是佛陀所开示的法门，我为何必须选择呢？<br>
 ……
 
-![](../images/2023-06-29-18-52-37.png)
+![我的佛学立场 | 无宗无派，归心净土](../images/2023-06-29-18-52-37.png)
 
 ## 小孩子才做选择，大人全都要。
 

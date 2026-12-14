@@ -1,20 +1,21 @@
 ---
 layout: post
 title: 阿含经中的四念处：对照南传中部、长部与相应部
-wechat_link: https://mp.weixin.qq.com/s/chgpb_jNcdCcvzYNYxsGsA
+wechat_link: "https://mp.weixin.qq.com/s/chgpb_jNcdCcvzYNYxsGsA"
 description: 阿含系列第六期。中阿含《念处经》、增一阿含壹入道品、杂阿含念处相应，对照南传中部第10经、长部第22经、相应部念处相应：一乘道、身受心法各项修法、修习的结果、比喻经。
-excerpt:
+image: /images/2026-12-11-agama-satipatthana-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-1.jpg)
+
+![阿含经中的四念处：对照南传中部、长部与相应部配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-1.jpg)
 
 这是「佛学图文」第九期，阿含系列的第六期：阿含经中的四念处。
 
 第四期讲三十七道品时，四念处只讲了定义和修法的总纲。这一期专讲四念处，并且和南传巴利经典的汉译本对照：同一部经，两边各怎样传下来，哪些相同，哪些不同。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-2.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-2.jpg)
 
 先看对照的是哪几部经。
 
@@ -26,7 +27,7 @@ tags:
 
 南传的经文，本文依 CBETA 收录的《汉译南传大藏经》（元亨寺版）引用。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-3.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-3.jpg)
 
 六部经的开头，说的是同一句话。
 
@@ -38,7 +39,7 @@ tags:
 
 一乘道、一道、一入道、一法、唯一趣向道，是同一个词的不同译法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-4.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-4.jpg)
 
 身念处，三部经列出的修法数目不同。
 
@@ -48,7 +49,7 @@ tags:
 
 《增壹阿含》的这一经列了十一种：不净、四界、诸孔漏出不净，然后是八种死尸观。这一经里没有出入息，也没有四威仪和正知。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-5.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-5.jpg)
 
 细看，有四处不同。
 
@@ -62,7 +63,7 @@ tags:
 
 《中阿含》第八十一经《念身经》也列了这一组身念处修法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-6.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-6.jpg)
 
 受念处和心念处。
 
@@ -72,7 +73,7 @@ tags:
 
 每一项观完，三部经的结句也不同。《中部》是内、外、内外三种观，再观集法、灭法，「无有依止而住，即不执著世间」。《中阿含》是「观内身如身，观外身如身，立念在身，有知有见，有明有达」。《增壹阿含》是「彼习法而自娱乐，亦观尽法，复观习尽之法」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-7.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-7.jpg)
 
 法念处，差别最大。
 
@@ -82,7 +83,7 @@ tags:
 
 《增壹阿含》观两项：七觉意，然后是初禅到四禅。五盖放在经的总纲里：「所谓当灭五盖，思惟四意止」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-8.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-8.jpg)
 
 《长部》第二十二经叫《大念处经》，和《中部》第十经的差别，在法念处的最后一项。
 
@@ -92,7 +93,7 @@ tags:
 
 四念处的法念处里有四圣谛；四圣谛的道谛里，正念又是四念处。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-9.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-9.jpg)
 
 修习的结果。
 
@@ -104,7 +105,7 @@ tags:
 
 《中阿含》第九十八经开头还有一段《中部》没有的话：过去、未来、现在的如来，都「悉断五盖——心秽、慧羸，立心正住于四念处，修七觉支，得觉无上正尽之觉」。《长部》第十六经，舍利弗在佛前赞叹时，也说三世诸佛都是舍弃五盖、心住四念处、修七觉支而成正觉。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-10.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-10.jpg)
 
 再看短经。《杂阿含》念处相应和《相应部》念处相应，比喻经大多一一对得上。
 
@@ -118,7 +119,7 @@ tags:
 
 第六三八经对 47.13，舍利弗涅槃，纯陀沙弥带着衣钵来见阿难，佛说自洲、法洲，两经情节相同。这个故事第四期讲过。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-11.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-11.jpg)
 
 第六一九经对 47.19，缘幢伎师，就是在竹竿上表演的杂技艺人。师父扛着竿，弟子爬到竿顶。
 
@@ -128,7 +129,7 @@ tags:
 
 两经的结语相同：自护的，修四念处；护他的，也修四念处。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-12.jpg)
+![阿含经中的四念处：对照南传中部、长部与相应部配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-11-agama-satipatthana-card-12.jpg)
 
 最后是两个比喻。
 

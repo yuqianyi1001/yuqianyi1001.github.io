@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 《百法》是现代学佛的基础课
-wechat_link: https://mp.weixin.qq.com/s/BIuqng-uK-w75JFpHbj1yQ
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/BIuqng-uK-w75JFpHbj1yQ"
+description: 说明为何把《百法》当作现代学佛的基础课：先有心识地图，再堆经论名相（含视频）。
+tags:
+ - 论典笔记
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

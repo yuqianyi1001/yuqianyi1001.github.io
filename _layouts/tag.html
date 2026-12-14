@@ -1,0 +1,38 @@
+---
+layout: default
+---
+
+<article class="page">
+  <h1>{{ page.title }}</h1>
+
+  {%- if page.description -%}
+  <p style="font-size: medium; color: #444;">{{ page.description }}</p>
+  {%- endif -%}
+
+  <p style="font-size: smaller;">
+    <a href="{{ site.baseurl }}/tags/">全部标签</a>
+    <span class="footer-separator">·</span>
+    <a href="{{ site.baseurl }}/">返回文章列表</a>
+  </p>
+
+  {%- assign tag_name = page.tag_name -%}
+  {%- assign tagged = site.posts | where_exp: "post", "post.tags contains tag_name" -%}
+  <h2 style="font-size: large;">文章列表（{{ tagged.size }}）</h2>
+
+  <div class="posts posts-zh-cn" style="display:block;">
+    <ol>
+      {%- for post in tagged -%}
+        {%- unless post.url contains "zh-tw" -%}
+        <li class="post">
+          <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">{{ post.title }}</a>
+          <br>
+          {%- if post.description -%}
+          <span style="font-size:medium;">{{ post.description }}</span>
+          {%- endif -%}
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}" style="font-size: smaller; color: #666;"> {{ post.date | date: "%Y-%m-%d" }}</time>
+        </li>
+        {%- endunless -%}
+      {%- endfor -%}
+    </ol>
+  </div>
+</article>

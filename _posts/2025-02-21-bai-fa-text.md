@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 百法介绍：百法原文，百法表格，百法大图，以及可交互版
-wechat_link: https://mp.weixin.qq.com/s/wM4moUWPYyyeRZqIsTRIGQ
+wechat_link: "https://mp.weixin.qq.com/s/wM4moUWPYyyeRZqIsTRIGQ"
 description: 开始系统性地介绍《百法》，第一篇：百法原文，百法表格，百法大图，以及可交互版。
 excerpt: 开始系统性地介绍《百法》，第一篇：百法原文，百法表格，百法大图，以及可交互版。
-tags: [论典笔记]
+image: /images/baifa-table.png
+tags:
+ - 论典笔记
 ---
+
 
 # 大乘百法明门论
 
@@ -42,17 +45,17 @@ tags: [论典笔记]
 
 以下是百法原文，排版成表格的样子。仅仅省略了一些重复的连接句：“一遍行五者”，“二别境五者”，“三善十一者”，“四烦恼六者”，“五随烦恼二十者”，“六不定四者”。
 
-![](../images/baifa-table.png)
+![百法介绍：百法原文，百法表格，百法大图，以及可交互版](../images/baifa-table.png)
 
 # 百法表格
 
 简略版，且序号是从1，100。
 
-![](../images/baifa-table-simple.png)
+![百法介绍：百法原文，百法表格，百法大图，以及可交互版](../images/baifa-table-simple.png)
 
 # 百法大图
 
-![](../5-categories-100-items.png)
+![百法介绍：百法原文，百法表格，百法大图，以及可交互版](../5-categories-100-items.png)
 
 # 百法大图可交互版
 

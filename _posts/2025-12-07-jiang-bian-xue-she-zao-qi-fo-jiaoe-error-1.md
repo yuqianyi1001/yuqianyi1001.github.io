@@ -1,14 +1,17 @@
 ---
 layout: post
 title: 江边学社《早期佛教》视频1中的20个错误
-wechat_link: https://mp.weixin.qq.com/s/7eg7dcTRDFJNB8t97Bnwbw
-description: 
-excerpt: 
-tags: [佛教史, 社会观察]
+wechat_link: "https://mp.weixin.qq.com/s/7eg7dcTRDFJNB8t97Bnwbw"
+description: 点评江边学社《早期佛教》视频 1 中的约 20 处错误，对照史料与经论表述。
+image: /images/2025-12-07-20-59-57.png
+tags:
+ - 佛教史
+ - 社会观察
 ---
 
+
 原始视频： https://space.bilibili.com/3461577426602212/lists/3100409  
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-07-20-59-57.png)
+![江边学社《早期佛教》视频1中的20个错误](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-07-20-59-57.png)
 
 1. **原文**：<span style="color:red">“跟旁边一个部落的继承人，我们就管她叫女王（觉善女王）结婚了”</span> 
     * **指正**：名字错误。佛陀出家前的妻子在经典中通称为耶输陀罗或“罗睺罗母”，“觉善女王”并非标准的经典译名。

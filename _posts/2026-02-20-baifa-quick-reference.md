@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册
-wechat_link: https://mp.weixin.qq.com/s/v3iy7-SynRTev8UVAYsYtQ
+wechat_link: "https://mp.weixin.qq.com/s/v3iy7-SynRTev8UVAYsYtQ"
 description: 这是按五位百法分类整理的白话速查手册，涵盖一百法核心定义与心行脉络，帮助您快速把握唯识框架、常用术语及修学次第，适合入门与复习，兼顾理解与实修应用场景参考。
 excerpt: 这是按五位百法分类整理的白话速查手册，涵盖一百法核心定义与心行脉络，帮助您快速把握唯识框架、常用术语及修学次第，适合入门与复习，兼顾理解与实修应用场景参考。
-tags: [论典笔记]
+image: /images/baifa-table-new.jpg
+tags:
+ - 论典笔记
 ---
+
 
 # 我注释《百法》的思路和方法
 
@@ -71,7 +74,7 @@ tags: [论典笔记]
 
 ## 一、心法（8）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-57-30.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-57-30.png)
 
 也叫心王，是精神作用的主体。
 心法之所以称为「心」，是因为它是诸法中最主要的能缘虑、能了别之体，即“心王”；
@@ -141,7 +144,7 @@ tags: [论典笔记]
 
 ### 遍行（5）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-57-57.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-57-57.png)
 
 只要心在活动就必定同时出现的五个基础心所。
 之所以称为「遍行」，主要是因为这五个心所（作意、触、受、想、思）「于一切时、一切地、一切性、一切心」都能普遍现行。
@@ -188,7 +191,7 @@ tags: [论典笔记]
 
 ### 别境（5）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-17.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-17.png)
 
 在特定境界、任务中才突出发动、把心导向特定目标的五个心所。
 不必一切心中恒有，而是随所缘境的差别与所作事业的需要，才“各别”现起、令心专注于某一特定对象或目标。
@@ -230,7 +233,7 @@ tags: [论典笔记]
 
 ### 善（11）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-37.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-37.png)
 
 令心趋向清净、柔和、稳定与利他的十一种正向心理。
 之所以称为「善」，是因为这十一心所能令心相续离染趋净、调柔堪任，并于身口意业上招感可爱果、增上道品，故名“善”。
@@ -289,7 +292,7 @@ tags: [论典笔记]
 
 ### 根本烦恼（6）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-59.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-58-59.png)
 
 最根源、最能生起并统领其他烦恼的六种染污心所。
 其“根本性”表现在两点：一是它们在染心中居主导地位，能总摄身口意业的趋向；
@@ -335,7 +338,7 @@ tags: [论典笔记]
 
 ### 随烦恼（20）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-59-44.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-11-59-44.png)
 
 随根本烦恼而起、在具体情境中表现出来的各种支流染污心所。
 
@@ -450,7 +453,7 @@ tags: [论典笔记]
 
 ### 不定烦恼（4）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-00-20.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-00-20.png)
 
 不定烦恼之所以称为「不定」，不是说它们不存在，而是说它们在善、恶、无记三性中没有固定归属，
 要看它们当下与什么心相应、缘什么境而定：与善心相应可助修，与染心相应则会增上烦恼、障碍定慧。
@@ -475,7 +478,7 @@ tags: [论典笔记]
 
 ## 三、色法（11）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-01-46.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-01-46.png)
 
 具有形质与障碍性、作为身与境的物质层面的十一种法。
 
@@ -530,7 +533,7 @@ tags: [论典笔记]
 
 ## 四、心不相应行法（24）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-02-04.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-02-04.png)
 
 不相应行法是指不具心、心所自性，却依心心所与色法而假立的法相，共有二十四种。
 不相应行法之所以称为「不相应」，是因为它们既非色法（无质碍），亦非心法心所（非缘虑），却又是有为法，用来安立诸法流转中的“关系、次第、相续、得失、时间、数目”等抽象法相。
@@ -636,7 +639,7 @@ tags: [论典笔记]
 
 ## 五、无为法（6）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-02-21.png)
+![【建议收藏】《百法》的白话解释 ｜ 《百法》速查手册](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-02-22-12-02-21.png)
 
 不是因缘造作，非因缘所生之法。
 无为法之所以称为「无为」，是因为它们不由因缘造作而生、不随缘起流转呈现生灭变异的“作”相，故以“非造作性、非生灭性”为其判准。

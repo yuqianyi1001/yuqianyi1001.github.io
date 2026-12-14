@@ -1,10 +1,12 @@
 ---
 layout: post
 title: 佛学问答（1）：有关净土宗
-wechat_link: https://mp.weixin.qq.com/s/dv9TqgS6jK5jMyKXCj43pw
-description: 
-tags: [教义解析]
+wechat_link: "https://mp.weixin.qq.com/s/dv9TqgS6jK5jMyKXCj43pw"
+description: 佛学问答（1）有关净土：活人能否提前往生、如何理解舍报故事，以及老实念佛等叮嘱。
+tags:
+ - 教义解析
 ---
+
 
 **问：有没有方法在人还活着的时候就往生净土？**
 

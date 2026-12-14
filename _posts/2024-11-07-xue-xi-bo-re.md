@@ -1,13 +1,16 @@
 ---
 layout: post
 title: 可以这样学习般若
-wechat_link: https://mp.weixin.qq.com/s/Of_wr05pahnAoymuiIMGzQ
+wechat_link: "https://mp.weixin.qq.com/s/Of_wr05pahnAoymuiIMGzQ"
 description: 介绍了一种学习般若的方法，从《心经》，《金刚经》开始，到《大品般若经》，《大智度论》，乃至600卷的《大般若经》
 excerpt: 介绍了一种学习般若的方法，从《心经》，《金刚经》开始，到《大品般若经》，《大智度论》，乃至600卷的《大般若经》
-tags: [学习方法]
+image: /images/2024-11-09-15-57-06.png
+tags:
+ - 学习方法
 ---
 
-![](../images/2024-11-09-15-57-06.png)
+
+![可以这样学习般若](../images/2024-11-09-15-57-06.png)
 
 读《心经》和它的讲解（多看几种）。<br>
 如果读不懂，不要放弃。<br>

@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚
-wechat_link: https://mp.weixin.qq.com/s/f5GqlhtFr77g2HiJuIxA_g
+wechat_link: "https://mp.weixin.qq.com/s/f5GqlhtFr77g2HiJuIxA_g"
 description: 四大思想体系各讲什么：根本佛教讲缘起与涅槃，中观讲缘起性空，唯识讲三性三无性，如来藏讲众生本具如来藏。再讲各自容易被误解的地方，以及怎样学才不容易走错。
-excerpt:
+image: /images/2026-10-06-buddhism-four-systems-card-1.jpg
 tags:
  - 佛教
  - 唯识
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-1.jpg)
+
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-1.jpg)
 
 这是「佛学图文」系列，今天讲佛教的四大思想体系。
 
@@ -19,7 +20,7 @@ tags:
 
 先看这张图。四个体系，按产生的先后排成一列：根本佛教，讲缘起、四谛和涅槃；中观，讲缘起性空；唯识，讲三性和三无性；如来藏，讲众生本具如来藏。讲完以后，我会说一说我自己的看法：学哪一个体系，走错路的可能性最小。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-2.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-2.jpg)
 
 先讲第一个体系，根本佛教。它包括早期佛教和部派佛教两个时期。主要教义是苦集灭道四谛，十二因缘，还有三十七道品。
 
@@ -33,7 +34,7 @@ tags:
 
 根本佛教的目标是涅槃。涅槃的定义，就是烦恼灭尽。《杂阿含》卷十八，舍利弗回答阎浮车时说：「涅槃者，贪欲永尽，瞋恚永尽，愚痴永尽，一切诸烦恼永尽，是名涅槃。」怎么灭烦恼？从十二因缘看，顺着烦恼走，是顺转；把烦恼灭掉，是逆转。具体的修法，是三十七道品。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-3.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-3.jpg)
 
 根本佛教，有三点常被提到。
 
@@ -45,7 +46,7 @@ tags:
 
 般若可以纠正这种偏有。我们接着讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-4.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-4.jpg)
 
 第二个体系，中观，也叫般若。
 
@@ -59,7 +60,7 @@ tags:
 
 把缘起性空这四个字弄明白，般若的思想就理解到了。再去读《心经》《金刚经》《般若经》，就容易得多。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-5.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-5.jpg)
 
 中观最容易被误解的地方，是空性。
 
@@ -79,7 +80,7 @@ tags:
 
 从这些原文看，执着有，还有办法化导；执着空，连诸佛也难化。所以我的建议是：如果对空，不能产生正确的理解，干脆就认为有，一切都是有，也可以。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-6.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-6.jpg)
 
 第三个体系，唯识。我这里讲的唯识，是玄奘大师传译的新唯识。
 
@@ -95,7 +96,7 @@ tags:
 
 有一点要留意：唯识把依他起、圆成实说成有，和中观的说法有出入。这一点，以后再专门讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-7.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-7.jpg)
 
 唯识有一个地方，和汉地的想法不同：五种性。
 
@@ -113,7 +114,7 @@ tags:
 
 这就是唯识不容易被汉地接受的地方。而如来藏的思想，正好讲的是人人本具佛性，人人都能成佛。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-8.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-8.jpg)
 
 第四个体系，如来藏。
 
@@ -127,7 +128,7 @@ tags:
 
 如来藏的思想，鼓舞人心，修行的方便也多，所以很受欢迎。汉传佛教的主流，就是如来藏这一系。依据的经论，有《如来藏经》《胜鬘经》《大般涅槃经》，还有《究竟一乘宝性论》。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-9.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-9.jpg)
 
 如来藏最容易被误解的，是里面的「如来」。
 
@@ -153,7 +154,7 @@ tags:
 
 我认为，这是一种比较好、稳妥的理解方式。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-10.jpg)
+![佛教四大思想体系：根本佛教、中观、唯识、如来藏，一次说清楚配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-06-buddhism-four-systems-card-10.jpg)
 
 最后，把四个体系，放在一张表里。
 

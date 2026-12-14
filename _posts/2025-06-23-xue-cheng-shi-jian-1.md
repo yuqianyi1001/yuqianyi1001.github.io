@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 三年后，对学诚事件的反思｜旧文新感
-wechat_link: https://mp.weixin.qq.com/s/AkuZPmdyuuFVW5Qn8Xl9hQ
+wechat_link: "https://mp.weixin.qq.com/s/AkuZPmdyuuFVW5Qn8Xl9hQ"
 description: 宗教也有可怕的一面。这就是现实吧，所以，我还是很鼓励大家提高自己的知见，提高自己的判断力，能够远离邪教，邪师，也远离各类诈骗。
 excerpt: 宗教也有可怕的一面。这就是现实吧，所以，我还是很鼓励大家提高自己的知见，提高自己的判断力，能够远离邪教，邪师，也远离各类诈骗。
-tags: [社会观察]
+image: /images/2025-06-23-18-22-49.png
+tags:
+ - 社会观察
 ---
+
 
 # 旧文新感系列文章
 
@@ -70,7 +73,7 @@ https://news.ifeng.com/c/88hHT8EfyiD
 国家宗教局通报关于对举报学诚和北京龙泉寺有关问题的调查核实情况：
 http://www.xinhuanet.com/politics/2018-08/23/c_1123315427.htm
 
-![](../images/2025-06-23-18-22-49.png)
+![三年后，对学诚事件的反思｜旧文新感](../images/2025-06-23-18-22-49.png)
 
 ## 新的感想
 

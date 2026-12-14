@@ -1,11 +1,11 @@
 ---
 layout: post
 title: 《八识规矩颂》的白话文（转）
-wechat_link: 
-description: 
-excerpt: 
-tags: [论典笔记]
+description: 转载《八识规矩颂》白话文浅释，方便对照颂文学习；版权归原出处所有。
+tags:
+ - 论典笔记
 ---
+
 
 因为网址的访问不太稳定，所以copy如下，供大家学习参考。版权归原网址所有。
 

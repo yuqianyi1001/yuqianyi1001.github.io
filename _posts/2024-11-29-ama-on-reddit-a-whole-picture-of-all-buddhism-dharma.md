@@ -1,12 +1,15 @@
 ---
 layout: post
 title: AMA - A whole picture of all Buddhism Dharma (on Reddit)｜附我的学佛经历
-wechat_link: https://mp.weixin.qq.com/s/8zZe5JR0IBUaZp2WLneiKw
+wechat_link: "https://mp.weixin.qq.com/s/8zZe5JR0IBUaZp2WLneiKw"
 description: 这些内容是我发在国外知名论坛（Reddit）佛教版块里面的一个活动，活动的类型叫做AMA，全称是Ask Me Anything，中文就是“随便问”的意思。
-
 excerpt: 这些内容是我发在国外知名论坛（Reddit）佛教版块里面的一个活动，活动的类型叫做AMA，全称是Ask Me Anything，中文就是“随便问”的意思。
-tags: [修行, 学习方法]
+image: /images/2024-11-29-11-06-28.png
+tags:
+ - 修行
+ - 学习方法
 ---
+
 
 这些内容是我发在国外知名论坛（Reddit）佛教版块里面的一个活动，活动的类型叫做AMA，全称是Ask Me Anything，中文就是“随便问”的意思。
 我也是第一次发AMA贴，没经验，后来才知道它会有一个大概4小时的Live时间，之后自动结束了（有经验的朋友还请指正下），讨论不多，但是查看人数还是不少。微信公众号完全不允许发链接了，有兴趣的朋友自行搜索下吧。
@@ -15,7 +18,7 @@ tags: [修行, 学习方法]
 https://www.reddit.com/r/Buddhism/comments/1h237q9/ama_a_whole_picture_of_all_buddhism_dharma/
 
 
-![](../images/2024-11-29-11-06-28.png)
+![AMA - A whole picture of all Buddhism Dh](../images/2024-11-29-11-06-28.png)
 
 英文原文如下：
 

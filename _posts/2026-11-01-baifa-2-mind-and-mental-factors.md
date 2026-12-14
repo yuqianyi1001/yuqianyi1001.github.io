@@ -1,22 +1,23 @@
 ---
 layout: post
 title: 《大乘百法明门论》第二讲：心王与心所
-wechat_link: https://mp.weixin.qq.com/s/OVv2wMiSzI86QsvOXb4cbg
-date: 2026-11-01 09:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/OVv2wMiSzI86QsvOXb4cbg"
 description: 《百法》系列第二讲。先看八识各属善、恶、无记哪一性，再讲「相应」的四义，逐识列出相应心所：前五识34、第六识51、第七识18、第八识5，最后讲转识成智后佛位的21个清净心所。
-excerpt:
+image: /images/2026-11-01-baifa-2-mind-and-mental-factors-card-1.jpg
 tags:
  - 佛教
  - 唯识
+date: 2026-11-01 09:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-1.jpg)
+
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-1.jpg)
 
 这是《大乘百法明门论》（下面简称《百法》）系列的第二讲，由同名视频整理成文字。
 
 上一讲讲了《百法》怎样把世间和出世间的一切现象归纳为一百个法。这一讲要回答的问题是：心王和心所之间，是怎样的相应关系。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-2.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-2.jpg)
 
 先回顾第一讲。第一讲用 35 页讲完了五位百法：心法 8 个、心所 51 个、色法 11 个、心不相应行 24 个、无为法 6 个，合起来一百。
 
@@ -24,7 +25,7 @@ tags:
 
 这一讲会用到第一讲的很多名词，没读过第一讲的，可以先翻一翻。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-3.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-3.jpg)
 
 这一讲回答四个问题：
 
@@ -33,11 +34,11 @@ tags:
 3. 凡夫八识各自的「性格」是什么？
 4. 成佛后，这套关系会发生什么变化？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-4.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-4.jpg)
 
 第一部分讲心王，也就是八识本身。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-5.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-5.jpg)
 
 心王是「能了别」的主体，也就是我们认识世界、产生分别的最根本的能力。
 
@@ -45,7 +46,7 @@ tags:
 
 八个识各自的功能，第一讲讲过。这一讲要看的是八个识各自的「性格」。为此先介绍一个新概念：三性。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-6.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-6.jpg)
 
 三性，是把任何心识活动按性质归为三类：
 
@@ -60,7 +61,7 @@ tags:
 
 判断每一个识、每一个心所的「性格」，用的都是这个三性框架。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-7.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-7.jpg)
 
 下面一个识一个识地看。
 
@@ -70,13 +71,13 @@ tags:
 
 依据是《八识规矩颂》前五识颂的第一句：「性境现量通三性」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-8.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-8.jpg)
 
 第六识，也就是意识，三性全通：善、恶、无记都有，无记里的有覆、无覆两种也都有。
 
 所以第六识既能行善修道，也能作恶堕落，是八识里最自由、也最危险的一个。凡夫的一切善恶造作，都由第六识发起。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-9.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-9.jpg)
 
 第七识，也就是末那识，三性里只有一种：有覆无记。
 
@@ -84,7 +85,7 @@ tags:
 
 但在凡夫位，它是一切染污的根本：它日夜不停地在背后执「我」，凡夫的一切烦恼都从这里来。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-10.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-10.jpg)
 
 第八识，也就是阿赖耶识，也只有一种：无覆无记。
 
@@ -92,17 +93,17 @@ tags:
 
 凡夫八识的三性归属，合起来是：前五识和第六识通三性；第七识是有覆无记；第八识是无覆无记。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-11.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-11.jpg)
 
 讲完八识的「性格」，进入第二部分：简单回顾 51 心所和它们的三性归属，并解释什么叫「相应」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-12.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-12.jpg)
 
 51 个心所分六类：遍行 5 个、别境 5 个、善 11 个、根本烦恼 6 个、随烦恼 20 个、不定 4 个，合起来 51 个。
 
 每一类的具体内容，第一讲已经讲过，这里不再展开。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-13.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-13.jpg)
 
 这六类各自的三性如下：
 
@@ -117,7 +118,7 @@ tags:
 
 能跨三性的，只有遍行、别境、不定这三类。善心所和烦恼心所的性质是固定的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-14.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-14.jpg)
 
 接下来解释「相应」这个概念。
 
@@ -132,11 +133,11 @@ tags:
 
 有了这个定义，就可以一个识一个识地看：它和哪些心所相应。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-15.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-15.jpg)
 
 先看前五识。和前五识相应的心所，共 34 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-16.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-16.jpg)
 
 这 34 个是：
 
@@ -151,7 +152,7 @@ tags:
 
 依据是《八识规矩颂》前五识颂：「遍行别境善十一，中二大八贪瞋痴」，这两句直接列出了这 34 个相应心所。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-17.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-17.jpg)
 
 为什么是这 34 个？
 
@@ -166,7 +167,7 @@ tags:
 
 所以，不是前五识自己分别善恶，而是它随着俱起的意识同起同缘。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-18.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-18.jpg)
 
 51 减去 34，还有 17 个心所和前五识不相应：
 
@@ -178,13 +179,13 @@ tags:
 
 凡是要「分别推度」才能生起的心所，前五识都没有。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-19.jpg)
+![《大乘百法明门论》第二讲：心王与心所配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-19.jpg)
 
 讲完前五识，来看这一讲的主角：第六识。
 
 第六识是唯一与 51 个心所全部相应的识。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-20.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-20.jpg)
 
 51 个心所，第六识全部相应：
 
@@ -192,7 +193,7 @@ tags:
 
 依据是《八识规矩颂》第六识颂：「相应心所五十一，善恶临时别配之」。意思是，第六识时而善、时而恶、时而无记，看当下和它相应的是哪些心所。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-21.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-21.jpg)
 
 第六识的特殊之处，分三个角度来看。先看善。
 
@@ -200,7 +201,7 @@ tags:
 
 所以发愿、修定、起观、断惑，一切善法都由第六识主导。平时说的念佛、持戒、忏悔，调动的都是第六识的善心所。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-22.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-22.jpg)
 
 再看反面。
 
@@ -210,7 +211,7 @@ tags:
 
 所以最重的恶业，比如谋财害命、设局欺骗、谤法毁僧，都是第六识造出来的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-23.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-23.jpg)
 
 第三个角度：三业由谁发动。
 
@@ -220,11 +221,11 @@ tags:
 
 唯识里，第六识也叫「分别识」。凡夫造业靠它，修行也靠它。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-24.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-24.jpg)
 
 接下来看第七识。和第七识相应的心所共 18 个，都围绕「我执」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-25.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-25.jpg)
 
 这 18 个是：
 
@@ -237,7 +238,7 @@ tags:
 
 依据是《八识规矩颂》第七识颂：「八大遍行别境慧，贪痴我见慢相随」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-26.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-26.jpg)
 
 为什么是这 18 个？因为第七识唯一的作用，就是恒审思量、执第八识为我。
 
@@ -248,7 +249,7 @@ tags:
 
 末那识不分别善事恶事，只做一件事：抓住第八识，当成「我」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-27.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-27.jpg)
 
 其余 33 个心所，为什么和第七识不相应？
 
@@ -259,17 +260,17 @@ tags:
 
 第七识只做一件事，所以相应的心所也少，只有 18 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-28.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-28.jpg)
 
 最后看第八识。和第八识相应的心所只有 5 个：它任运而行，默默承载。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-29.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-29.jpg)
 
 和第八识相应的心所，只有作意、触、受、想、思这五个遍行，没有善心所，也没有烦恼心所。
 
 依据是《八识规矩颂》第八识颂的第一句：「性唯无覆五遍行」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-30.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-30.jpg)
 
 为什么只有 5 个？因为第八识是无覆无记，纯是任运。
 
@@ -281,7 +282,7 @@ tags:
 
 它只是默默承载：种子、根身、世界，都在它当中相续。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-31.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-31.jpg)
 
 把凡夫八识的相应关系合起来看：
 
@@ -294,7 +295,7 @@ tags:
 
 第六识相应的心所最多，其余三组识各有各的分工。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-32.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-32.jpg)
 
 再回到第六识。凡夫修行，要在第六识上用功：
 
@@ -304,11 +305,11 @@ tags:
 
 净土宗的念佛，就是把第六识训练成与信、精进、念、定、慧同时相应的状态，也就是善心所和别境里的念、定、慧一齐生起。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-33.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-33.jpg)
 
 最后一节：成佛之后会发生什么。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-34.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-34.jpg)
 
 成佛之后：
 
@@ -319,7 +320,7 @@ tags:
 
 八识并没有消失，而是转变了作用：从有漏染污，转为无漏清净。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-35.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-35.jpg)
 
 转识成智的同时，染污的心所也全部断除：
 
@@ -331,7 +332,7 @@ tags:
 
 八识全部清净，烦恼不再生起，八识都与这 21 个清净心所相应。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-36.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-36.jpg)
 
 全篇回顾：
 
@@ -342,7 +343,7 @@ tags:
 
 净土宗反复讲「专心持名」，就是让第六识专一地与信、精进、念、定、慧相应。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-37.jpg)
+![《大乘百法明门论》第二讲：心王与心所](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-2-mind-and-mental-factors-card-37.jpg)
 
 这一讲讲的是心王和心所的相应关系。
 

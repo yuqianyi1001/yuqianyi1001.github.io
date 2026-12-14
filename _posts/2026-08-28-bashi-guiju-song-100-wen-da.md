@@ -1,22 +1,23 @@
 ---
 layout: post
 title: 《八识规矩颂》100 问
-wechat_link: https://mp.weixin.qq.com/s/GlB1OFyEVVcG5vexswYPqQ
+wechat_link: "https://mp.weixin.qq.com/s/GlB1OFyEVVcG5vexswYPqQ"
 description: 用 100 个「为什么」把《八识规矩颂》四章十二颂串起来：前五识、第六识、第七末那识、第八阿赖耶识各缘什么境、与哪些心所相应、修到哪一位转识成智，依《成唯识论》作答。
-excerpt: 
 thumb_media_id: LJGNckXOaezci8bZiAJY7HiQJTJRmEwPueNjcseMKQT84rRs0i7Mc8aCI2n1D4gB
+image: /images/2026-08-28-bashi-guiju-song-100-wen-da-cover.png
 tags:
  - 唯识
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-08-28-bashi-guiju-song-100-wen-da-cover.png)
+
+![《八识规矩颂》100 问封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-08-28-bashi-guiju-song-100-wen-da-cover.png)
 
 # 《八识规矩颂》100 问
 
 * 说明：以 100 个「为什么」开头的问题（含术语澄清），把《八识规矩颂》4 章 12 颂 48 句串起来。
 * 校准基准：《成唯识论》（护法等造·玄奘译）、《瑜伽师地论》
 * 立场：玄奘唯识 / 法相宗
-* 配套：《[《八识规矩颂》逐句解释](/2026/08/27/bashi-guiju-song-line-by-line.html)》（每句颂文的白话 + 术语）+ 视频号「八识规矩颂」系列 4 讲
+* 配套：《[《八识规矩颂》逐句解释](/bashi-guiju-song-line-by-line/)》（每句颂文的白话 + 术语）+ 视频号「八识规矩颂」系列 4 讲
 
 ---
 

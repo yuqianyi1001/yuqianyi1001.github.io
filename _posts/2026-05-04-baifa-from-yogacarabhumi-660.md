@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 《百法》真的是从《瑜伽师地论》660法归纳来的吗？
-wechat_link: https://mp.weixin.qq.com/s/D39ebqk6oGJOhz0ZItrUlQ
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/D39ebqk6oGJOhz0ZItrUlQ"
+description: 澄清常见说法：《百法》是否直接从《瑜伽师地论》六百六十法归纳而来。
+tags:
+ - 论典笔记
 ---
+
 
 # 《百法》真的是从《瑜伽师地论》660法归纳来的吗？
 

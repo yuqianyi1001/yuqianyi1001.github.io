@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 家庭关系，先要分清关系和责任
-wechat_link: https://mp.weixin.qq.com/s/u2NSt1x9V7yCBq5Ybpf7Gw
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/u2NSt1x9V7yCBq5Ybpf7Gw"
+description: 谈家庭：先分清关系与责任，再用因缘观处理期待与冲突，减少互相纠缠。
 tags:
+ - 生活随笔
+ - 修行
 ---
+
 
 # 家庭关系，先要分清关系和责任
 

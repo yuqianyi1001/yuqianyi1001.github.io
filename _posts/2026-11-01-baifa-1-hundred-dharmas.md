@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 《大乘百法明门论》第一讲：五位百法
-wechat_link: https://mp.weixin.qq.com/s/BZG4UfBunYxzsxHPDZOu-A
-date: 2026-11-01 08:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/BZG4UfBunYxzsxHPDZOu-A"
 description: 百法系列第一讲。把五位百法逐个过一遍：心法八、心所五十一、色法十一、心不相应行二十四、无为六，每一法给出它的基本含义。
-excerpt:
+image: /images/2026-11-01-baifa-1-hundred-dharmas-card-1.jpg
 tags:
  - 唯识
+date: 2026-11-01 08:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-1.jpg)
+
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-1.jpg)
 
 前些时候我录了《百法》五讲视频，现在把它整理成图文，一讲一篇，方便没法看视频的朋友慢慢读。今天是第一讲：五位百法。
 
@@ -17,7 +18,7 @@ tags:
 
 这一讲把这一百个法逐个过一遍，讲每一法的基本含义。这是入门唯识、也是入门大乘佛教的基础课。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-2.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-2.jpg)
 
 也许有人会问：《百法》和今天的学习、修行有什么关系？
 
@@ -30,7 +31,7 @@ tags:
 
 所以，无论学的是中观、唯识、如来藏，还是净土、禅宗、华严、天台，百法都是绕不开的基础课。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-3.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-3.jpg)
 
 先看《百法》的总框架。一切法分为五大类：
 
@@ -46,7 +47,7 @@ tags:
 
 上图右边是整部《百法》的目录全景图。在我的公众号「愚千一」里搜「百法」，可以找到原图下载。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-4.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-4.jpg)
 
 进入正文之前，先交代一下我的注释方法。
 
@@ -57,11 +58,11 @@ tags:
 
 说实话，这还不是我最满意的版本，先把第一版分享出来，供有缘人参考。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-5.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-5.jpg)
 
 第一大类：心法，共 8 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-6.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-6.jpg)
 
 心法又叫「心王」，是精神作用的主体。
 
@@ -69,7 +70,7 @@ tags:
 
 心王一共八个：前五个对应五感，是眼识、耳识、鼻识、舌识、身识；第六个是意识；第七、第八是末那识和阿赖耶识，这两个比较深，下面单独讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-7.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-7.jpg)
 
 前五识对应五感：
 
@@ -83,7 +84,7 @@ tags:
 
 可以简单理解为视觉、听觉、嗅觉、味觉、触觉这五种最基本的感官认识能力。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-8.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-8.jpg)
 
 第六识叫意识。
 
@@ -98,7 +99,7 @@ tags:
 
 后三类合起来叫「独头意识」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-9.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-9.jpg)
 
 第七识，末那识。
 
@@ -110,7 +111,7 @@ tags:
 
 只有三种情况下它会停下来：圣道现前的时候（见道时）、入灭尽定的时候，以及阿罗汉、缘觉、佛的无学位。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-10.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-10.jpg)
 
 第八识，阿赖耶识，意译为「藏」，所以又叫「藏识」。这个「藏」有三层意思：
 
@@ -126,11 +127,11 @@ tags:
 - **阿陀那识**，意译「执持识」：执持根身和种子，让生命相续不断。
 - **无垢识**：成佛之后，染污的种子都已清净，就叫「无垢识」。只有佛的第八识才称无垢。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-11.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-11.jpg)
 
 讲完心王八识，进入第二大类：心所有法，共 51 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-12.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-12.jpg)
 
 心所有法，简称「心所」。它和心王是什么关系？
 
@@ -143,7 +144,7 @@ tags:
 
 51 个心所分成六类：遍行 5、别境 5、善 11、根本烦恼 6、随烦恼 20、不定 4。下面一类一类看。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-13.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-13.jpg)
 
 第一类叫「遍行」，只有 5 个：作意、触、受、想、思。
 
@@ -157,7 +158,7 @@ tags:
 
 五蕴里的受蕴、想蕴、行蕴，对应的就是这里的受、想、思三个心所。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-14.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-14.jpg)
 
 第二类叫「别境」，也是 5 个：欲、胜解、念、定、慧。
 
@@ -169,7 +170,7 @@ tags:
 - **定**：对所观的对象，心专注不散，也就是心一境性。它是慧的所依；见道、开悟、证果，都是在定的基础上实现的。
 - **慧**：对所观的对象，能判断、能抉择、能断疑。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-15.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-15.jpg)
 
 第三类是「善」心所，共 11 个。它们让心趋向清净、柔和、安稳、利他。先看前 6 个：
 
@@ -180,7 +181,7 @@ tags:
 - **无贪**：对三界中种种果报和资具，不染着、不执取。
 - **无嗔**：面对苦和苦因，不生憎恨。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-16.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-16.jpg)
 
 接着是后 5 个善心所：
 
@@ -190,7 +191,7 @@ tags:
 - **行舍**：也依这四个心所，让内心平等、正直，不用刻意用力就能自然安住的宁静。
 - **不害**：以无嗔为体的慈悲心，不损害任何有情。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-17.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-17.jpg)
 
 下面进入烦恼。
 
@@ -204,7 +205,7 @@ tags:
 
 第六个是不正见，又叫恶见，下面单独讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-18.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-18.jpg)
 
 不正见，又叫恶见，是修行路上最大的陷阱。它分五种：
 
@@ -214,7 +215,7 @@ tags:
 4. **见取见**：把自己的错误见解，包括身见、边见、邪见，执为最高、最殊胜、最究竟的真理。
 5. **戒禁取见**：受持一些奇怪的戒律或禁忌，比如学牛吃草、学狗爬行、崇拜某些自在天神，以为这样就能解脱、能升天。古印度外道里这一类很多。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-19.jpg)
+![《大乘百法明门论》第一讲：五位百法配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-19.jpg)
 
 随烦恼共 20 个。「随」是说它们随根本烦恼而起：根本烦恼是源头，随烦恼是由它派生出来的具体表现。
 
@@ -228,7 +229,7 @@ tags:
 
 下面一组一组看。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-20.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-20.jpg)
 
 小随烦恼 10 个，通常由某件不顺心的事触发，来得快、范围小。这是相对中随、大随而说的。
 
@@ -243,7 +244,7 @@ tags:
 - **嫉**：不能容忍别人的成就和荣耀。
 - **悭**：对自己的财物或知识吝啬，不肯施舍。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-21.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-21.jpg)
 
 中随烦恼只有 2 个：无惭与无愧，正好是前面善心所里「惭」和「愧」的反面。
 
@@ -252,7 +253,7 @@ tags:
 
 这两个是一切恶事的帮手：只要恶心现起，无惭和无愧就一定相伴。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-22.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-22.jpg)
 
 大随烦恼 8 个。只要染污心现起，这八个都在场。
 
@@ -265,7 +266,7 @@ tags:
 - **不正知**：智慧出了偏差，错误理解当前该守的行为准则，因而犯戒。
 - **散乱**：心向外四处攀缘，动荡不安。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-23.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-23.jpg)
 
 最后一类心所叫「不定」，4 个。
 
@@ -278,7 +279,7 @@ tags:
 
 寻和伺关系到禅定的阶位：未到地定、初禅是有寻有伺；到中间禅，寻已断；二禅以上，伺也断了。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-24.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-24.jpg)
 
 回顾一下心所 51 法：
 
@@ -293,11 +294,11 @@ tags:
 
 5 + 5 + 11 + 6 + 20 + 4 = 51，这就是 51 个心所有法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-25.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-25.jpg)
 
 心法、心所讲完了，下面是物质层面：色法，共 11 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-26.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-26.jpg)
 
 色法 11 个，是身体与外境的物质层面，有形质，有障碍性。分三部分：
 
@@ -307,7 +308,7 @@ tags:
 
 5 + 5 + 1 = 11。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-27.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-27.jpg)
 
 先看五根和五境。
 
@@ -321,7 +322,7 @@ tags:
 - **味境**：苦、酸、甜、辣、咸、淡等基本味道。
 - **触境**：滑、涩、轻、重、软、暖等，共 22 种。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-28.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-28.jpg)
 
 法处所摄色，是意识所缘的特殊色法，分五种：
 
@@ -331,11 +332,11 @@ tags:
 - **遍计所起色**：由妄想所生的色境，比如幻觉、梦境。
 - **自在所生色**：由定力所现的色境，比如神通变化中的种种景象。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-29.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-29.jpg)
 
 第四大类：心不相应行法，简称「不相应行法」，共 24 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-30.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-30.jpg)
 
 不相应行法 24 个，性质比较特别：它们既不是心、心所，也不是色法，而是依心、心所与色法假立出来的法相。
 
@@ -343,7 +344,7 @@ tags:
 
 这 24 法用来安立诸法之间的种种关系：次第、相续、得失、时间、数目这一类抽象的法相。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-31.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-31.jpg)
 
 不相应行法的前 14 个，多和「有情与生灭」有关。
 
@@ -373,7 +374,7 @@ tags:
 - **老**：刹那刹那地衰减变异。
 - **无常**：今有后无，事物的消失。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-32.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-32.jpg)
 
 不相应行法的后 10 个，多和「关系与时空」有关。
 
@@ -396,11 +397,11 @@ tags:
 - **和合性**：众缘聚集、共同成就某一事物的状态。
 - **不和合性**：众缘互相违背、聚不起来的离散状态。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-33.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-33.jpg)
 
 最后一大类：无为法，共 6 个。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-34.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-34.jpg)
 
 无为法 6 个，是百法中最特殊的一类：不由因缘造作而生，没有生灭变异。
 
@@ -411,7 +412,7 @@ tags:
 - **想受灭**：灭尽定中，想心所和受心所的作用都止息，由此所显的真如。
 - **真如**：一切事物的真实本性。「真」是真实，「如」是始终如常。真如是前五种无为的所依，前五种是真如在不同情况下的显现。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-35.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-35.jpg)
 
 最后回顾一下：心法 8 + 心所 51 + 色法 11 + 不相应行 24 + 无为法 6，正好一百法。
 
@@ -419,7 +420,7 @@ tags:
 
 这就是《百法》的整体地图。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-36.jpg)
+![《大乘百法明门论》第一讲：五位百法](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-1-hundred-dharmas-card-36.jpg)
 
 第一讲到这里。这一讲介绍的是百法的基础，也就是每一法的基本含义。
 

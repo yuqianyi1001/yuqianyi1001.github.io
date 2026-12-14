@@ -8,6 +8,15 @@ name: 愚千一｜用科学精神讲清楚佛法
 # SEO meta description (used by jekyll-seo-tag, not displayed on the site)
 description: 愚千一的佛学博客：用科学精神讲清楚佛法，让佛法逻辑化、结构化、系统化、人间化，反对神鬼化、神秘化、神异化。涵盖南传上座部、汉传、藏传佛教及禅宗、净土、唯识、俱舍、天台、华严、律宗、密宗等宗派，供初学启发、老参参考。
 
+lang: zh_CN
+
+author:
+  name: 愚千一
+  url: https://yuqianyi.com/about/
+
+twitter:
+  username: yuqianyi1001
+
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar: https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/yuqianyi-logo.png
 logo: /images/yuqianyi-logo.png
@@ -26,7 +35,7 @@ footer-links:
   instagram:
   linkedin:
   pinterest:
-  rss: # just type anything here for a working RSS icon
+  rss: feed
   twitter: yuqianyi1001
   stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
   youtube: # channel/<your_long_string> or user/<user-name>
@@ -91,19 +100,23 @@ sass:
 #gems:
 plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
-  #- jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+  - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
   - jekyll-redirect-from
   - jekyll-seo-tag
 
 # Limit feed generation to posts only to speed up builds
 feed:
-  collections:
-    - posts
+  path: feed.xml
+  excerpt_only: true
 
 # Exclude these files from your production _site
 exclude:
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - vendor/**/*
+  - .github
+  - .github/**/*
   - LICENSE
   - README.md
   - CNAME

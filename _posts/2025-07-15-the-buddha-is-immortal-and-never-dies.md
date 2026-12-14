@@ -1,17 +1,20 @@
 ---
 layout: post
 title: 冷知识，其实佛是长生不老，也不死
-title_en: A Little-Known Fact The Buddha is Immortal and Never Dies
-title_url: a-little-known-fact-the-buddha-is-immortal-and-never-dies
-wechat_link: https://mp.weixin.qq.com/s/DT1TLALhkz544jQ4tUr90A
+wechat_link: "https://mp.weixin.qq.com/s/DT1TLALhkz544jQ4tUr90A"
 description: 很多人以为释迦牟尼佛80岁就死了，其实这只是佛的一种身体——“化身”的示现。佛有三种身：不生不灭的“法身”、永恒享乐的“报身”和随缘示现的“化身”。本文用通俗的语言，结合经典，带你搞懂佛陀真正的“生命”形态，破除“佛也会死”的误解。
 excerpt: 很多人以为释迦牟尼佛80岁就死了，其实这只是佛的一种身体——“化身”的示现。佛有三种身：不生不灭的“法身”、永恒享乐的“报身”和随缘示现的“化身”。本文用通俗的语言，结合经典，带你搞懂佛陀真正的“生命”形态，破除“佛也会死”的误解。
-tags: [教义解析]
+image: /images/2025-07-15-23-26-30.png
+tags:
+ - 教义解析
+title_en: A Little-Known Fact The Buddha is Immortal and Never Dies
+title_url: a-little-known-fact-the-buddha-is-immortal-and-never-dies
 ---
+
 
 # 冷知识，其实佛是长生不老，也不死
 
-![](../images/2025-07-15-23-26-30.png)
+![冷知识，其实佛是长生不老，也不死](../images/2025-07-15-23-26-30.png)
 
 聊起佛，我们脑子里第一个跳出来的大概率是释迦牟尼佛。教科书和各种故事里都说，他老人家是公元前六世纪生人，在人间活了80岁，最后在拘尸那迦罗城的双树林里涅槃了。
 

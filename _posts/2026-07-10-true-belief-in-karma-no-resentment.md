@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 真正相信因果的人，不会怨天尤人
-wechat_link: https://mp.weixin.qq.com/s/VCLLzLkHGZ0AStCwW249-g
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/VCLLzLkHGZ0AStCwW249-g"
+description: 真正信因果的人不会怨天尤人：因果不是口号，而是对因对果都肯承担责任。
 tags:
+ - 教义解析
+ - 修行
 ---
+
 
 # 真正相信因果的人，是不会怨天尤人的
 

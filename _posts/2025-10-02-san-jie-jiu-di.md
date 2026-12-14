@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 佛学基础：三界、九地（九有）、六道、三有
-wechat_link: https://mp.weixin.qq.com/s/7IAI5TzicGvcp6uo1XwrrQ
+wechat_link: "https://mp.weixin.qq.com/s/7IAI5TzicGvcp6uo1XwrrQ"
 description: 佛学基础：三界、九地（九有）、六道、三有
 excerpt: 佛学基础：三界、九地（九有）、六道、三有
-tags: [教义解析]
+image: /images/2025-10-02-22-52-56.png
+tags:
+ - 教义解析
 ---
+
 
 # 三界、九地（九有）、六道、三有
 
@@ -17,7 +20,7 @@ tags: [教义解析]
 
 从佛学的角度来说，其中的天道详细的部分可以省略，只需要记忆和背诵下面这张图表。这张图表里面，只是列举了三界、九地、六道、三恶道和三善道。这些是佛学中的基础，熟悉这些概念，了解它们的对应关系，对于学习佛学是十分必要的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-10-02-22-54-04.png)
+![佛学基础：三界、九地（九有）、六道、三有](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-10-02-22-54-04.png)
 
 ## 要点
 

@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 第一个完整视频：《百法》之基本概念
-wechat_link: https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486269&idx=1&sn=85a8a9173f0ffa980eb97ff0355b0cc3&chksm=c36fc851bac983d70d277c2167b2071ee5fb08b9df0264a512f7f55023f651b8d81004a8ef25#rd
-description: 
-excerpt: 
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s?__biz=MzkzMDMzNzg3Mw==&mid=2247486269&idx=1&sn=85a8a9173f0ffa980eb97ff0355b0cc3&chksm=c36fc851bac983d70d277c2167b2071ee5fb08b9df0264a512f7f55023f651b8d81004a8ef25#rd"
+description: 视频文稿：《百法》基本概念，介绍一百法及其大类小类，作为唯识入门第一讲。
+tags:
+ - 论典笔记
 ---
+
 
 # 第一个完整视频：《百法》之基本概念
 

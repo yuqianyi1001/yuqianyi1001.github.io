@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 多读宗教史，是对宗教最好的祛魅
-wechat_link: https://mp.weixin.qq.com/s/y3ieTQr9yFqHyW5nJ0P8uQ
-description: 
-excerpt: 
-tags: [学习方法, 佛教史]
+wechat_link: "https://mp.weixin.qq.com/s/y3ieTQr9yFqHyW5nJ0P8uQ"
+description: 多读宗教史，有助于去掉人为增魅：看见缘起与制度，而不是只剩神秘叙事。
+tags:
+ - 学习方法
+ - 佛教史
 ---
+
 
 # 多读宗教史，是对宗教最好的祛魅
 

@@ -1,21 +1,22 @@
 ---
 layout: post
 title: 《大乘百法明门论》第五讲：与见道、证果成阿罗汉
-wechat_link: https://mp.weixin.qq.com/s/4DfdO7hXBZUSuSiU96PmHA
-date: 2026-11-01 12:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/4DfdO7hXBZUSuSiU96PmHA"
 description: 《百法》系列第五讲。依《俱舍论》讲声闻乘修证次第：加行四位、见道十六心、八十八见惑、九地八十一品，用百法心所看四果各断什么、保留什么。
-excerpt:
+image: /images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-1.jpg
 tags:
  - 唯识
+date: 2026-11-01 12:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-1.jpg)
+
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-1.jpg)
 
 这是《大乘百法明门论》系列的第五讲，也是最后一讲：《百法》与见道、证果成阿罗汉。本文由视频讲稿整理而成。
 
 这一讲要回答的问题是：从凡夫到阿罗汉，百法里的什么变了？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-2.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-2.jpg)
 
 先回顾前四讲：
 
@@ -28,7 +29,7 @@ tags:
 
 先交代立场。这一讲讲的是声闻乘的见道、修道和证果次第，体系上以《俱舍论》为依据，借用《百法明门论》的心所体系作为分析工具。大乘、唯识独有的概念，比如真见道、所知障、第七识和第八识的转依，这一讲不展开。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-3.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-3.jpg)
 
 这一讲围绕五个问题：
 
@@ -38,11 +39,11 @@ tags:
 4. 阿罗汉的「百法清单」：哪些心所断尽，哪些保留下来并且清净化？
 5. 阿罗汉就是究竟吗？为什么大乘说佛果才是究竟？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-4.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-4.jpg)
 
 第一部分是修证地图：资粮、加行、见道、修道、无学，五个位次。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-5.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-5.jpg)
 
 声闻乘的修证次第分五位：
 
@@ -56,7 +57,7 @@ tags:
 
 阿罗汉是声闻乘的极果。不过按大乘的观点，佛果才是真正的究竟。这一讲只讲到阿罗汉位。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-6.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-6.jpg)
 
 上一讲说过，三十七道品是在反复练几个心所。这一讲把三十七道品落到位次上：
 
@@ -68,11 +69,11 @@ tags:
 
 可见三十七道品本身就标出了修证由浅到深的次第。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-7.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-7.jpg)
 
 第二部分是加行位：暖、顶、忍、世第一法，四个阶位。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-8.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-8.jpg)
 
 加行位的四个阶位：
 
@@ -83,7 +84,7 @@ tags:
 
 这四个阶位都还是有漏的，但已经是凡夫能修到的最高状态。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-9.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-9.jpg)
 
 把加行位对到百法上：
 
@@ -92,11 +93,11 @@ tags:
 
 加行位就是用信、精进、念、定、慧这五个心所去逼近见道。体性还是有漏的，方向已经对了，下一刹那就要从有漏转成无漏。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-10.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-10.jpg)
 
 第三部分是见道，凡夫到圣者的分水岭。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-11.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-11.jpg)
 
 声闻乘的见道，是现观四谛十六行相，分十六个心刹那。
 
@@ -117,7 +118,7 @@ tags:
 
 所以见道的过程共十六刹那，分水岭在第十五心和第十六心之间。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-12.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-12.jpg)
 
 见道时，百法里的心所有这些变化：
 
@@ -135,7 +136,7 @@ tags:
 
 还要说明一点：「见道顿断分别起烦恼」，是说这些根本烦恼心所在「三界加四谛」下的具体形态被断除。具体断的是哪八十八个、怎么数出来，下面详细看。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-13.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-13.jpg)
 
 这一部分容易混淆，要把几个数分开。
 
@@ -165,11 +166,11 @@ tags:
 
 所以八十八是具体形态数，十是根本心所数，六是百法归类的根本烦恼数，三个数各指一层。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-14.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-14.jpg)
 
 第四部分是初果须陀洹：入流，不堕恶趣。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-15.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-15.jpg)
 
 初果叫须陀洹，也叫「预流」，意思是预入圣流。
 
@@ -183,7 +184,7 @@ tags:
 
 初果圣者的功德是：七番生死之内必证阿罗汉。最多在天道和人道之间往返七次就一定解脱，因为已经入了圣道，永远不再堕三恶趣。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-16.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-16.jpg)
 
 初果断什么，对到百法上有五行：
 
@@ -197,11 +198,11 @@ tags:
 
 总结起来，初果在「见」的层面已经破了，但俱生的情感惯性还在，要靠修道慢慢断。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-17.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-17.jpg)
 
 第五部分是修道：渐断俱生烦恼，从一来到不还。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-18.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-18.jpg)
 
 修道，是渐断九地八十一品修所断烦恼。
 
@@ -216,7 +217,7 @@ tags:
 
 九地乘九品，等于八十一品修所断烦恼。这八十一品主要是百法根本烦恼里贪、嗔、痴、慢四个的俱生起部分。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-19.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-19.jpg)
 
 修道的次第：
 
@@ -229,13 +230,13 @@ tags:
 
 用百法来看，这个过程就是根本烦恼里贪、嗔、痴、慢的俱生起部分被一点点剥离。善心所、别境心所、遍行心所全部保留，并且继续无漏化。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-20.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-20.jpg)
 
 第六部分是四果阿罗汉：烦恼断尽，无学位。
 
 唯识和俱舍在这一部分的差异最大。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-21.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-21.jpg)
 
 证三果以后继续修，断尽上二界（色界和无色界）的修所断烦恼，共七十二品。
 
@@ -247,7 +248,7 @@ tags:
 
 但这只是声闻乘的极果。按大乘、唯识的标准，还没有到究竟，后面会讲到。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-22.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-22.jpg)
 
 阿罗汉断了什么，对照百法看：
 
@@ -259,7 +260,7 @@ tags:
 
 染污面之外的善心所、别境心所、遍行心所，全部保留下来，并且无漏化。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-23.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-23.jpg)
 
 阿罗汉保留了什么，对照百法看：
 
@@ -274,7 +275,7 @@ tags:
 
 所以从百法看修证，不是「消灭心所」，而是「净化心所」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-24.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-24.jpg)
 
 最后说阿罗汉和佛果的关系。
 
@@ -290,11 +291,11 @@ tags:
 
 这一讲把视角收回到声闻乘：阿罗汉是声闻乘的极果，就讲到这里。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-25.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-25.jpg)
 
 第七部分，从百法看修证全程：心所的三阶段净化，以及二障双断。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-26.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-26.jpg)
 
 心所净化分三个阶段：
 
@@ -306,7 +307,7 @@ tags:
 
 阿罗汉是声闻乘的极果；按大乘观点，佛果才是究竟，这一讲不展开。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-27.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-27.jpg)
 
 全篇回顾，这一讲讲了五点：
 
@@ -324,7 +325,7 @@ tags:
 - 第四讲是「路径」，讲三十七道品怎么修证。
 - 第五讲是「果证」，讲从凡夫到阿罗汉，断了什么、保留了什么。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-28.jpg)
+![《大乘百法明门论》第五讲：与见道、证果成阿罗汉](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-5-path-of-seeing-arhatship-card-28.jpg)
 
 《百法》与见道、证果成阿罗汉就讲到这里，《百法》系列五讲也到此告一段落。
 

@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说
-wechat_link: https://mp.weixin.qq.com/s/dooDeQZzwjTv7Alj38NgWA
+wechat_link: "https://mp.weixin.qq.com/s/dooDeQZzwjTv7Alj38NgWA"
 description: 阿含系列第五期。对照阿含经与《俱舍论》：四谛的次第、苦与集、现观十六心、三转十二行，十二支三际与各支定义，三十七道品实事唯十、配阶位、有漏无漏。
-excerpt:
+image: /images/2026-11-15-agama-vs-kosa-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-1.jpg)
+
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-1.jpg)
 
 这是「佛学图文」第八期，也是阿含系列的最后一期：佛教核心思想在阿含经和《俱舍论》中的对比。
 
@@ -16,7 +17,7 @@ tags:
 
 《俱舍论》是世亲菩萨造、玄奘法师译，三十卷，依说一切有部的《大毘婆沙论》而作。论中常常记下「毘婆沙师说」「传许」「有余师说」，也有论主自己的判断。这一期是俱舍、声闻乘的立场，不涉及唯识。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-2.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-2.jpg)
 
 经和论是什么关系？《俱舍论》自己说过两次。
 
@@ -26,7 +27,7 @@ tags:
 
 这两句话，可以作为这一期的总纲：经是说法，论是定法相。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-3.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-3.jpg)
 
 先看四谛的次第。
 
@@ -36,7 +37,7 @@ tags:
 
 论接着引了《良医经》作证，这部经就是杂阿含第三八九经。对照一下：杂阿含的医王四德是善知病、善知病源、善知病对治、善知治病已当来更不动发；论的引文是「一善知病状、二善知病因、三善知病愈、四善知良药」。论把「病愈」放在「良药」前面，对应灭谛在道谛前面。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-4.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-4.jpg)
 
 再看苦谛和集谛。
 
@@ -50,7 +51,7 @@ tags:
 
 灭谛，阿含经说是爱「无余断，乃至息、没」；《俱舍论》卷一说「择灭谓离系」，卷二十二说「此说灭谛」，把灭谛归入三种无为法之一的择灭。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-5.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-5.jpg)
 
 四谛怎样现观？
 
@@ -62,7 +63,7 @@ tags:
 
 阿含说「渐次」，没有讲忍、智、法智、类智这些名目；十六心的结构，是论展开的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-6.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-6.jpg)
 
 三转十二行。
 
@@ -76,7 +77,7 @@ tags:
 
 论中还记了妙音尊者的比喻：八支圣道像车轮，正见、正思惟、正勤、正念是辐，正语、正业、正命是毂，正定是辋。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-7.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-7.jpg)
 
 十二因缘。
 
@@ -86,7 +87,7 @@ tags:
 
 论又把十二支分成惑、业、事：「从惑生惑业，从业生于事，从事事惑生，有支理唯此。」无明、爱、取是惑；行、有是业；其余七支是事。这个三分，阿含经里没有。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-8.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-8.jpg)
 
 各支的定义，经和论差别更大。
 
@@ -98,7 +99,7 @@ tags:
 
 差别最大的四支是：无明、识、名色、有。以「有」为例，经说是三界的存在，论说是引生来世的业。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-9.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-9.jpg)
 
 三十七道品。
 
@@ -108,7 +109,7 @@ tags:
 
 注意，论把四念住的体归入慧，不归入念。理由是：观身、观受的「循观」，是慧的作用。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-10.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-10.jpg)
 
 七组怎样排进修行次第？
 
@@ -118,7 +119,7 @@ tags:
 
 阿含经里，七组之间的连接是一条条讲的：四念处生起七觉支（第七三三经），安那般那念满足四念处、再满足七觉分（第八一〇经）。煖、顶、忍、世第一法这些阶位名，阿含经里没有。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-11.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-11.jpg)
 
 世间的正见，算不算八正道？这一点，经和论的说法不同。
 
@@ -128,7 +129,7 @@ tags:
 
 根和力的区别也是一样。阿含经里，五根、五力的界定完全相同（第六四六、六七五经），检索不到说明两者差别的经文。论说：「由此五法依下上品分先后故，又依可屈伏不可屈伏故。」下品为根，上品为力；可以被屈伏的叫根，不可被屈伏的叫力。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-12.jpg)
+![阿含经与俱舍论：四圣谛、十二因缘、三十七道品，经怎么说，论怎么说配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-15-agama-vs-kosa-card-12.jpg)
 
 最后，看论的依据。《俱舍论》直接引用的契经，在阿含里都找得到：
 

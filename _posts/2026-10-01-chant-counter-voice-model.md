@@ -1,26 +1,27 @@
 ---
 layout: post
 title: 科技与念诵计数——让手机听我念佛，自动帮我数数
-wechat_link: https://mp.weixin.qq.com/s/iij9aFndSxPGojvkzDkXdQ
+wechat_link: "https://mp.weixin.qq.com/s/iij9aFndSxPGojvkzDkXdQ"
 description: 想再念一百万遍地藏菩萨圣号，开车时却没法一边念一边按计数器。于是用 AI 做了一个网页，让手机听着念诵自动数遍数：先试了现场学习再套模板的办法，漏数一成；又从零训练了一个小模型，念 100 遍数出 100 遍。网页已公开，别人也可以用。
-excerpt:
+image: /images/2026-10-01-chant-counter-voice-model-cover.png
 tags:
  - 修行
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-voice-model-cover.png)
+
+![科技与念诵计数——让手机听我念佛，自动帮我数数封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-voice-model-cover.png)
 
 前几天我写了一篇文章《[地藏法门：第二个百万地藏菩萨圣号](https://yuqianyi.com/second-million-ksitigarbha-recitation/)》，只发在我的网站上，公众号发表没通过审批。文章里面主要说了两件事情：十多年前，我刚学佛的时候，念过地藏菩萨圣号一百万遍；十多年后的今天，我想要再念一次，再念一百万遍。
 
 然后我就开始念了。既然有数量的要求，那么在念诵的时候，自然就需要计数了。而在佛教圈里面，最常见的计数器，就是一个戴在手指上的计数器，大概样子是这样的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-finger-counter.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-finger-counter.jpg)
 
 （图片来源：维基共享资源，作者 Wikiman5676，[CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Digital_tally_counter.jpg)）
 
 碰巧我手头的计数器要么坏了，要么丢了，要么没电池了。这下要计数，该怎么办呢？首先我就想到了找一个手机应用（app），最好是可以在我的苹果手表上用的，这样就方便了。我还真的找到了一个 —— Counter，它不仅在手机上可用，也可以在手表上用。用起来整体感觉还是可以的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-counter-app.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-counter-app.jpg)
 
 但还是有一些场合，它满足不了我。每天开车上下班的时候，其实是非常适合念佛的，尤其是堵车的时候，可以心平气和，减少路怒。但是，一边开车一边念佛，还要一边计数，就太麻烦了，而且也不安全。于是我就想，是否可以打开手机，让它听我念诵，自动帮我计数呢？
 
@@ -36,7 +37,7 @@ AI 先推荐了第一个方式：念诵的时候，先自动学习 20 秒，掌�
 
 误差在 10% 左右，意思是实际上念诵了 100 遍，但是会被计数为 90 遍。下面这张图就是一次测试：我念了 100 遍，它数出来 91 遍。图里每一个绿框是它数到的一遍，中间没有框住的地方，就是漏掉的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-learn-91.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-learn-91.jpg)
 
 如果是我自己写代码，这个结果已经是非常好的了。但是，有 AI 以后，我肯定就不满意了。
 
@@ -48,11 +49,11 @@ AI 先推荐了第一个方式：念诵的时候，先自动学习 20 秒，掌�
 
 准备数据，就是录下我自己的念诵。为了让它见过各种念法，AI 又做了一个录音的网页，网页上一条一条给出任务，我照着念就行：正常速度念 10 遍，快念 20 遍，慢念 5 遍，轻声念 10 遍，念 3 遍之后只念“南无地藏”就停下，不出声 10 秒、只是咳嗽和清嗓子……
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-record-tasks.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-record-tasks.jpg)
 
 标注数据，就是告诉模型每一段录音里念的是什么、念了几遍。照着任务录的那些，任务本身就是标注，不用事后再听着数。另外我还连续念了几段 100 遍的长录音，这种就要靠人来标了：在第一个办法的网页上，它漏掉的地方，我在图上点一下补一遍。下面这张图里，蓝色虚线框就是我手工补上的，一共补了 9 遍，凑满 100 遍。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-manual-marks.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-manual-marks.jpg)
 
 这样前后录了五十多段，加起来大约 11 分钟的声音。训练是在我自己的电脑上跑的，一次半个小时左右。训练出来的模型文件只有 5.4 MB，放在网页里，在手机浏览器上就能运行。
 
@@ -60,7 +61,7 @@ AI 先推荐了第一个方式：念诵的时候，先自动学习 20 秒，掌�
 
 跑了两轮以后，我用正常语速念诵测试，准确率居然达到了 100%：我念诵了 100 遍，它完整地计数了 100 遍。准确程度，惊讶到我了。看起来，这个方案是比较正确的了。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-model-100.jpg)
+![科技与念诵计数——让手机听我念佛，自动帮我数数](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-01-chant-counter-model-100.jpg)
 
 ## 目前的限制
 

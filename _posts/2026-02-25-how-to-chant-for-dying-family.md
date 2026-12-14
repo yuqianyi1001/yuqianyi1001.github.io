@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 自己如何给亲人助念
-wechat_link: https://mp.weixin.qq.com/s/Bujuoqx7H1G1MFKeXzOUmQ
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/Bujuoqx7H1G1MFKeXzOUmQ"
+description: 自己如何给临终亲人助念：承接早立遗嘱话题，说明可操作的助念要点（含视频）。
 tags:
+ - 修行
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

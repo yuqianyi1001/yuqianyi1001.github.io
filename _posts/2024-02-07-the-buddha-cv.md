@@ -1,10 +1,12 @@
 ---
 layout: post
 title: 悉达多太子的履历（悉达多 aka 释迦牟尼）
-wechat_link: https://mp.weixin.qq.com/s/RTYR1B8gD7a04x0c8ocW8g
-description: 
-tags: [教义解析]
+wechat_link: "https://mp.weixin.qq.com/s/RTYR1B8gD7a04x0c8ocW8g"
+description: 用履历表形式整理悉达多太子（释迦牟尼）的生平要点：出生、出家、成道与说法。
+tags:
+ - 教义解析
 ---
+
 
 ## 基本信息
 

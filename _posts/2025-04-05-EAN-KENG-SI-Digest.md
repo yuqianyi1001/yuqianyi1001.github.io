@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 纪念一下：我的文章被新加坡延庆寺的《延庆文坛》收录了
-wechat_link: https://mp.weixin.qq.com/s/BWcEtvom65SVDHpyXQUpAQ
-description: 新加坡延庆寺《延庆文坛》2025年春季刊收录了我的文章：《南传也有菩萨道 |〈南传菩萨道〉阅读笔记 | 南北传菩萨道的简略对比》
-excerpt: 新加坡延庆寺《延庆文坛》2025年春季刊收录了我的文章：《南传也有菩萨道 |〈南传菩萨道〉阅读笔记 | 南北传菩萨道的简略对比》
-tags: [生活随笔]
+wechat_link: "https://mp.weixin.qq.com/s/BWcEtvom65SVDHpyXQUpAQ"
+description: "新加坡延庆寺《延庆文坛》2025年春季刊收录了我的文章：《南传也有菩萨道 |〈南传菩萨道〉阅读笔记 | 南北传菩萨道的简略对比》"
+excerpt: "新加坡延庆寺《延庆文坛》2025年春季刊收录了我的文章：《南传也有菩萨道 |〈南传菩萨道〉阅读笔记 | 南北传菩萨道的简略对比》"
+image: /images/eks-report.jpeg
+tags:
+ - 生活随笔
 ---
+
 
 #  新加坡延庆寺
 
@@ -17,13 +20,13 @@ tags: [生活随笔]
 
 下图是联合早报对新加坡延庆寺的完整报道。（字迹略小，请放大阅读。）
 
-![](../images/eks-report.jpeg)
+![纪念一下：我的文章被新加坡延庆寺的《延庆文坛》收录了](../images/eks-report.jpeg)
 
 # 《延庆文坛》
 
 《延庆文坛》是延庆寺主编的一本佛教刊物。根据我在寺院官网上看到的记录来看，一年出四期，正好对应四季。正是这本2025年春季刊（编号2025-01）收录了我的文章  —— [《南传也有菩萨道 \|〈南传菩萨道〉阅读笔记 \| 南北传菩萨道的简略对比》](https://mp.weixin.qq.com/s/fwgHuMw9PTOZsy7OEDzDyA) 收录在乙巳年春季刊 SPRING EDITION 2025-01。[电子版链接。](https://www.yanqing.net/_files/ugd/67a7ab_0b7e404b9c824b1f8519167e69361912.pdf)
 
-![](../images/esk-my-post.jpg)
+![纪念一下：我的文章被新加坡延庆寺的《延庆文坛》收录了](../images/esk-my-post.jpg)
 
 # 后记
 

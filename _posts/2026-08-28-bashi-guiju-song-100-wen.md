@@ -1,12 +1,12 @@
 ---
 layout: post
-title: 《八识规矩颂》100 问
-wechat_link: https://mp.weixin.qq.com/s/w9l2j0GlfwHsWhBRVR-8wg
-description: 
-excerpt: 
+title: 《八识规矩颂》100 问（仅题目）
+wechat_link: "https://mp.weixin.qq.com/s/w9l2j0GlfwHsWhBRVR-8wg"
+description: 《八识规矩颂》100 个「为什么」题目（仅问题）：供自测与讨论，答案见配套问答篇。
 tags:
  - 唯识
 ---
+
 
 # 《八识规矩颂》100 问
 

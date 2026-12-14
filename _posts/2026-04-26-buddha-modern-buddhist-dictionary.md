@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 佛 - 现代佛学词典
-wechat_link: https://mp.weixin.qq.com/s/74i_vZulxoP9OBce50vjlw
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/74i_vZulxoP9OBce50vjlw"
+description: 现代佛学词典词条「佛」：梵巴语源、音译与佛陀一词在教理中的基本含义。
 tags:
+ - 教义解析
+ - 学习方法
 ---
+
 
 # 佛
 

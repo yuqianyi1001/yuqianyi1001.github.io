@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 《八识规矩颂》第三讲：第七末那识颂
-wechat_link: https://mp.weixin.qq.com/s/Vh-YT3bPaxSAPhn9YIIwdg
-date: 2026-09-27 10:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/Vh-YT3bPaxSAPhn9YIIwdg"
 description: 讲《八识规矩颂》第七识颂三颂十二句：末那识为什么只缘带质境、只是非量、只是有覆无记，为什么和十八个心所相应、我痴我见我慢我爱四烦恼常在，为什么是前六识的染净依；到了圣者位，它怎样在初地起平等性智、八地以上我执不再现起，到佛果现他受用身。
-excerpt:
+image: /images/2026-09-27-bashi-guiju-song-seventh-consciousness-cover.png
 tags:
  - 唯识
+date: 2026-09-27 10:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-seventh-consciousness-cover.png)
+
+![《八识规矩颂》第三讲：第七末那识颂封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-seventh-consciousness-cover.png)
 
 这是《八识规矩颂》四讲视频改写成的文章，今天是第三讲：第七末那识颂。
 

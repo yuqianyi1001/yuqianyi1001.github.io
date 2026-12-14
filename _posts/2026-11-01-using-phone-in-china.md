@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 从美国回国，手机怎么用？我折腾过的几种方案
-wechat_link: https://mp.weixin.qq.com/s/LxHaGfg-UhkOtlA2wV5ZPg
+wechat_link: "https://mp.weixin.qq.com/s/LxHaGfg-UhkOtlA2wV5ZPg"
 description: 美国版 iPhone 14 起取消实体 SIM 卡槽。记录我尝试 T-Mobile 国际漫游、无忧行、Pixel、备用 iPhone 和虚拟电话的实际体验，以及各自的麻烦。
-excerpt:
+image: /images/phone_china_cover_iphone14.png
 tags:
  - 生活随笔
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_cover_iphone14.png)
+
+![从美国回国，手机怎么用？我折腾过的几种方案封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_cover_iphone14.png)
 
 每次从美国回国，手机都是一个让人头疼的问题。
 
@@ -64,7 +65,7 @@ tags:
 
 如果只是偶尔接一下国内电话、收收短信，平时主要依赖微信和其他 App，它还是有一定实用价值的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_roaming_wuyouxing.png)
+![从美国回国，手机怎么用？我折腾过的几种方案](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_roaming_wuyouxing.png)
 
 ## 方案三：把国内 SIM 卡留在家里，远程转发
 
@@ -108,7 +109,7 @@ tags:
 
 但从我自己的使用经历来说，这个方案实在有点折腾。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_pixel_comparison.png)
+![从美国回国，手机怎么用？我折腾过的几种方案](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/phone_china_pixel_comparison.png)
 
 ## 方案五：再准备一部 iPhone
 

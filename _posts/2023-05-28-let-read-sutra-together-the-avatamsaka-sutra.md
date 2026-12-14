@@ -1,10 +1,13 @@
 ---
 layout: post
 title: 欢迎一起来读《华严经》—— 深入经藏，智慧如海
-wechat_link: https://mp.weixin.qq.com/s/exPab92Lk-YvBw9lcWdyiA
+wechat_link: "https://mp.weixin.qq.com/s/exPab92Lk-YvBw9lcWdyiA"
 description: 你有过想读一本佛经，但读不下去的情况吗？或怕自己读不懂？或怕术语太多？或无人鼓励和监督？如果你有过以上的情况，但又想要读经，那么这个活动可能就很适合你了。
-tags: [社群公告]
+image: /images/2023-05-29-18-49-24.png
+tags:
+ - 社群公告
 ---
+
 
 你有过想读一本佛经，但自己读不下去的情况吗？
 
@@ -22,7 +25,7 @@ tags: [社群公告]
 
 **为何选择《华严经》？**
 
-![](../images/2023-05-29-18-49-24.png)
+![欢迎一起来读《华严经》—— 深入经藏，智慧如海](../images/2023-05-29-18-49-24.png)
 
 图片来源：Avatamsaka Sutra Frontispiece (Illustration) - World History Encyclopedia
 
@@ -40,7 +43,7 @@ tags: [社群公告]
 
 **《华严经》版本的选择**
 
-![](../images/2023-05-29-18-50-28.png)
+![欢迎一起来读《华严经》—— 深入经藏，智慧如海](../images/2023-05-29-18-50-28.png)
 
 华严经一共有3个版本，按照翻译顺序来说，最早的是东晋的《六十华严》，其次是唐朝的《八十华严》，再来是《四十华严》。很多大德推荐的阅读顺序有两种：
 

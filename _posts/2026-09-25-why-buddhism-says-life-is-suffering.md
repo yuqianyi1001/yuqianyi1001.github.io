@@ -1,16 +1,17 @@
 ---
 layout: post
 title: 为什么佛教说人生是苦？
-wechat_link: https://mp.weixin.qq.com/s/xOne1U2RKDcv3FJOTRLwlw
+wechat_link: "https://mp.weixin.qq.com/s/xOne1U2RKDcv3FJOTRLwlw"
 description: 用阿含经原文讲佛教说的苦：《分别圣谛经》的八苦，《众集经》的三苦，快乐为什么也算苦，《杂阿含经》的两支毒箭，最后是佛陀以良医自比，说苦是诊断，后面还有治法。
-excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7Lojh8v8KmF0KWOoRzbnVjS6RhkJwBpBVQ29Dkjifg7I
+image: /images/2026-09-25-why-buddhism-says-life-is-suffering-card-1.jpg
 tags:
  - 教义解析
  - 经典导读
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-1.jpg)
+
+![为什么佛教说人生是苦？配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-1.jpg)
 
 这是「佛学图文」系列，今天讲一个常被误会的说法：人生是苦。
 
@@ -18,7 +19,7 @@ tags:
 
 先看这个“苦”字。巴利语原词是 dukkha，意思不只是疼、难受，还包括不圆满、靠不住。今天我不讲别的，只看几部阿含经的原文，一条一条看佛陀和弟子们是怎么说的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-2.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-2.jpg)
 
 先看苦有哪些。《中阿含经》卷七的《分别圣谛经》里，舍梨子（也就是舍利弗）给比丘们解说苦圣谛，原文是：
 
@@ -32,7 +33,7 @@ tags:
 
 最后一种叫五盛阴苦。经文前面加了一个“略”字，就是总括起来说。色、受、想、行、识这五阴，被当成“我”抓住不放，前面七种苦，都落在这五阴上。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-3.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-3.jpg)
 
 那快乐呢？快乐总不是苦吧？
 
@@ -48,7 +49,7 @@ tags:
 
 第三，行苦。一切因缘造作的东西，都在迁流不停。连不苦不乐的平常日子，也停不住。《众集经》只列了三苦的名目，这里对行苦的解释，是通行的讲法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-4.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-4.jpg)
 
 为什么快乐也算苦？看两部经。
 
@@ -66,7 +67,7 @@ tags:
 
 所以这个苦，不是说每一刻都在疼，是说没有一样东西抓得住、靠得住。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-5.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-5.jpg)
 
 知道了苦，是不是只能认命？
 
@@ -82,7 +83,7 @@ tags:
 
 他只中一支箭，只有身受，不生心受。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-6.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-6.jpg)
 
 所以佛陀讲苦，是在看病。
 
@@ -98,7 +99,7 @@ tags:
 
 说苦是诊断，后面还有治法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-7.jpg)
+![为什么佛教说人生是苦？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-why-buddhism-says-life-is-suffering-card-7.jpg)
 
 所以，“人生是苦”不是叫人悲观，是叫人看清三件事：快乐会变，身体会老，抓不住的东西，就别死死抓着。看清了病，才找得到治的路。
 

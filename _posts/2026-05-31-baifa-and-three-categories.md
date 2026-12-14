@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 《大乘百法》与三科｜五蕴、十二处、十八界（含俱舍 75 法对照）
-wechat_link: https://mp.weixin.qq.com/s/5lZ9GhARiy0kmzjHHFv-zA
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/5lZ9GhARiy0kmzjHHFv-zA"
+description: 《百法》对照三科：五蕴、十二处、十八界，并与俱舍七十五法并看（含视频）。
+tags:
+ - 论典笔记
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 视频：《八识规矩颂》第二讲 · 第六识颂｜意识：三业造业主、初地就转依的「全能识」
-wechat_link: https://mp.weixin.qq.com/s/p1US_rCXmkaa56283bgKeQ
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/p1US_rCXmkaa56283bgKeQ"
+description: 《八识规矩颂》第二讲文稿：第六识的性量境、心所、造业与转依进度。
+tags:
+ - 论典笔记
 ---
+
 
 本讲要回答 6 个问题：
 

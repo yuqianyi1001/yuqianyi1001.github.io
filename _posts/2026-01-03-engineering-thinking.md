@@ -1,11 +1,13 @@
 ---
 layout: post
-title: “烦恼即菩提”背后应有的佛学工程思维 | 从“口号”到“落地”
-wechat_link: https://mp.weixin.qq.com/s/kzgmVdc4tiO6AGptZO9uRg
-description: 
-excerpt: 
-tags: [修行, 学习方法]
+title: "“烦恼即菩提”背后应有的佛学工程思维 | 从“口号”到“落地”"
+wechat_link: "https://mp.weixin.qq.com/s/kzgmVdc4tiO6AGptZO9uRg"
+description: 谈“烦恼即菩提”背后应有的佛学工程思维：从口号落到可操作的观察与对治。
+tags:
+ - 修行
+ - 学习方法
 ---
+
 
 # “烦恼即菩提”背后应有的佛学工程思维 | 从“口号”到“落地”
 

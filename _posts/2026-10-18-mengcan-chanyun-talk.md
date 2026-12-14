@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 坐地参方：忏公上人与梦参长老座谈（逐字稿）
-wechat_link: https://mp.weixin.qq.com/s/0RmAhw4volgGBmhtouaxxg
+wechat_link: "https://mp.weixin.qq.com/s/0RmAhw4volgGBmhtouaxxg"
 description: 1992 年寒假，台中莲因寺，忏公上人请梦参长老讲亲近虚云老和尚、弘一大师、慈舟老法师、倓虚老法师、能海上师的经过。按视频字幕整理成逐字稿，标出两位的问答。
-excerpt:
+image: /images/2026-10-18-mengcan-chanyun-talk-cover.png
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-cover.png)
+
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-cover.png)
 
 这是一段座谈录像：1992 年寒假，台中莲因寺男众斋，忏公上人（忏云老法师）请梦参长老讲他亲近几位大德的经过。片尾题字是「坐地参方 2」，是这个系列的第二集。
 
@@ -24,7 +25,7 @@ tags:
 
 [02:00] 忏公上人：南无本师释迦牟尼佛。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-1.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-1.jpg)
 
 [02:24] 忏公上人：我先问老法师，再答。我想关于虚云老和尚的一切一切，或者是弘一大师、倓虚大师、慈舟大师，还有能海大师，是不是对？能海大师，能海大师传最近还有印嘛。虚云老和尚的年谱、法汇，那都可以说是三十多年前，将近四十年前，我们台湾就有。大体关于这些老人家也有著作嘛，我们或者有看过的。
 
@@ -32,7 +33,7 @@ tags:
 
 [03:41] 忏公上人：还有在亲近这些老人家的时期，感觉有什么事情特别感动我们，我们感觉着得利益的，他老人家得利益的，请您老人家慈悲，讲一讲给我们听。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-2.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-2.jpg)
 
 [04:03] 梦参老和尚：这五十多年前的事了。我仅就我个人在福建鼓山涌泉寺那一段时间，中间只有从三一到三五年吧，三四年老和尚就离开了。我在那住了五年，但是老和尚离开了是三十三年底，民国二十二年，他就到广东南华寺去了。
 
@@ -50,7 +51,7 @@ tags:
 
 [09:02] 梦参老和尚：他来了之后，以前没有学堂，他又建了一个学堂，要学教。这个大家想像当中，可能是禅宗的大德了，没有教下，但是鼓山是有特别不同。金山、高旻没有这个规矩，也没有念佛堂，参禅就是参禅。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-3.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-3.jpg)
 
 [09:29] 梦参老和尚：我就介绍虚云老和尚他的心地，就不像一般的禅宗的大德，说是我们就是唯之参禅而已。而且他的开示，他要我们从浅近的入手。他说现在参禅哪，恐怕入了很不容易，念念佛也好了，乃至学学教义，懂得懂得你怎么样走，怎么样修行。他又请慈舟老法师到那办学，学堂。因为在鼓山过去的历史，只有禅堂，以后为了接机的关系了，有念佛堂，也有学堂，有这些才开始。他还设一个如意寮，专门医病的，请两个中医师，专门给出家人看病。这我到那儿去了，都是新设的。
 
@@ -168,7 +169,7 @@ tags:
 
 [34:33] 梦参老和尚：而且他的父亲生他的时候，他身体不好，先天不足。他那父亲也六十八岁了，他的母亲才十八岁，生了弘一大师。他大哥后来不承认他妈妈，承认他，他是弟弟。他对这个事心里很痛苦，这都是他出家的一个原因。他就跟他妈妈，把他妈妈接到上海住。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-4.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-4.jpg)
 
 [35:07] 梦参老和尚：那时候他在天津市，李家是盐商八大家之一了，财富很大的。他那时候在日本留学去了，一年花用过三十个白洋，三十万。干什么呢？要票戏，知道票戏吧？中国的话剧是从弘一法师发起的。在日本演茶花女，大家知道，这个法国大仲马作的那个，那在日本轰动一时啊。他乃至买行头了，请帮助他演戏这些个，都得给人钱啊。
 
@@ -250,7 +251,7 @@ tags:
 
 [51:25] 忏公上人：能海大师我们没亲近过。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-5.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-5.jpg)
 
 [51:27] 梦参老和尚：能海大师，他是个军人出家的。前半节不讲了，我就讲他到西藏去学法的一二十年。他到西藏学法，学了很久。是民国初年他就到西藏去。他先跟康萨仁波切，还有一个多摩格西，他也跟多摩格西也学过，跟康萨仁波切学过，还跟颇邦喀仁波切也学过。不过他的依止上师是康萨仁波切。
 
@@ -526,7 +527,7 @@ tags:
 
 [1:31:54] 忏公上人：这老和尚什么样子？认不认识？作梦啊，不是虚云老和尚？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-6.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-6.jpg)
 
 [1:32:00] 梦参老和尚：完了之后就醒了，一升上坐就醒了。第二天一想，嗯，还不能走啦，将来还有讲经的希望、弘法的因缘，弘法赎罪吧。这样一等，又等了十多年。
 
@@ -586,4 +587,4 @@ tags:
 
 [1:42:35] 忏公上人：我听说老法师说，有一天老和尚在鼓山跑香的时候，跑离地了。跑离开地啦。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-7.jpg)
+![坐地参方：忏公上人与梦参长老座谈（逐字稿）](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-18-mengcan-chanyun-talk-7.jpg)
