@@ -1,10 +1,12 @@
 ---
 layout: post
 title: 【视频笔记】莲花生大师确有其人吗？
-wechat_link: 
-description: 
-tags: [经典导读]
+description: 视频笔记：莲花生大师是否确有其人，依古代文献讨论历史层面，不采信神话情节。
+image: /images/image-debate.png
+tags:
+ - 经典导读
 ---
+
 
 备注：
 1. 本笔记记录视频里面的主要观点。其视频参考了古代文献，如《巴协》，但不采信神话描述。根据现实生活，推测历史“原貌”。

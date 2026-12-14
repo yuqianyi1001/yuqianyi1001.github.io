@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 如何和亲人告别——“四道”的发言模板
-wechat_link: https://mp.weixin.qq.com/s/LVl4a8wxn38KfUqrPUZx1w
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/LVl4a8wxn38KfUqrPUZx1w"
+description: 用“四道”和亲人告别：道谢、道爱、道歉、道别，可作临终陪伴或告别发言结构。
 tags:
+ - 修行
+ - 生活随笔
 ---
+
 
 ## 如何和亲人告别——“四道”的发言模板
 

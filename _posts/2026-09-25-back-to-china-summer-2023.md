@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 2023年暑假 回国感受
-wechat_link: https://mp.weixin.qq.com/s/BEqG6Cd4n6fkUthhQhb6RA
+wechat_link: "https://mp.weixin.qq.com/s/BEqG6Cd4n6fkUthhQhb6RA"
 description: 时隔四年多，2023年暑假再次回国：戴口罩的人不多了，回程在香港第一次确定“阳了”；小程序替代了切换国家下载的 app，身份证和刷脸让出行、支付更方便；杭州的网约车干净，北京的烟味重；中国、日本、美国三地安检的松紧对比。
-excerpt:
+image: /images/2026-09-25-back-to-china-summer-2023-cover.jpg
 tags:
  - 生活随笔
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-back-to-china-summer-2023-cover.jpg)
+
+![2023年暑假 回国感受封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-25-back-to-china-summer-2023-cover.jpg)
 
 ## “疫情”消失了？！
 

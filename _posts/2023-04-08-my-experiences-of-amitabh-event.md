@@ -1,12 +1,15 @@
 ---
 layout: post
-title: 念佛法会参加心得 | 一场两小时的禅修考试 | 念佛与禅修 —— 念佛禅
-wechat_link: https://mp.weixin.qq.com/s/EzFWXatoveCmWabrHtrYTg
+title: "念佛法会参加心得 | 一场两小时的禅修考试 | 念佛与禅修 —— 念佛禅"
+wechat_link: "https://mp.weixin.qq.com/s/EzFWXatoveCmWabrHtrYTg"
 description: 从认为法会只是形式主义，规矩有多，不明就里，到参加法会，甚至深度参与法会，这中间的转变有何心得和体会？
-tags: [修行]
+image: /images/2023-04-09-10-59-41.png
+tags:
+ - 修行
 ---
 
-![](../images/2023-04-09-10-59-41.png)
+
+![念佛法会参加心得 | 一场两小时的禅修考试 | 念佛与禅修 —— 念佛禅](../images/2023-04-09-10-59-41.png)
 （图片来源：志莲净苑 http://cn.chilin.org/）
 
 我虽然学佛有些年头，但是参加过的法会却屈指可数，最主要的原因莫过于认为法会太形式化，规矩有多，再加上不明就里，所以一直对法会都没什么兴趣。偶尔看到法会里面的一些仪式和手印，也只是以好奇心看个热闹而已。

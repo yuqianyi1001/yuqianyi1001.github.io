@@ -1,12 +1,15 @@
 ---
 layout: post
 title: 浅说我、我执和无我
-wechat_link: https://mp.weixin.qq.com/s/YrW-mo1gcQi_PRCEu3kb6g
+wechat_link: "https://mp.weixin.qq.com/s/YrW-mo1gcQi_PRCEu3kb6g"
 description: 什么是我？什么是我执？又怎样达成无我？—— 本文提供了一个思路，供仁者参考。
-tags: [教义解析]
+image: /images/2022-11-06-19-14-22.png
+tags:
+ - 教义解析
 ---
 
-![](../images/2022-11-06-19-14-22.png)
+
+![浅说我、我执和无我](../images/2022-11-06-19-14-22.png)
 （图片来源：继程法师 chernart.com）
 
 ## 重要的哲学课题 —— 什么是我？
@@ -102,4 +105,4 @@ tags: [教义解析]
 谢谢阅读。<br>
 愚夫合十。
 
-![](../images/signature.png)
+![浅说我、我执和无我](../images/signature.png)

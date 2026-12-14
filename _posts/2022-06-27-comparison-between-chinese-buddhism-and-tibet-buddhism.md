@@ -1,9 +1,12 @@
 ---
 layout: post
 title: 略比较汉传佛教与藏传佛教
-tags: [宗派比较]
-wechat_link: https://mp.weixin.qq.com/s/pgwZNAklE7ZZuD-lFGjTYA
+wechat_link: "https://mp.weixin.qq.com/s/pgwZNAklE7ZZuD-lFGjTYA"
+description: 在南传与北传对照之后，再比较汉传与藏传：教理、修法与制度上的异同，供参考。
+tags:
+ - 宗派比较
 ---
+
 
 ## 缘起
 

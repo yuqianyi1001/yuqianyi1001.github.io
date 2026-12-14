@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 从未有过任何一行，像佛教这样，如此轻视自己的专业知识
-wechat_link: https://mp.weixin.qq.com/s/CzMJEyCRY5GZW8DOtGKWfA
-description: 
-excerpt: 
-tags: [学习方法, 社会观察]
+wechat_link: "https://mp.weixin.qq.com/s/CzMJEyCRY5GZW8DOtGKWfA"
+description: 批评学佛圈轻视专业知识的风气：若医学不能只靠感觉，佛学也不能只靠口号。
+tags:
+ - 学习方法
+ - 社会观察
 ---
+
 
 # 从未有过任何一行，像佛教这样，如此轻视自己的专业知识
 

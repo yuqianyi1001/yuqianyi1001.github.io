@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 什么样的坏习惯，连阿罗汉都一时改不过来？
-wechat_link: https://mp.weixin.qq.com/s/1k8w_gujmz0rFRrJngd_gg
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/1k8w_gujmz0rFRrJngd_gg"
+description: 《大智度论》故事：毕陵伽婆蹉等阿罗汉仍一时改不掉的习气，说明习气与见惑不同。
 tags:
+ - 经典导读
+ - 教义解析
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

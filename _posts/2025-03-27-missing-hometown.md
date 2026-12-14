@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 忆家（江西老家）
-wechat_link: https://mp.weixin.qq.com/s/H3RYKt5Vbk7BbbIWT1A9BA
-description: 
-excerpt: 
-tags: [生活随笔]
+wechat_link: "https://mp.weixin.qq.com/s/H3RYKt5Vbk7BbbIWT1A9BA"
+description: 2020 年端午所作打油诗《忆家》，写江西老家与离乡成家后的惦念。
+tags:
+ - 生活随笔
 ---
+
 
 我的老家是江西，这是一篇2020年端午写的打油诗。补记在这里吧。
 

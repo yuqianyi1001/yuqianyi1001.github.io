@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 阿含经中的十二因缘：此有故彼有，此起故彼起
-wechat_link: https://mp.weixin.qq.com/s/8nC4iJjY_mtToB406Fw77A
+wechat_link: "https://mp.weixin.qq.com/s/8nC4iJjY_mtToB406Fw77A"
 description: 阿含系列第二期。依四部阿含原文，看缘起的法说与义说、十二支逐支定义、各部支数、法住法界、三芦喻、佛陀成道观缘起，以及缘起是离开两边的中道。
-excerpt:
+image: /images/2026-10-27-agama-twelve-links-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-1.jpg)
+
+![阿含经中的十二因缘：此有故彼有，此起故彼起配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-1.jpg)
 
 这是「佛学图文」第五期，也是阿含系列的第二期：阿含经中的十二因缘。
 
@@ -16,7 +17,7 @@ tags:
 
 和上一期一样，这一期只看四部阿含的原文，杂阿含优先，不引论典。论家把十二支分配到过去、现在、未来三世的讲法，放到第五期和《俱舍论》对比时再讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-2.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-2.jpg)
 
 先看数字。
 
@@ -28,7 +29,7 @@ tags:
 
 各部的支数也不一样：杂阿含第二九八经、长阿含《大缘方便经》、增一阿含放牛品第五经，都是十二支；中阿含《大因经》只有九支。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-3.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-3.jpg)
 
 《杂阿含经》卷十二第二九八经，佛说缘起有两种讲法：法说和义说。
 
@@ -38,7 +39,7 @@ tags:
 
 增法是流转：无明缘行，行缘识，一支接一支，到老死，纯大苦聚集。减法是还灭：无明灭则行灭，行灭则识灭，一支一支灭下去，到老死灭，纯大苦聚灭。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-4.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-4.jpg)
 
 义说，是一支一支解释。还是第二九八经：
 
@@ -54,7 +55,7 @@ tags:
 
 爱，增一阿含是「欲爱、有爱、无有爱」，杂阿含是欲爱、色爱、无色爱。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-5.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-5.jpg)
 
 长阿含和中阿含，各有一部专讲缘起的大经，两部经的开头一样：阿难觉得缘起不难懂，佛说：缘起甚深。
 
@@ -64,7 +65,7 @@ tags:
 
 两部经的问答，都落在识和名色上。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-6.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-6.jpg)
 
 缘起是谁造的？
 
@@ -76,7 +77,7 @@ tags:
 
 同一经接着说，多闻圣弟子如实知道了因缘法、缘生法，就不再追问「我过去世若有、若无」，也不追问「我于当来世为有、为无」，种种我见都断了，「如截多罗树头」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-7.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-7.jpg)
 
 识和名色的关系，杂阿含有一个比喻。
 
@@ -86,7 +87,7 @@ tags:
 
 三根芦苇靠在一起，才立得住；抽掉一根，另外两根也倒。识和名色，也是互相依靠着生长的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-8.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-8.jpg)
 
 佛成道之前，是怎样观缘起的？
 
@@ -100,7 +101,7 @@ tags:
 
 第三六九经还说，过去的毗婆尸佛，在菩提树下，也是「于十二缘起逆顺观察」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-9.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-9.jpg)
 
 杂阿含讲缘起，常常和「中道」连在一起说。
 
@@ -112,7 +113,7 @@ tags:
 
 三部经说的中道，内容都是缘起：此有故彼有，此起故彼起；无明灭则行灭，乃至纯大苦聚灭。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-10.jpg)
+![阿含经中的十二因缘：此有故彼有，此起故彼起配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-27-agama-twelve-links-card-10.jpg)
 
 最后看两部经。
 

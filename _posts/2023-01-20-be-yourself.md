@@ -1,12 +1,15 @@
 ---
 layout: post
-title: 佛教之人生观 | 找回真正的自己 | 《找回自己》读书笔记
-wechat_link: https://mp.weixin.qq.com/s/jt0lwLUXWeno5P-T8Rb06w
+title: "佛教之人生观 | 找回真正的自己 | 《找回自己》读书笔记"
+wechat_link: "https://mp.weixin.qq.com/s/jt0lwLUXWeno5P-T8Rb06w"
 description: 圣严法师的《找回自己》是一本揭示佛教之“人生观”的生活佛法类书籍，圣严法师从常见的空虚和迷茫切入，提出人生应该要有方向感，并建立了认识自我，肯定自我，提升自我和消融自我的四个步骤，最终希望以此都能找回真正的自己。
-tags: [经典导读]
+image: /images/2023-01-20-11-01-39.png
+tags:
+ - 经典导读
 ---
 
-![](../images/2023-01-20-11-01-39.png)
+
+![佛教之人生观 | 找回真正的自己 | 《找回自己》读书笔记](../images/2023-01-20-11-01-39.png)
 
 * 书名：《找回自己》
 * 作者：圣严法师
@@ -109,4 +112,4 @@ tags: [经典导读]
 
 愚夫合十。
 
-![](../images/signature.png)
+![佛教之人生观 | 找回真正的自己 | 《找回自己》读书笔记](../images/signature.png)

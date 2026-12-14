@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 佛经故事：杀了 999 个人，还有救吗？
-wechat_link: https://mp.weixin.qq.com/s/zMPlTIEWizCKrPAqySMMIA
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/zMPlTIEWizCKrPAqySMMIA"
+description: 佛经故事：鸯掘摩罗杀九百九十九人后遇见佛陀——恶人是否还有救（含视频）。
 tags:
+ - 经典导读
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

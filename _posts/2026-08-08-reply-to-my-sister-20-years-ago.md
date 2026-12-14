@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 20年前给我姐姐的回信 —— 是否考研？
-wechat_link: https://mp.weixin.qq.com/s/N5F4VVMz4M5F-37XOQqoDA
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/N5F4VVMz4M5F-37XOQqoDA"
+description: 整理二十年前给姐姐是否考研的回信：双语原文刊出，除化名外保留当时文字。
 tags:
+ - 生活随笔
 ---
+
 
 近期整理邮箱，看到一些 20 年前，我答复我姐姐是否考研的书信。而且特别应要，用双语回应。因此，原文刊出，除了替代名字外，保留100%的原文，包括错别字，英文错误语法。20 年过去了，时代背景发生了巨大的变化，但，有些观点却是依旧适用的。
 

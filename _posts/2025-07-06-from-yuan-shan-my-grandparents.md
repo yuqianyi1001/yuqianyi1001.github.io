@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 圆善师兄：我的外公外婆
-wechat_link: https://mp.weixin.qq.com/s/luXn8_gG1b4G5KJhlm2OXw
-description: 
-excerpt: 
-tags: [生活随笔]
+wechat_link: "https://mp.weixin.qq.com/s/luXn8_gG1b4G5KJhlm2OXw"
+description: 圆善师兄来稿：写外公外婆的故事；欢迎按征稿说明投递原创文章。
+tags:
+ - 生活随笔
 ---
+
 
 欢迎朋友们投稿，请参考：征集原创文章 https://mp.weixin.qq.com/s/spSRNf_0_Jw61z3Bo-fAlQ
 

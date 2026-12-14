@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 阿含经中的四圣谛：四部阿含怎样定义苦集灭道
-wechat_link: https://mp.weixin.qq.com/s/kgONxiHueu13mhdi3risSA
+wechat_link: "https://mp.weixin.qq.com/s/kgONxiHueu13mhdi3risSA"
 description: 阿含系列第一期。依杂阿含、中阿含、长阿含、增一阿含原文，看四圣谛的名目、三转十二行、苦集灭道的定义、为什么叫谛、良医喻和次第现观。
-excerpt:
+image: /images/2026-10-24-agama-four-noble-truths-card-1.jpg
 tags:
  - 佛教
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-1.jpg)
+
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-1.jpg)
 
 这是「佛学图文」第四期，也是阿含系列的第一期。
 
@@ -16,7 +17,7 @@ tags:
 
 上一期（第三期）讲的是四圣谛在整个佛教里的位置，以及它和十二因缘、八正道的关系。这一期换一个角度：四部阿含自己是怎样定义、怎样说明四圣谛的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-2.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-2.jpg)
 
 先看数字。
 
@@ -26,7 +27,7 @@ tags:
 
 四部阿含的译名也不完全一样。第二谛，杂阿含、长阿含叫「苦集」，中阿含、增一阿含叫「苦习」；第三谛，增一阿含叫「苦尽」；第四谛，杂阿含叫「苦灭道迹」，中阿含叫「苦灭道」，长阿含、增一阿含叫「苦出要」。「道迹」是走向苦灭的路，「出要」是从苦中出离的要道，说的是同一件事。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-3.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-3.jpg)
 
 四圣谛是佛初转法轮时讲的。
 
@@ -42,7 +43,7 @@ tags:
 
 增一阿含也记了初转法轮，在卷十四高幢品第二十四第五经。那里说：「苦谛者眼生、智生、明生、觉生、光生、慧生，本未闻法。」在眼、智、明、觉之外，多了光和慧。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-4.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-4.jpg)
 
 下面一谛一谛看定义。先看苦谛。
 
@@ -56,7 +57,7 @@ tags:
 
 三部阿含列的苦，数目稍有出入，最后都归到「五受阴苦」或「五盛阴苦」上。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-5.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-5.jpg)
 
 再看集谛，苦是从哪里来的。三部阿含都说是爱。
 
@@ -66,7 +67,7 @@ tags:
 
 增一阿含第二十五品第一经：「所谓习谛者，爱与欲相应，心恒染著，是谓名为苦习谛。」
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-6.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-6.jpg)
 
 集是爱的集起，灭就是爱的断尽。
 
@@ -76,7 +77,7 @@ tags:
 
 中阿含第三十一经讲八支，有一个特点：每一支，都是在「念苦是苦时，习是习、灭是灭，念道是道时」来说的。比如正见：「于中择、遍择、次择，择法、视、遍视，观察明达，是名正见。」也就是说，这里的八支，是在观察四谛的时候修的八支。八正道的细节，留到第三期专门讲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-7.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-7.jpg)
 
 为什么叫「谛」？
 
@@ -88,7 +89,7 @@ tags:
 
 三部阿含合起来看：谛，是真实、不虚、不颠倒；圣谛，是圣者所知、所见、所证的真实；中阿含还说，过去、未来、现在都是如此。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-8.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-8.jpg)
 
 《杂阿含经》卷十五第三八九经，用良医来比喻。
 
@@ -98,7 +99,7 @@ tags:
 
 差别在哪里？经里说：「彼世间良医于生根本对治不如实知……如来、应、等正觉为大医王，于生根本对治如实知，于老、病、死、忧、悲、恼、苦根本对治如实知，是故如来、应、等正觉名大医王。」世间医生治得了身上的病，治不了生老病死；如来如实知苦集灭道，能从根本上对治生老病死。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-9.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-9.jpg)
 
 四圣谛怎样现观？是一下子四谛全见，还是一谛一谛地见？
 
@@ -112,7 +113,7 @@ tags:
 
 所以，四圣谛的现观是有次第的：先苦，再集，再灭，再道。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-10.jpg)
+![阿含经中的四圣谛：四部阿含怎样定义苦集灭道配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-24-agama-four-noble-truths-card-10.jpg)
 
 最后看两部经。
 

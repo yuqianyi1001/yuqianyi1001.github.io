@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 禅宗故事：一切皆空
-wechat_link: https://mp.weixin.qq.com/s/E4Qbq_EG0-k8HjrK-N9Nww
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/E4Qbq_EG0-k8HjrK-N9Nww"
+description: 禅宗故事：禅师夜遇小偷，以“一切皆空”相应——空不是口号，而是当下应对（含视频）。
 tags:
+ - 经典导读
+ - 修行
 ---
+
 
 **一切皆空**
 

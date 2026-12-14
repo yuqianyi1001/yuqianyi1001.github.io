@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 优胜美地自驾游：有惊无险，不要绝对相信Google Maps导航（附经验教训）
-wechat_link: https://mp.weixin.qq.com/s/orKvCoD6caVtXFEQv8qFtQ
+wechat_link: "https://mp.weixin.qq.com/s/orKvCoD6caVtXFEQv8qFtQ"
 description: 优胜美地自驾游途中因Google Maps导航走错小路的真实经历与教训，附详细图片和实用建议，帮助自驾游客避免类似风险。
 excerpt: 优胜美地自驾游途中因Google Maps导航走错小路的真实经历与教训，附详细图片和实用建议，帮助自驾游客避免类似风险。
-tags: [生活随笔]
+tags:
+ - 生活随笔
 ---
+
 
 # 优胜美地自驾游：有惊无险，不要绝对相信Google Maps导航（附经验教训）
 
@@ -80,9 +82,9 @@ tags: [生活随笔]
 
 2025-8-8提交给Google Maps反馈，2025-9-16收到邮件说我的“修改”被接受了。我都不记得我的修改是什么了，也看不到？！
 
-![](../images/2025-09-16-22-08-23.png)
+![优胜美地自驾游：有惊无险，不要绝对相信Google Maps导航（附经验教训）](../images/2025-09-16-22-08-23.png)
 
-![](../images/2025-09-16-22-10-25.png)
+![优胜美地自驾游：有惊无险，不要绝对相信Google Maps导航（附经验教训）](../images/2025-09-16-22-10-25.png)
 
 祝平安喜乐。
 

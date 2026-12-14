@@ -1,12 +1,15 @@
 ---
 layout: post
 title: 以结构化的五个层次解读《心经》
-wechat_link: https://mp.weixin.qq.com/s/mzAc0Rn26G7Wd0CuqteebQ
+wechat_link: "https://mp.weixin.qq.com/s/mzAc0Rn26G7Wd0CuqteebQ"
 description: 深入经藏，智慧如海 —— 以学习佛法来说，阅读佛教经典永远都是最好的方式，本文介绍了一种结构化的，分层次的阅读方式，供参考。
-tags: [教义解析]
+image: /images/2022-10-15-15-14-55.png
+tags:
+ - 教义解析
 ---
 
-![](../images/2022-10-15-15-14-55.png)
+
+![以结构化的五个层次解读《心经》](../images/2022-10-15-15-14-55.png)
 （图片来源：继程法师 chernart.com）
 
 ## 版本
@@ -17,7 +20,7 @@ tags: [教义解析]
 
 即能够全文阅读心经，遇到不认识的字需要查询读音，尤其是咒语梵语的部分。现代有很多的佛经都是包括拼音，这对于不熟悉的经典，不熟悉的咒语、梵语的阅读非常有帮助。
 
-![](../images/2022-10-15-15-12-38.png)
+![以结构化的五个层次解读《心经》](../images/2022-10-15-15-12-38.png)
 
 ## 第二层：依文解意
 
@@ -158,5 +161,5 @@ tags: [教义解析]
 谢谢阅读。<br>
 愚夫合十。
 
-![](../images/signature.png)
+![以结构化的五个层次解读《心经》](../images/signature.png)
 

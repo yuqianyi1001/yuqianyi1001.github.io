@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 为什么学佛人应该早立遗嘱
-wechat_link: https://mp.weixin.qq.com/s/QsRNFtdGv4tIXueQffpWHg
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/QsRNFtdGv4tIXueQffpWHg"
+description: 学佛人更应早立遗嘱：把后事安排清楚，减少家属困扰，也符合对自己负责。
 tags:
+ - 修行
+ - 生活随笔
 ---
+
 
 # 为什么学佛人应该早立遗嘱
 

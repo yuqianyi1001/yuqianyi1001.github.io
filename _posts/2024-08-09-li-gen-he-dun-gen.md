@@ -1,10 +1,13 @@
 ---
 layout: post
-title: 利根和钝根 | 随法行和随信行 | 《俱舍论颂疏讲记》中的利根和钝根对比汇总
-wechat_link: https://mp.weixin.qq.com/s/O05_zP5x5qP-ryT2ZkVrsQ
+title: "利根和钝根 | 随法行和随信行 | 《俱舍论颂疏讲记》中的利根和钝根对比汇总"
+wechat_link: "https://mp.weixin.qq.com/s/O05_zP5x5qP-ryT2ZkVrsQ"
 description: 随法行和随信行并不是排斥性的。我们应该多提高“随法行”的成分，多多思考，谨慎选择，这样可以缩短证悟所需要的时间。
-tags: [论典笔记]
+image: /images/2024-08-11-10-54-32.png
+tags:
+ - 论典笔记
 ---
+
 
 ## 利根和钝根的故事
 

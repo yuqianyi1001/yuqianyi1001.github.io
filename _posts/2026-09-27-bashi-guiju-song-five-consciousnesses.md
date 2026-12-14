@@ -1,16 +1,17 @@
 ---
 layout: post
 title: 《八识规矩颂》第一讲：前五识颂
-wechat_link: https://mp.weixin.qq.com/s/W9pAl8T-MGOCbjsB2gYaxA
-date: 2026-09-27 08:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/W9pAl8T-MGOCbjsB2gYaxA"
 description: 讲《八识规矩颂》前五识颂三颂十二句：凡夫位的前五识缘什么境、在哪几地起、和哪 34 个心所相应、依什么根、要几个缘；圣者位的前五识为什么要到成佛那一刹那才转成成所作智。
-excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7A3LZe2LxGW6IHKjj63YMMmDntooWiBHhIqWpHVPYJis
+image: /images/2026-09-27-bashi-guiju-song-five-consciousnesses-cover.png
 tags:
  - 唯识
+date: 2026-09-27 08:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-five-consciousnesses-cover.png)
+
+![《八识规矩颂》第一讲：前五识颂封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-27-bashi-guiju-song-five-consciousnesses-cover.png)
 
 前些天我录了《八识规矩颂》四讲视频，现在把它改写成文章，一讲一篇，方便没法看视频的朋友慢慢读。今天是第一讲：前五识颂，也就是眼识、耳识、鼻识、舌识、身识这五个识。
 

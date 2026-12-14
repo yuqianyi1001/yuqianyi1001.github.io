@@ -1,11 +1,14 @@
 ---
 layout: post
 title: 《阿含经》是汉传佛教中的至宝 —— 对比下，南传、藏传的佛友，可不要破防哦
-wechat_link: https://mp.weixin.qq.com/s/gYS4WuDqnSWX9CKjbXpe0A
+wechat_link: "https://mp.weixin.qq.com/s/gYS4WuDqnSWX9CKjbXpe0A"
 description: 阿含经是我们可以接触到的，最原汁原味的佛教圣典。最能反映佛陀的教法，最为原始，也是最无争议的经典。比巴利三藏更全面地保留了部派佛教的样貌。而藏传经典，对应的经典，少到可以忽略不计。
 excerpt: 阿含经是我们可以接触到的，最原汁原味的佛教圣典。最能反映佛陀的教法，最为原始，也是最无争议的经典。比巴利三藏更全面地保留了部派佛教的样貌。而藏传经典，对应的经典，少到可以忽略不计。
-tags: [经典导读]
+image: /images/history-schools.png
+tags:
+ - 经典导读
 ---
+
 
 ## 共读打卡不到10人
 
@@ -31,13 +34,13 @@ tags: [经典导读]
 
 了解过佛教史的人都知道，在部派佛教时期，佛教分裂成多达18个（其他说法有更多）的部派佛教。而现在的南传上座部佛教，仅仅是部派佛教中的一支。
 
-![](../images/history-schools.png)
+![《阿含经》是汉传佛教中的至宝 —— 对比下，南传、藏传的佛友，可不要破防哦](../images/history-schools.png)
 
 图片来源：佛光教科書，佛教史，星雲大師 (masterhsingyun.org)
 
 而后来的大寺派，是在赤铜鍱部内部再次分化出来的。参考下图：
 
-![](../images/history-schools-2.png)
+![《阿含经》是汉传佛教中的至宝 —— 对比下，南传、藏传的佛友，可不要破防哦](../images/history-schools-2.png)
 
 图片来源：原始佛教会，https://www.arahant.org/hou-qi-bu-pai-chu-qi-da-sheng
 
@@ -66,7 +69,7 @@ tags: [经典导读]
 
 ## 汉译五部尼柯耶和四阿含的对比
 
-![](../images/2025-02-04-12-54-51.png)
+![《阿含经》是汉传佛教中的至宝 —— 对比下，南传、藏传的佛友，可不要破防哦](../images/2025-02-04-12-54-51.png)
 
 ## 藏传中只有散落的部分
 

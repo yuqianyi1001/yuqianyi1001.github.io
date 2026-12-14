@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 佛教的困境：从释永信丑闻透视佛教监督机制的缘起、失效与重建
-wechat_link: https://mp.weixin.qq.com/s/lKZ1JBq9e4a8ah4WbJTFfQ
-description: 
-excerpt: 
-tags: [社会观察]
+wechat_link: "https://mp.weixin.qq.com/s/lKZ1JBq9e4a8ah4WbJTFfQ"
+description: 从释永信事件谈佛教监督机制：缘起、失效与重建，以及丑闻背后的系统性质疑。
+tags:
+ - 社会观察
 ---
+
 
 # 佛教的困境：从释永信丑闻看佛教监督机制的缘起、失效与重建
 

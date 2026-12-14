@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 视频：《大乘百法》与 三十七道品 · 把百法落实到修证路径
-wechat_link: https://mp.weixin.qq.com/s/d6Q8ASCaE0SYt8XlQWK6lA
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/d6Q8ASCaE0SYt8XlQWK6lA"
+description: 视频文稿：百法对照三十七道品，把名相接到声闻乘修证路径上。
+tags:
+ - 论典笔记
 ---
+
 
 *（本文含视频，请移步微信视频号「愚千一」或公众号原文观看。）*
 

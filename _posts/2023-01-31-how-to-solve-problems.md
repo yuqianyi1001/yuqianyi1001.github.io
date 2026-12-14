@@ -1,12 +1,15 @@
 ---
 layout: post
-title: 解决问题的通用方法 | 圣严法师的四它 | 面对它、接受它、处理它、放下它
-wechat_link: https://mp.weixin.qq.com/s/Omk2GdhWwPetjk-M39YRow
+title: "解决问题的通用方法 | 圣严法师的四它 | 面对它、接受它、处理它、放下它"
+wechat_link: "https://mp.weixin.qq.com/s/Omk2GdhWwPetjk-M39YRow"
 description: 圣严法师对佛法的阐述是最具现代性的，不仅用现代语言讲解佛法，而且把佛法里面的精髓可以归纳总结，变成简单易懂易操作的通用方法，而四它（面对它、接受它、处理它、放下它）就是这样一个通用的解决问题的方法。
-tags: [修行]
+image: /images/2023-02-10-12-52-41.png
+tags:
+ - 修行
 ---
 
-![](../images/2023-02-10-12-52-41.png)
+
+![解决问题的通用方法 | 圣严法师的四它 | 面对它、接受它、处理它、放下它](../images/2023-02-10-12-52-41.png)
 
 (图片来源：https://www.ddc.com.tw/life/detail.php?id=7237)
 
@@ -71,4 +74,4 @@ tags: [修行]
 
 愚夫合十。
 
-![](../images/signature.png)
+![解决问题的通用方法 | 圣严法师的四它 | 面对它、接受它、处理它、放下它](../images/signature.png)

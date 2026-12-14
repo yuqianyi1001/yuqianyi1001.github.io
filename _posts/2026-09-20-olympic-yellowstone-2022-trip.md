@@ -1,15 +1,16 @@
 ---
 layout: post
 title: 2022年暑假 奥林匹克公园和黄石公园出行总结
-wechat_link: https://mp.weixin.qq.com/s/TdjubvomHvi6BFOJar_tgA
+wechat_link: "https://mp.weixin.qq.com/s/TdjubvomHvi6BFOJar_tgA"
 description: 2022年暑假，疫情后第一次出门旅行：先在奥林匹克公园试验Car Camping，再一路开到黄石公园。记录小木屋预订的经验、海边营地与KOA的睡眠差别，以及酒店、RV、Car Camping、Tent Camping四种住宿方式的比较。
-excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7L0A6uzSXyq-kUX8nvLYs65I66B5PkCspmmORfu3Mfzc
+image: /images/2026-09-20-olympic-yellowstone-2022-trip-cover.png
 tags:
  - 生活随笔
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-20-olympic-yellowstone-2022-trip-cover.png)
+
+![2022年暑假 奥林匹克公园和黄石公园出行总结封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-20-olympic-yellowstone-2022-trip-cover.png)
 
 2022年暑假。
 

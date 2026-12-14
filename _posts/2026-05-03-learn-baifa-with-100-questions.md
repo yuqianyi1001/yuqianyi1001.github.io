@@ -1,11 +1,12 @@
 ---
 layout: post
 title: 用 100 个问题，学习《大乘百法明门论》
-wechat_link: https://mp.weixin.qq.com/s/MBtZeUVEsMVrzFjIbK9nYA
-description:
-excerpt:
-tags: [论典笔记]
+wechat_link: "https://mp.weixin.qq.com/s/MBtZeUVEsMVrzFjIbK9nYA"
+description: 用 100 个问题学《大乘百法明门论》：适合群内讨论，少做耗时课件、多逼出理解。
+tags:
+ - 论典笔记
 ---
+
 
 # 用 100 个问题，学习《大乘百法明门论》
 

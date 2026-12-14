@@ -1,20 +1,21 @@
 ---
 layout: post
 title: 《大乘百法明门论》第四讲：与三十七道品
-wechat_link: https://mp.weixin.qq.com/s/NdbbIHNbsIO1_UQ92sxLjg
-date: 2026-11-01 11:00:00 +0800
+wechat_link: "https://mp.weixin.qq.com/s/NdbbIHNbsIO1_UQ92sxLjg"
 description: 《百法》系列第四讲。三十七道品分七组共三十七支，用百法来看，是反复训练信、精进、念、定、慧、轻安、行舍、欲八个心所；凡夫修相似道品，见道后才成无漏。
-excerpt:
+image: /images/2026-11-01-baifa-4-thirty-seven-aids-card-1.jpg
 tags:
  - 佛教
  - 唯识
+date: 2026-11-01 11:00:00 +0800
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-1.jpg)
+
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-1.jpg)
 
 这是《大乘百法明门论》系列的第四讲：《百法》与三十七道品。本文根据视频整理，副标题是：把百法落实到修证路径。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-2.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-2.jpg)
 
 先回顾前三讲：
 
@@ -24,7 +25,7 @@ tags:
 
 这一讲把百法和声闻乘修证的总纲三十七道品做对照。前三讲讲的是「有什么」「怎么搭」「怎么分」，这一讲讲「怎么用」。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-3.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-3.jpg)
 
 这一讲围绕四个问题：
 
@@ -33,11 +34,11 @@ tags:
 3. 用百法来看，三十七道品由哪些法构成？这是本讲的主要论点。
 4. 凡夫修和圣者修，有什么区别？
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-4.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-4.jpg)
 
 第一部分，三十七道品速览。三十七道品是声闻乘修证的总纲。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-5.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-5.jpg)
 
 三十七道品分成七组：
 
@@ -53,7 +54,7 @@ tags:
 
 四加四加四加五加五加七加八，等于三十七，所以叫三十七道品。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-6.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-6.jpg)
 
 这七组各有功能：
 
@@ -66,7 +67,7 @@ tags:
 
 这几组不是孤立的，是修证渐进的几个阶段。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-7.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-7.jpg)
 
 这七组在凡夫位修和在圣者位修，有一个差别：
 
@@ -76,11 +77,11 @@ tags:
 
 不过佛教也鼓励凡夫修「相似八正道」，作为趋向真实道的训练。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-8.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-8.jpg)
 
 第二部分，用百法来看三十七道品。本讲的论点是：三十七道品是反复使用几个心所。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-9.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-9.jpg)
 
 三十七道品里反复出现的，是这八个心所：
 
@@ -97,7 +98,7 @@ tags:
 
 《成唯识论》归类八识相应的心所时，把信、精进、轻安、行舍放在「善十一」里，把欲、念、定、慧放在「别境五」里。三十七道品就是由这八个心所搭起来的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-10.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-10.jpg)
 
 所以三十七道品不是三十七个独立的修法，而是上面这八个心所：
 
@@ -107,11 +108,11 @@ tags:
 
 修行要做的工作，就是训练这几个心所，让它们坚固、清净、有力。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-11.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-11.jpg)
 
 第三部分，四念住：身念住、受念住、心念住、法念住。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-12.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-12.jpg)
 
 四念住有四个观察对象，分别对治四种颠倒：
 
@@ -124,7 +125,7 @@ tags:
 
 凡夫的四种颠倒是：净、乐、常、我。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-13.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-13.jpg)
 
 四念住对到百法上：
 
@@ -141,11 +142,11 @@ tags:
 
 四念住就是拿「念」和「慧」两个心所，去观察整个百法。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-14.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-14.jpg)
 
 第四部分，四正勤：已生恶令断、未生恶令不生、未生善令生、已生善令增。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-15.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-15.jpg)
 
 四正勤分四项：
 
@@ -156,7 +157,7 @@ tags:
 
 主体是「精进」，所以叫四正勤；从断除的角度看，也叫四正断。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-16.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-16.jpg)
 
 四正勤对到百法上：
 
@@ -171,11 +172,11 @@ tags:
 
 四正勤就是拿「精进」和「善法欲」两个心所，推动断恶修善。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-17.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-17.jpg)
 
 第五部分，四神足：欲神足、勤神足、心神足、观神足。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-18.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-18.jpg)
 
 四神足又叫四如意足，体性是「定」。《俱舍论》卷二十五说四神足以定为体。
 
@@ -186,7 +187,7 @@ tags:
 - 心神足：由「心一境性」的专注推动定；
 - 观神足：由「如理思惟」推动定。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-19.jpg)
+![《大乘百法明门论》第四讲：与三十七道品配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-19.jpg)
 
 四神足对到百法上，主要的心所是别境里的「定」。四个助伴对应的心所是：
 
@@ -197,11 +198,11 @@ tags:
 
 四神足就是拿欲、精进、定、慧四个心所，把禅定修起来。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-20.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-20.jpg)
 
 第六部分，五根和五力：信根、精进根、念根、定根、慧根；信力、精进力、念力、定力、慧力。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-21.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-21.jpg)
 
 五根和五力的体性是同一套：信、精进、念、定、慧。两者的区别不在力量大小，而是从两个角度立的名：
 
@@ -215,7 +216,7 @@ tags:
 
 在加行位中也有阶段上的对应：暖位、顶位偏说「根」，因为还会被烦恼屈伏；忍位、世第一法位以上偏说「力」，因为不再被屈伏。这是「生善」与「伏恶」两种角度在阶段上的体现，不是根和力区分的根本。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-22.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-22.jpg)
 
 五根、五力直接对应百法里的五个心所：
 
@@ -227,17 +228,17 @@ tags:
 
 五根、五力是同一组五个心所，分别从「生善」和「伏恶」两个角度来说。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-23.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-23.jpg)
 
 第七部分，七觉支：念觉支、择法觉支、精进觉支、喜觉支、轻安觉支、定觉支、舍觉支。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-24.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-24.jpg)
 
 七觉支，全称七等觉支，又叫七菩提分。七个是：念、择法、精进、喜、轻安、定、舍。
 
 《俱舍论》卷二十五说「七觉八道支，一向是无漏」，七觉支只是无漏，只在见道以上真实成就。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-25.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-25.jpg)
 
 七觉支对到百法上：
 
@@ -251,7 +252,7 @@ tags:
 
 七觉支就是百法里几个善心所和别境心所合起来的作用。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-26.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-26.jpg)
 
 要提醒一点：凡夫位修的，不是真正的七觉支。
 
@@ -259,17 +260,17 @@ tags:
 
 见道时，七觉支一时具足，共同缘四谛的实相。它依未至定、中间禅、四根本静虑等地而起。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-27.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-27.jpg)
 
 第八部分，八正道：正见、正思惟、正语、正业、正命、正精进、正念、正定。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-28.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-28.jpg)
 
 八正道分八支：正见、正思惟、正语、正业、正命、正精进、正念、正定。它在圣者见道时现起，修道时继续，是圣者修证的总路。
 
 《俱舍论》同样说「七觉八道支，一向是无漏」，所以凡夫修的是相似八正道。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-29.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-29.jpg)
 
 八正道对到百法上：
 
@@ -286,7 +287,7 @@ tags:
 
 《八识规矩颂》讲第六识时说：「动身发语独为最，引满能招业力牵。」身业和语业由第六意识加思心所发动，对应八正道里的正语、正业、正命。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-30.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-30.jpg)
 
 用百法的框架来看八正道：
 
@@ -296,7 +297,7 @@ tags:
 
 八正道就是同样几个心所，在身、语、意三业上全面落实，修证的各个方面都包括在里面。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-31.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-31.jpg)
 
 全篇回顾，本讲的论点有三条：
 
@@ -311,7 +312,7 @@ tags:
 - 第三讲是「坐标」，讲三科怎么归纳；
 - 第四讲是「路径」，讲道品怎么修证。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-32.jpg)
+![《大乘百法明门论》第四讲：与三十七道品](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-11-01-baifa-4-thirty-seven-aids-card-32.jpg)
 
 《百法》与三十七道品就讲到这里。
 

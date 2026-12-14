@@ -1,11 +1,13 @@
 ---
 layout: post
-title: 大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼根吗？
-wechat_link: https://mp.weixin.qq.com/s/9AsZnqO6voveF7E8Iyo8Kg
-description: 
-excerpt: 
-tags: [论典笔记]
+title: "大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼根吗？"
+wechat_link: "https://mp.weixin.qq.com/s/9AsZnqO6voveF7E8Iyo8Kg"
+description: 百法入门：眼识、眼根与色尘；并讨论天眼所见、众生是否皆有眼根等问题。
+image: /images/2026-01-11-19-41-49.png
+tags:
+ - 论典笔记
 ---
+
 
 # 大乘基础之百法：眼识、眼根与色尘
 
@@ -157,7 +159,7 @@ tags: [论典笔记]
 
 ### 1）能看的能力：从模糊到清晰，直到极致
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-41-49.png)
+![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-41-49.png)
 
 第一个：能看的能力会变得越来越清晰。
 
@@ -169,9 +171,9 @@ tags: [论典笔记]
 
 ### 2）能看的能力：还可能具备“透视”能力
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-19.png)
+![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-19.png)
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-41.png)
+![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-41.png)
 
 第二个能力：还能够有透视的能力。
 

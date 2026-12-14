@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 舍利弗比佛先入灭的完整故事
-wechat_link: https://mp.weixin.qq.com/s/RUmhiQ-ZYwWdh18s1GstDw
-description:
-excerpt:
+wechat_link: "https://mp.weixin.qq.com/s/RUmhiQ-ZYwWdh18s1GstDw"
+description: 完整讲述舍利弗先于佛入灭的经过：因缘、辞别与对僧团的意义。
 tags:
+ - 经典导读
+ - 佛教史
 ---
+
 
 舍利弗比佛先入灭的完整故事
 

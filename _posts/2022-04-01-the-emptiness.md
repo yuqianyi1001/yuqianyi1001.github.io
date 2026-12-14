@@ -1,10 +1,13 @@
 ---
 layout: post
 title: 理解空、有是打开大乘佛学的金钥匙（我对空性的理解）
-wechat_link: https://mp.weixin.qq.com/s/ssQNk0gTppehzDgpzaQb6g
+wechat_link: "https://mp.weixin.qq.com/s/ssQNk0gTppehzDgpzaQb6g"
 description: 佛性，自性，空性，这些到底是什么意思？本文提供了一种理解的思路，供仁者参考。
-tags: [教义解析]
+image: /images/2022-05-08-12-04-54.png
+tags:
+ - 教义解析
 ---
+
 
 **生活中的实有和假有**
 

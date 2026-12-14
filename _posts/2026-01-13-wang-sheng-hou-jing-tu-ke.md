@@ -1,11 +1,13 @@
 ---
 layout: post
 title: 在极乐世界将学习哪些佛法？——从《佛说阿弥陀经》看“往生后的课程表”
-wechat_link: https://mp.weixin.qq.com/s/VmJ7OCs5oqp4i8QLEmci4g
-description: 
-excerpt: 
-tags: [经典导读, 修行]
+wechat_link: "https://mp.weixin.qq.com/s/VmJ7OCs5oqp4i8QLEmci4g"
+description: 从《阿弥陀经》看往生后学什么：极乐并非休假，五根五力等仍在课程之中。
+tags:
+ - 经典导读
+ - 修行
 ---
+
 
 # 在极乐世界将学习哪些佛法？——从《佛说阿弥陀经》看“往生后的课程表”
 

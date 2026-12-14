@@ -1,11 +1,15 @@
 ---
 layout: post
 title: 佛学游戏时间：请大家来找错 — 江边学社的《早期佛教》系列视频
-wechat_link: https://mp.weixin.qq.com/s/yiWKxZlW_oOaz_cZXthjHg
+wechat_link: "https://mp.weixin.qq.com/s/yiWKxZlW_oOaz_cZXthjHg"
 description: 玩法很简单：给一段材料（这里是一个视频系列），然后大家从中找出错误
 excerpt: 玩法很简单：给一段材料（这里是一个视频系列），然后大家从中找出错误
-tags: [佛教史, 社会观察]
+image: /images/image-debate.png
+tags:
+ - 佛教史
+ - 社会观察
 ---
+
 
 # 佛学游戏时间：请大家来找错 — 江边学社的《早期佛教》系列视频
 
@@ -81,9 +85,9 @@ tags: [佛教史, 社会观察]
 视频：从迦叶到罗睺罗 - 佛陀的十大弟子【15/15 早期佛教】  
 位置：21 分钟 10 秒
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-04-21-53-03.png)
+![佛学游戏时间：请大家来找错 — 江边学社的《早期佛教》系列视频](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-04-21-53-03.png)
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-04-21-46-38.png)
+![佛学游戏时间：请大家来找错 — 江边学社的《早期佛教》系列视频](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-12-04-21-46-38.png)
 
 原文：“或者就说他就是藏传佛教最早的宗师”，这里的“他”指的是佛陀的儿子罗睺罗。
 

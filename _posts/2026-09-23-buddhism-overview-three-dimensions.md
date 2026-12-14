@@ -1,16 +1,17 @@
 ---
 layout: post
 title: 用三个维度把佛教全景图一次看明白
-wechat_link: https://mp.weixin.qq.com/s/Anzwpx8FU7Mr8J1WKkVJNA
+wechat_link: "https://mp.weixin.qq.com/s/Anzwpx8FU7Mr8J1WKkVJNA"
 description: 佛教分五期；思想分根本佛教、中观、唯识、如来藏四大体系；传承分南传、汉传、藏传。再看汉传十宗各在哪里，最后一个学习建议：从思想体系上学，而不是从宗派上学。
-excerpt:
 thumb_media_id: LJGNckXOaezci8bZiAJY7H8LUl7SXmB1Y_BmP_Jz0okXLVZdjhtOeJ4G5hl1bkem
+image: /images/2026-09-23-buddhism-overview-three-dimensions-card-1.jpg
 tags:
  - 佛教史
  - 唯识
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-1.jpg)
+
+![用三个维度把佛教全景图一次看明白配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-1.jpg)
 
 这是「佛学图文」系列，今天讲佛教全景图。
 
@@ -18,7 +19,7 @@ tags:
 
 今天我用八张图，把它们摆到三个维度上。第一个是佛教分期，一共分五期；第二个是思想体系，一共四大块；第三个是传承，就是南传、汉传、藏传这三大传承。最后再看看，汉传的十个宗派落在哪里，顺便说说我自己的学习建议。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-2.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-2.jpg)
 
 先看第一个维度：佛教分期。这里的年代，都是学界大致推出来的。
 
@@ -32,7 +33,7 @@ tags:
 
 第五期，后期大乘，也就是密教，大概从七世纪开始。代表经典是《大日经》《金刚顶经》，后来还有无上瑜伽续。到了八世纪，善无畏、金刚智、不空三位大师，把密教带到了唐朝。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-3.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-3.jpg)
 
 第二个维度：思想体系。佛教的思想，可以分成四大块。
 
@@ -48,7 +49,7 @@ tags:
 
 顺便提一下，印顺法师在《印度之佛教》里，把后面三块叫作：性空唯名、虚妄唯识、真常唯心。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-4.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-4.jpg)
 
 这张图，把三个维度连在了一起。左边是佛教分期，中间是思想体系，右边是传承。红色实线是主流，虚线是兼学或者支流。
 
@@ -58,7 +59,7 @@ tags:
 
 所以你记住一件事：三大传承，主流的思想体系不一样——南传是根本佛教，汉传是如来藏，藏传是中观。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-5.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-5.jpg)
 
 第三个维度：传承。我们从七个方面，把南传、汉传、藏传放在一起比一比。
 
@@ -76,7 +77,7 @@ tags:
 
 第七，在哪些地方。南传在斯里兰卡、缅甸、泰国、柬埔寨、老挝；汉传在中国、日本、朝鲜半岛、越南；藏传在西藏、蒙古、不丹、尼泊尔这些地方。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-6.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-6.jpg)
 
 接下来看汉传十宗。这张图，是按各宗所依的经论，属于佛教分期的哪一期来排的。
 
@@ -92,7 +93,7 @@ tags:
 
 另外说一句，俱舍、成实这两个宗，唐代以后就没有独立的传承了。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-7.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-7.jpg)
 
 我们再换个角度，按思想体系来看这十个宗。
 
@@ -110,7 +111,7 @@ tags:
 
 第二，有两个宗，我没有把它归到哪一系。净土宗是以念佛法门立宗的，昙鸾、道绰、善导几位祖师，思想上各系都有吸收。密宗是以三密修持立宗的，见地靠中观和如来藏。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-8.jpg)
+![用三个维度把佛教全景图一次看明白](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-23-buddhism-overview-three-dimensions-card-8.jpg)
 
 最后，说说我自己的一个学习建议：建议从思想体系上学，而不是从宗派上学。
 

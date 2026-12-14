@@ -1,14 +1,14 @@
 ---
 layout: post
 title: 地藏法门：第二个百万地藏菩萨圣号
-wechat_link:
 description: 参加法鼓山地藏法会，听法师开示《地藏经》中念地藏菩萨名号的方法，想起十多年前初学佛时，每天念一千遍、三年多念满一百万遍地藏菩萨圣号的经历。如今决定再启动一次，千日千遍，念第二个一百万遍。
-excerpt:
+image: /images/2026-09-26-second-million-ksitigarbha-recitation-cover.png
 tags:
  - 修行
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-26-second-million-ksitigarbha-recitation-cover.png)
+
+![地藏法门：第二个百万地藏菩萨圣号封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-09-26-second-million-ksitigarbha-recitation-cover.png)
 
 
 

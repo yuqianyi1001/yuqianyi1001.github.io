@@ -1,14 +1,15 @@
 ---
 layout: post
 title: 所知障，是知道得太多吗？
-wechat_link: https://mp.weixin.qq.com/s/-y48EXegC7T7-7TV0RCZQw
+wechat_link: "https://mp.weixin.qq.com/s/-y48EXegC7T7-7TV0RCZQw"
 description: 佛教最容易被误解的概念之一。用《瑜伽师地论》《成唯识论》原文讲所知障：它的定义，它和烦恼障的分别，断了得什么，为什么不是书读多了的毛病，以及怎么断。
-excerpt:
+image: /images/2026-10-10-what-is-jneyavarana-card-1.jpg
 tags:
  - 唯识
 ---
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-1.jpg)
+
+![所知障，是知道得太多吗？配图](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-1.jpg)
 
 这是「佛学图文」系列的「佛教最容易被误解的概念」，今天讲所知障。
 
@@ -16,7 +17,7 @@ tags:
 
 这是对所知障最常见的误解。所知障是唯识学的名词，今天只看《瑜伽师地论》和《成唯识论》的原文，看论里怎么定义它。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-2.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-2.jpg)
 
 先拆字。
 
@@ -30,7 +31,7 @@ tags:
 
 所以它是障住所知的障，不是所知变成了障。“知道”本身不在这个名字里当被告。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-3.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-3.jpg)
 
 所知障是跟烦恼障配对讲的。《成唯识论》卷九这样分：
 
@@ -43,7 +44,7 @@ tags:
 
 一个执我，一个执法；一个障涅槃，一个障菩提。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-4.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-4.jpg)
 
 两种障断了，得到的果不一样。《成唯识论》卷一开头说：
 
@@ -59,7 +60,7 @@ tags:
 
 所以阿罗汉已经解脱生死，所知障还在，还没有成佛。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-5.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-5.jpg)
 
 那执着实法，是什么样子？
 
@@ -79,7 +80,7 @@ tags:
 
 读书生出傲慢、死守成见，确实是毛病，但毛病在慢和执，不在读书。问题出在执，不在知。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-6.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-6.jpg)
 
 那所知障怎么断？
 
@@ -97,7 +98,7 @@ tags:
 
 学五明和断所知障，在论里是放在一起讲的。
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-7.jpg)
+![所知障，是知道得太多吗？](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-10-10-what-is-jneyavarana-card-7.jpg)
 
 所以，所知障不是知道得太多，是把所知的东西执为实有。对治它，不是少学，是在学的路上破除法执，证得法空。
 

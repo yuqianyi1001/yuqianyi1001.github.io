@@ -1,11 +1,15 @@
 ---
 layout: post
 title: 根本佛教：佛学大纲和简说
-wechat_link: https://mp.weixin.qq.com/s/Z--6L0Mo7d-_st7H_leejQ
+wechat_link: "https://mp.weixin.qq.com/s/Z--6L0Mo7d-_st7H_leejQ"
 description: 约15000字，包括佛教世界、佛学基本概念、声闻果位、核心理论、修行体系、南传上座部菩萨道
 excerpt: 约15000字，包括佛教世界、佛学基本概念、声闻果位、核心理论、修行体系、南传上座部菩萨道
-tags: [教义解析, 学习方法]
+image: /images/small-world.png
+tags:
+ - 教义解析
+ - 学习方法
 ---
+
 
 - [佛教的世界观](#佛教的世界观)
   - [天界](#天界)
@@ -486,7 +490,7 @@ tags: [教义解析, 学习方法]
 
 ### 六因、四缘、五果图表
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-11-17-16-11-53.png)
+![根本佛教：佛学大纲和简说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-11-17-16-11-53.png)
 
 
 ## 烦恼
@@ -672,7 +676,7 @@ tags: [教义解析, 学习方法]
 * 过去二因（无明、行）产生 现在五果（识、名色、六处、触、受）
 * 现在三因（爱、取、有）产生 未来二果（生、老死）
 
-![](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-11-17-20-06-05.png)
+![根本佛教：佛学大纲和简说](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2025-11-17-20-06-05.png)
 
 ### 流转与还灭
 
