@@ -197,7 +197,7 @@ layout: default
                   {%- assign tag_slug = t.slug -%}
                 {%- endif -%}
               {%- endfor -%}
-              <a href="{{ site.baseurl }}/tags/{{ tag_slug }}/"><code style="font-size: smaller;">{{ tag }}</code></a>
+              <a href="{{ site.baseurl }}/tags/{{ tag_slug }}/" style="color: inherit; text-decoration: none;"><code style="font-size: smaller;">{{ tag }}</code></a>
             {%- endfor -%}
             <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}" style="font-size: smaller; color: #666;"> {{ post.date | date: "%Y-%m-%d" }}</time>
       </li>
