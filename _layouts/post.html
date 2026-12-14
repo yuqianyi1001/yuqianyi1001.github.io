@@ -28,7 +28,6 @@ layout: default
       {%- for t in site.data.tags -%}
         {%- if t.name == tag -%}
           {%- assign tag_slug = t.slug -%}
-          {%- break -%}
         {%- endif -%}
       {%- endfor -%}
       <a href="{{ site.baseurl }}/tags/{{ tag_slug }}/"><code style="font-size: smaller;">{{ tag }}</code></a>
