@@ -8,7 +8,11 @@ GitHub API, pinned to one commit per run.
 
 Which posts are synced:
 - posts whose filename date is on or after SYNC_SINCE (default 2026-09-25);
-- older posts only when their front matter has `wechat_sync: force`;
+- older posts only when their front matter has `wechat_sync: force`. To find
+  the mark, an older post is read again each time its file changes (one GitHub
+  API call each); progress is saved after every one, so a commit that changes
+  hundreds of older posts is worked through over a few hours when the API
+  limit (60 calls an hour without GITHUB_TOKEN) runs out;
 - `wechat_sync: false` skips a post; so does an existing `wechat_link`
   (already published);
 - without `thumb_media_id` in front matter, the post's first image is uploaded
@@ -509,9 +513,16 @@ def newspic_image_id(client: wds.WeChatClient, state: Dict[str, object], key: st
 
 
 def pick_candidates(
-    posts: Dict[str, str], commit: str, state: Dict[str, object]
+    posts: Dict[str, str], commit: str, state: Dict[str, object], *, persist: bool = True
 ) -> List[Tuple[str, Dict[str, object], str]]:
-    """Return [(name, metadata, text)] for posts that need a draft."""
+    """Return [(name, metadata, text)] for posts that need a draft.
+
+    Every changed older post costs one GitHub API call. Each one read is saved in
+    state.json at once (unless `persist` is false, as in a dry run): a commit that
+    changes more older posts than the hourly API limit allows (60 without
+    GITHUB_TOKEN) is then worked through over several runs, instead of every run
+    reading the same first posts again and stopping at the limit.
+    """
 
     synced: Dict[str, object] = state["synced"]  # type: ignore[assignment]
     old_blobs: Dict[str, str] = state["old_blobs"]  # type: ignore[assignment]
@@ -532,10 +543,13 @@ def pick_candidates(
         text = fetch_repo_file(commit, key).decode("utf-8")
         metadata, _ = split_front_matter(text)
         flag = sync_flag(metadata)
-        if not is_new:
+        if not is_new and flag != "force":
             old_blobs[name] = blob
-            if flag != "force":
-                continue
+            if persist:
+                save_state(state)
+            continue
+        # A forced older post is not recorded in old_blobs: like a new post, it is
+        # read again every run until it is in `synced`, so a failed draft is retried.
         if flag == "off":
             log(f"skip {key}: wechat_sync is false")
             continue
@@ -572,7 +586,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         state["code_checked"] = commit
         save_state(state)
     posts = list_posts(commit)
-    candidates = pick_candidates(posts, commit, state)
+    candidates = pick_candidates(posts, commit, state, persist=not args.dry_run)
     if not args.dry_run:
         # A post that failed before but is no longer a candidate needs no draft any more
         # (published, switched off, removed, or waiting for a cover).
