@@ -9,7 +9,7 @@ tags:
 ---
 
 
-![纪念梁杰财：愿所有在外辛苦工作的人，都能平安回家——漫画封面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-15-prayer-for-liang-jiecai-cover.png)
+![纪念梁杰财：愿所有在外辛苦工作的人，都能平安回家——梁杰财卡通肖像](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-15-prayer-for-liang-jiecai-cover.png)
 
 # 纪念梁杰财：愿所有在外辛苦工作的人，都能平安回家
 
