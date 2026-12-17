@@ -69,6 +69,11 @@
   </head>
 
   <body>
+    {% comment %}
+      email_off：让 Cloudflare 不改写页面里的邮箱。否则每个邮箱都会变成
+      /cdn-cgi/l/email-protection 链接，Google 抓到后报 404。
+    {% endcomment %}
+    <!--email_off-->
     <div class="wrapper-masthead">
       <div class="container">
         <header class="masthead clearfix">
@@ -254,5 +259,6 @@
         document.addEventListener('DOMContentLoaded', upgradeWeChatLinks);
       })();
     </script>
+    <!--/email_off-->
   </body>
 </html>
