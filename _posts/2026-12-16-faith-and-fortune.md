@@ -3,8 +3,11 @@ layout: post
 title: 没有信仰，或许只是一种幸运
 description: 从两段临终关怀的亲身经历，谈谈苦难中的信仰与精神寄托。
 excerpt: 从两段临终关怀的亲身经历，谈谈苦难中的信仰与精神寄托。
-tags: [随笔]
+image: /images/2026-12-16-faith-and-fortune-cover.png
+tags: [生活随笔]
 ---
+
+![没有信仰，或许只是一种幸运——母亲坐在孩子的空床边掩面](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-12-16-faith-and-fortune-cover.png)
 
 # 没有信仰，或许只是一种幸运
 
