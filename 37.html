@@ -426,29 +426,10 @@ title: 三十七道品
       return Array.isArray(data.items) ? data.items : [];
     }
 
+    // 37.yaml 只放在站点根目录；不要再列其他候选路径，
+    // 否则 Google 会从脚本里抓到这些不存在的地址，报 404。
     function getYamlCandidates() {
-      var candidates = [];
-      var pageUrl = new URL(window.location.href);
-      var baseUrl = '{{ site.baseurl }}';
-
-      function add(url) {
-        if (url && candidates.indexOf(url) === -1) {
-          candidates.push(url);
-        }
-      }
-
-      if (baseUrl) {
-        add(baseUrl + '/37.yaml');
-        add(baseUrl + '/data/37.yaml');
-      } else {
-        add('/37.yaml');
-        add('/data/37.yaml');
-      }
-      add(new URL('37.yaml', pageUrl).toString());
-      add(new URL('data/37.yaml', pageUrl).toString());
-      add('37.yaml');
-      add('data/37.yaml');
-      return candidates;
+      return ['{{ site.baseurl }}/37.yaml'];
     }
 
     async function fetchYamlText() {

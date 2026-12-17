@@ -3,6 +3,8 @@ layout: post
 title: 《八识规矩颂》逐句解释
 wechat_link: "https://mp.weixin.qq.com/s/9fSjIO58hjBaZXmM0u6q5w"
 description: 从系列视频摘录《八识规矩颂》逐句白话与术语，依《成唯识论》校准，方便查阅。
+redirect_from:
+  - /2026/08/27/bashi-guiju-song-line-by-line.html
 tags:
  - 唯识
 ---
