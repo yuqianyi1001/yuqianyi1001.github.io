@@ -159,7 +159,7 @@ tags:
 
 ### 1）能看的能力：从模糊到清晰，直到极致
 
-![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-41-49.png)
+![大乘基础之百法：眼识、眼根、色尘｜天眼看到的世界会是怎样？｜所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-41-49.png)
 
 第一个：能看的能力会变得越来越清晰。
 
@@ -171,9 +171,9 @@ tags:
 
 ### 2）能看的能力：还可能具备“透视”能力
 
-![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-19.png)
+![大乘基础之百法：眼识、眼根、色尘｜天眼看到的世界会是怎样？｜所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-19.png)
 
-![大乘基础之百法：眼识、眼根、色尘 | 天眼看到的世界会是怎样？| 所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-41.png)
+![大乘基础之百法：眼识、眼根、色尘｜天眼看到的世界会是怎样？｜所有众生都有眼](https://raw.githubusercontent.com/yuqianyi1001/yuqianyi1001.github.io/master/images/2026-01-11-19-42-41.png)
 
 第二个能力：还能够有透视的能力。
 

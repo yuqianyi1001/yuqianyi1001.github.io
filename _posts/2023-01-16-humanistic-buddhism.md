@@ -9,9 +9,9 @@ tags:
 ---
 
 
-![什么是人间佛教 | 为什么推崇人间佛教](../images/humanistic-buddhism-s.jpeg)
+![什么是人间佛教｜为什么推崇人间佛教](../images/humanistic-buddhism-s.jpeg)
 
-![什么是人间佛教 | 为什么推崇人间佛教](../images/2023-01-19-09-02-28.png)
+![什么是人间佛教｜为什么推崇人间佛教](../images/2023-01-19-09-02-28.png)
 
 ## 人间佛教的提出 —— 人间性
 
@@ -87,4 +87,4 @@ tags:
 
 愚夫合十。
 
-![什么是人间佛教 | 为什么推崇人间佛教](../images/signature.png)
+![什么是人间佛教｜为什么推崇人间佛教](../images/signature.png)
